@@ -94,6 +94,24 @@ def get_invalid_rows(problems):
     return invalid_rows
 
 
+def check_invalid_records(dataset, problems):
+    print("\n|==== INVALID RECORDS ====|\n")
+
+    print(f"Incorrect age (below {VALID_AGE_MIN} or above {VALID_AGE_MAX}): {problems['invalid_age'].sum()}")
+    print(dataset[problems["invalid_age"]].to_string())
+
+    print("\nWrong data types (text in number columns):")
+    for column in NUMBER_COLUMNS:
+        mask = problems["text_in_" + column]
+        print(f"  {column:<16}: {mask.sum()}  {dataset.loc[mask, column].tolist()}")
+
+    mask = problems["invalid_date"]
+    print(f"\nInvalid appointment dates: {mask.sum()}  {dataset.loc[mask, 'Appointment_Date'].tolist()}")
+
+    invalid_rows = get_invalid_rows(problems)
+    print(f"\nTotal invalid records (rows with at least one invalid value): {invalid_rows.sum()}")
+    return invalid_rows.sum()
+
 def main():
     dataset = load_csv_file(DATA_FILE)
     if dataset is None:
@@ -105,7 +123,7 @@ def main():
     missing_total = check_missing_values(dataset)
     duplicate_count = check_duplicates(dataset)
     problems = find_invalid(dataset)
-    print(get_invalid_rows(problems).sum())
+    invalid_total = check_invalid_records(dataset, problems)
 
 
 main()
