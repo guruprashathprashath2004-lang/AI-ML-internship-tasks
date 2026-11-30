@@ -112,18 +112,64 @@ def check_invalid_records(dataset, problems):
     print(f"\nTotal invalid records (rows with at least one invalid value): {invalid_rows.sum()}")
     return invalid_rows.sum()
 
+
+def build_audit_report(dataset, missing_total, duplicate_count, problems, invalid_total):
+    report = []
+
+    report.append("===== HEALTHCARE DATASET AUDIT REPORT =====")
+    report.append(f"Dataset shape : {dataset.shape[0]} rows x {dataset.shape[1]} columns")
+
+    report.append("")
+    report.append("Data types:")
+    for column in dataset.columns:
+        report.append(f"  {column:<20}{dataset[column].dtype}")
+
+    report.append("")
+    report.append("Missing values:")
+    for column in dataset.columns:
+        report.append(f"  {column:<20}{dataset[column].isnull().sum()}")
+    report.append(f"  Total missing : {missing_total}")
+
+    report.append("")
+    report.append(f"Duplicate patients (same Patient_ID): {duplicate_count}")
+
+    report.append("")
+    report.append("Invalid records:")
+    report.append(f"  Incorrect age values        : {problems['invalid_age'].sum()}")
+    for column in NUMBER_COLUMNS:
+        report.append(f"  Text in {column:<16}: {problems['text_in_' + column].sum()}")
+    report.append(f"  Invalid appointment dates   : {problems['invalid_date'].sum()}")
+    report.append(f"  Rows with invalid values    : {invalid_total}")
+
+    return report
+
+
+def save_report(report, filename):
+    file = open(filename, "w", encoding="utf-8")
+    for line in report:
+        file.write(line + "\n")
+    file.close()
+
+    print(f"\nReport saved to {filename}")
+
+
 def main():
     dataset = load_csv_file(DATA_FILE)
     if dataset is None:
         return
 
-    print(dataset.shape)
     show_shape_and_types(dataset)
-
     missing_total = check_missing_values(dataset)
     duplicate_count = check_duplicates(dataset)
+
     problems = find_invalid(dataset)
     invalid_total = check_invalid_records(dataset, problems)
+
+    audit_report = build_audit_report(dataset, missing_total, duplicate_count, problems, invalid_total)
+    print()
+    for line in audit_report:
+        print(line)
+    save_report(audit_report, AUDIT_REPORT_FILE)
 
 
 main()
