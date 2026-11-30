@@ -28,6 +28,22 @@ def show_shape_and_types(dataset):
     print("\nFirst 5 records:")
     print(dataset.head(5).to_string())
 
+
+def check_missing_values(dataset):
+    print("\n|==== MISSING VALUES ====|\n")
+
+    missing_per_column = dataset.isnull().sum()
+    total_missing = missing_per_column.sum()
+
+    for column in dataset.columns:
+        count = missing_per_column[column]
+        percent = count / len(dataset) * 100
+        print(f"{column:<20}: {count}  ({percent:.1f}%)")
+
+    print(f"\nTotal missing values: {total_missing}")
+    return total_missing
+
+
 def main():
     dataset = load_csv_file(DATA_FILE)
     if dataset is None:
@@ -35,6 +51,8 @@ def main():
 
     print(dataset.shape)
     show_shape_and_types(dataset)
+
+    missing_total = check_missing_values(dataset)
 
 
 main()
