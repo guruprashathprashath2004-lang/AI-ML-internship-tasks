@@ -44,6 +44,23 @@ def check_missing_values(dataset):
     return total_missing
 
 
+def check_duplicates(dataset):
+    print("\n|==== DUPLICATE RECORDS ====|\n")
+
+    full_duplicates = dataset.duplicated().sum()
+    duplicate_patients = dataset.duplicated(subset=["Patient_ID"]).sum()
+
+    print(f"Duplicate rows (all columns same) : {full_duplicates}")
+    print(f"Duplicate patients (same Patient_ID): {duplicate_patients}")
+
+    if duplicate_patients > 0:
+        repeated = dataset[dataset.duplicated(subset=["Patient_ID"], keep=False)]
+        repeated = repeated.sort_values("Patient_ID")
+        print("\nRepeated patients:")
+        print(repeated.to_string())
+
+    return duplicate_patients
+
 def main():
     dataset = load_csv_file(DATA_FILE)
     if dataset is None:
@@ -53,6 +70,7 @@ def main():
     show_shape_and_types(dataset)
 
     missing_total = check_missing_values(dataset)
+    duplicate_count = check_duplicates(df)
 
 
 main()
