@@ -153,6 +153,42 @@ def save_report(report, filename):
     print(f"\nReport saved to {filename}")
 
 
+def build_quality_report(dataset, duplicate_count, problems):
+    total_rows = len(dataset)
+    total_cells = dataset.shape[0] * dataset.shape[1]
+
+    missing_cells = dataset.isnull().sum().sum()
+    rows_with_missing = dataset.isnull().any(axis=1)         
+    duplicate_rows = dataset.duplicated(subset=["Patient_ID"])
+    invalid_rows = get_invalid_rows(problems)
+
+    problem_rows = rows_with_missing | duplicate_rows | invalid_rows
+    problem_count = problem_rows.sum()
+    clean_count = total_rows - problem_count
+    quality_score = clean_count / total_rows * 100
+
+    if quality_score >= 90:
+        rating = "Good"
+    elif quality_score >= 75:
+        rating = "Fair"
+    else:
+        rating = "Poor"
+
+    report = []
+    report.append("===== DATA QUALITY REPORT =====")
+    report.append(f"Total records             : {total_rows}")
+    report.append(f"Total cells               : {total_cells}")
+    report.append(f"Missing cells             : {missing_cells}  ({missing_cells / total_cells * 100:.2f}% of cells)")
+    report.append(f"Rows with missing values  : {rows_with_missing.sum()}  ({rows_with_missing.sum() / total_rows * 100:.1f}%)")
+    report.append(f"Duplicate patients        : {duplicate_count}  ({duplicate_count / total_rows * 100:.1f}%)")
+    report.append(f"Rows with invalid values  : {invalid_rows.sum()}  ({invalid_rows.sum() / total_rows * 100:.1f}%)")
+    report.append(f"Rows with any problem     : {problem_count}")
+    report.append(f"Clean records             : {clean_count}")
+    report.append(f"Data quality score        : {quality_score:.1f}%")
+    report.append(f"Data quality rating       : {rating}")
+
+    return report
+
 def main():
     dataset = load_csv_file(DATA_FILE)
     if dataset is None:
@@ -170,6 +206,12 @@ def main():
     for line in audit_report:
         print(line)
     save_report(audit_report, AUDIT_REPORT_FILE)
+
+    quality_report = build_quality_report(dataset, duplicate_count, problems)
+    print()
+    for line in quality_report:
+        print(line)
+    save_report(quality_report, QUALITY_REPORT_FILE)
 
 
 main()
