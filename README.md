@@ -137,3 +137,16 @@ Sales CSV Analyzer using Pandas (read_csv and to_csv).
 **Features:** Load a CSV, dataset information, first and last records, total revenue,
 highest-value order, analyzed CSV with an Order_Level column,
 bonus: user enters the CSV filename
+
+## Day 16: Data Inspection + Data Types
+Healthcare Dataset Auditor using Pandas.
+
+**Run:**
+1. `python Day16-Data-Inspection/create_healthcare_data.py` (creates healthcare_data.csv with intentional data problems)
+2. `python Day16-Data-Inspection/healthcare_auditor.py`
+
+**Requires:** `pip install pandas`
+
+**Features:** Dataset shape, data types, missing values, duplicate patients, invalid records
+(incorrect ages, text in number columns, invalid dates), audit report file,
+bonus: automatic Data Quality Report with a quality score

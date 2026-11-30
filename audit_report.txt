@@ -1,0 +1,32 @@
+===== HEALTHCARE DATASET AUDIT REPORT =====
+Dataset shape : 64 rows x 7 columns
+
+Data types:
+  Patient_ID          int64
+  Age                 str
+  Gender              str
+  Blood_Pressure      str
+  Glucose             float64
+  Weight              float64
+  Appointment_Date    str
+
+Missing values:
+  Patient_ID          0
+  Age                 0
+  Gender              0
+  Blood_Pressure      2
+  Glucose             4
+  Weight              4
+  Appointment_Date    0
+  Total missing : 10
+
+Duplicate patients (same Patient_ID): 4
+
+Invalid records:
+  Incorrect age values        : 4
+  Text in Age             : 2
+  Text in Blood_Pressure  : 1
+  Text in Glucose         : 0
+  Text in Weight          : 0
+  Invalid appointment dates   : 2
+  Rows with invalid values    : 9
