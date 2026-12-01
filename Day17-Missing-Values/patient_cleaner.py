@@ -3,7 +3,7 @@ import os
 
 DATASET_FILE = "patients_data.csv"
 CLEANED_FILE = "cleaned_patient_data.csv"
-REPORT_FILE = "cleaning_report.csv"
+REPORT_FILE = "cleaning_report.txt"
 
 NUMERIC_COLUMNS = ["Age", "Blood_Pressure", "Glucose", "BMI", "Cholesterol"]
 CATEGORICAL_STRATEGY = "mode"     
@@ -112,6 +112,31 @@ def compare_before_after(before, after):
     print(f"\nRows before: {len(before)}   Rows after: {len(after)}")
 
 
+def build_report(total_records, missing_before, missing_after, rows_removed):
+    if missing_after == 0:
+        status = "Completed (no missing values left)"
+    else:
+        status = "Incomplete (missing values remain)"
+
+    report = []
+    report.append("===== CLEANING REPORT =====")
+    report.append(f"Total Records: {total_records}")
+    report.append(f"Missing Values Before: {missing_before}")
+    report.append(f"Missing Values After: {missing_after}")
+    report.append(f"Rows Removed: {rows_removed}")
+    report.append(f"Cleaning Status: {status}")
+    return report
+
+
+def save_report(report, filename):
+    file = open(filename, "w", encoding="utf-8")
+    for line in report:
+        file.write(line + "\n")
+    file.close()
+
+    print(f"\nReport saved to {filename}")
+
+
 def main():
 
     patient_dataset = load_csv_file(DATASET_FILE)
@@ -130,6 +155,15 @@ def main():
 
     missing_after = detect_missing_values(cleaned, "AFTER CLEANING")
     compare_before_after(patient_dataset, cleaned)
+
+    cleaned.to_csv(CLEANED_FILE, index=False)
+    print(f"\nCleaned dataset saved to {CLEANED_FILE}")
+
+    report = build_report(len(patient_dataset), before_missing, missing_after, rows_removed)
+    print()
+    for line in report:
+        print(line)
+    save_report(report, REPORT_FILE)
 
 
 main()
