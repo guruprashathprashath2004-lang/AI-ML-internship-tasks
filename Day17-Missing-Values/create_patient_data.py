@@ -6,6 +6,8 @@ random.seed(42)
 PATIENT_COUNT = 500
 OUTPUT_FILE = "patients_data.csv"
 MISSING_PER_COLUMN = 50
+COLUMNS = ["Patient_ID", "Age", "Gender", "Blood_Pressure", "Glucose", "BMI", "Cholesterol"]
+    
 
 def create_dataset():
     datas = []
@@ -17,9 +19,9 @@ def create_dataset():
         bp = random.randint(90, 180)
         glucose = random.randint(70, 250)
         bmi = round(random.uniform(16, 40), 1)
-        cholosterol = random.randint(120, 300)
+        cholesterol = random.randint(120, 300)
 
-        datas.append([patient_id, age, gender, bp, glucose, bmi, cholosterol])
+        datas.append([patient_id, age, gender, bp, glucose, bmi, cholesterol])
 
     return datas
 
@@ -43,9 +45,18 @@ def add_missing_value(patient_dataset):
 
     return patient_dataset
 
+
+def save_dataset(patient_dataset):
+    save = pd.DataFrame(patient_dataset, columns=COLUMNS)
+    save.to_csv(OUTPUT_FILE, index=False)
+
+    print(f"{OUTPUT_FILE} created with {len(save)} records.")
+    print(f"Missing values created: {save.isnull().sum().sum()}")
+
+
 def main():
     patient_dataset = create_dataset()
     patient_dataset = add_missing_value(patient_dataset)
-    print(patient_dataset[498])
+    save_dataset(patient_dataset)
 
 main()
