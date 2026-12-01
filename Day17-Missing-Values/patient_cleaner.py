@@ -5,6 +5,10 @@ DATASET_FILE = "patients_data.csv"
 CLEANED_FILE = "cleaned_patient_data.csv"
 REPORT_FILE = "cleaning_report.csv"
 
+NUMERIC_COLUMNS = ["Age", "Blood_Pressure", "Glucose", "BMI", "Cholesterol"]
+CATEGORICAL_STRATEGY = "mode"     
+MIN_VALUES = 5     
+
 
 def load_csv_file(filename):
 
@@ -41,6 +45,27 @@ def detect_missing_values(patient_dataset, title):
     return total_missing
 
 
+def fill_numeric(patient_dataset):
+    print("\n|==== FILL NUMERIC COLUMNS (MEDIAN) ====|\n")
+
+    for column in NUMERIC_COLUMNS:
+        missing_count = patient_dataset[column].isnull().sum()
+        median = patient_dataset[column].median()
+
+        if column == "BMI":
+            fill_value = round(median, 1)
+        else:
+            fill_value = round(median)
+
+        patient_dataset[column] = patient_dataset[column].fillna(fill_value)
+
+        if column != "BMI":
+            patient_dataset[column] = patient_dataset[column].astype(int)    
+
+        print(f"{column:<16}: filled {missing_count} missing values with median {fill_value}")
+
+    return patient_dataset
+
 def main():
 
     patient_dataset = load_csv_file(DATASET_FILE)
@@ -51,6 +76,7 @@ def main():
     print(patient_dataset.shape)
 
     before_missing = detect_missing_values(patient_dataset, "Before cleaning")
+    cleaned = fill_numeric(cleaned)
 
 
 main()
