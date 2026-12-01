@@ -23,9 +23,29 @@ def create_dataset():
 
     return datas
 
+
+def add_missing_value(patient_dataset):
+    columns = [1, 2, 3, 4, 5, 6]
+
+    chosen_row = random.sample(range(495), 300)
+
+    for i, column in enumerate(columns):
+        start = i * MISSING_PER_COLUMN
+        end = start + MISSING_PER_COLUMN
+
+        for row in chosen_row[start:end]:
+            patient_dataset[row][column] = None
+
+
+    for row in range(495, 500):
+        for column in [1, 3, 4, 5]:
+            patient_dataset[row][column] = None
+
+    return patient_dataset
+
 def main():
     patient_dataset = create_dataset()
-    print(len(patient_dataset))
-    print(patient_dataset[0])
+    patient_dataset = add_missing_value(patient_dataset)
+    print(patient_dataset[498])
 
 main()
