@@ -83,6 +83,35 @@ def fill_categorical(patient_dataset):
     return patient_dataset
 
 
+def remove_bad_rows(patient_dataset):
+    before = len(patient_dataset)
+    patient_dataset = patient_dataset.dropna(thresh=MIN_VALUES)
+    removed = before - len(patient_dataset)
+
+    print("\n|==== REMOVE ROWS WITH TOO MANY MISSING VALUES ====|\n")
+    print(f"Rows before : {before}")
+    print(f"Rows after  : {len(patient_dataset)}")
+    print(f"Rows removed: {removed}  (rows with fewer than {MIN_VALUES} values)")
+    return patient_dataset, removed
+
+
+def compare_before_after(before, after):
+    print("\n|==== COMPARE BEFORE AND AFTER CLEANING ====|\n")
+    print(f"{'Column':<18}{'Missing Before':<16}{'Missing After':<15}{'Mean Before':<14}{'Mean After'}")
+    print("-" * 75)
+
+    for column in NUMERIC_COLUMNS:
+        missing_before = before[column].isnull().sum()
+        missing_after = after[column].isnull().sum()
+        mean_before = before[column].mean()
+        mean_after = after[column].mean()
+        print(f"{column:<18}{missing_before:<16}{missing_after:<15}{mean_before:<14.2f}{mean_after:.2f}")
+
+    print(f"\nGender counts before: Male {(before['Gender'] == 'Male').sum()}, Female {(before['Gender'] == 'Female').sum()}, Missing {before['Gender'].isnull().sum()}")
+    print(f"Gender counts after : Male {(after['Gender'] == 'Male').sum()}, Female {(after['Gender'] == 'Female').sum()}, Missing {after['Gender'].isnull().sum()}")
+    print(f"\nRows before: {len(before)}   Rows after: {len(after)}")
+
+
 def main():
 
     patient_dataset = load_csv_file(DATASET_FILE)
@@ -96,6 +125,9 @@ def main():
     cleaned = patient_dataset.copy()   
     cleaned = fill_numeric(cleaned)
     cleaned = fill_categorical(cleaned)
+    missing_after = detect_missing_values(cleaned, "AFTER CLEANING")
+    compare_before_after(patient_dataset, cleaned)
+
 
 
 main()
