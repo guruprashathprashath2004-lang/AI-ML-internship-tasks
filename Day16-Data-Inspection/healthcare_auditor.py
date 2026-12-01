@@ -3,7 +3,7 @@ import pandas as pd
 
 DATA_FILE = "healthcare_data.csv"
 AUDIT_REPORT_FILE = "audit_report.txt"
-QUALITY_REPORT_FILE = "data_quality_report"
+QUALITY_REPORT_FILE = "data_quality_report.txt"
 
 VALID_AGE_MIN = 0
 VALID_AGE_MAX = 120

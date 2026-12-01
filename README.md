@@ -150,3 +150,16 @@ Healthcare Dataset Auditor using Pandas.
 **Features:** Dataset shape, data types, missing values, duplicate patients, invalid records
 (incorrect ages, text in number columns, invalid dates), audit report file,
 bonus: automatic Data Quality Report with a quality score
+
+## Day 17: Missing Values
+Patient Data Cleaning System using Pandas (500 patient records).
+
+**Run:**
+1. `python Day17-Missing-Values/create_patient_data.py` (creates patient_data.csv with missing values)
+2. `python Day17-Missing-Values/patient_cleaner.py`
+
+**Requires:** `pip install pandas`
+
+**Features:** Detect missing values, missing count and percentage per column,
+remove rows with too many missing values, fill numeric columns with the median,
+fill Gender using mode, compare before and after, bonus: cleaning report

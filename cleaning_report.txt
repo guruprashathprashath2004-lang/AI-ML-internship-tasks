@@ -1,0 +1,6 @@
+===== CLEANING REPORT =====
+Total Records: 500
+Missing Values Before: 320
+Missing Values After: 0
+Rows Removed: 5
+Cleaning Status: Completed (no missing values left)
