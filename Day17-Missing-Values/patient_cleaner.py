@@ -66,6 +66,23 @@ def fill_numeric(patient_dataset):
 
     return patient_dataset
 
+
+def fill_categorical(patient_dataset):
+    print("\n|==== FILL CATEGORICAL COLUMN (Gender) ====|\n")
+
+    missing_count = patient_dataset["Gender"].isnull().sum()
+
+    if CATEGORICAL_STRATEGY == "mode":
+        fill_value = patient_dataset["Gender"].mode()[0]
+    else:
+        fill_value = "Unknown"
+
+    patient_dataset["Gender"] = patient_dataset["Gender"].fillna(fill_value)
+
+    print(f"Gender          : filled {missing_count} missing values with '{fill_value}' ({CATEGORICAL_STRATEGY})")
+    return patient_dataset
+
+
 def main():
 
     patient_dataset = load_csv_file(DATASET_FILE)
@@ -76,7 +93,9 @@ def main():
     print(patient_dataset.shape)
 
     before_missing = detect_missing_values(patient_dataset, "Before cleaning")
+    cleaned = patient_dataset.copy()   
     cleaned = fill_numeric(cleaned)
+    cleaned = fill_categorical(cleaned)
 
 
 main()
