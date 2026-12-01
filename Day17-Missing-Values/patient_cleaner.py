@@ -17,7 +17,7 @@ def load_csv_file(filename):
         return None
 
     patient_dataset = pd.read_csv(filename)
-    print(f"'{DATASET_FILE}' file loaded successfully.")
+    print(f"'{filename}' file loaded successfully.")
     return patient_dataset
 
 
@@ -117,17 +117,19 @@ def main():
     patient_dataset = load_csv_file(DATASET_FILE)
 
     if patient_dataset is None:
-        print("File is empty")
+        return
 
     print(patient_dataset.shape)
 
-    before_missing = detect_missing_values(patient_dataset, "Before cleaning")
-    cleaned = patient_dataset.copy()   
+    before_missing = detect_missing_values(patient_dataset, "BEFORE CLEANING")
+
+    cleaned = patient_dataset.copy()
+    cleaned, rows_removed = remove_bad_rows(cleaned)
     cleaned = fill_numeric(cleaned)
     cleaned = fill_categorical(cleaned)
+
     missing_after = detect_missing_values(cleaned, "AFTER CLEANING")
     compare_before_after(patient_dataset, cleaned)
-
 
 
 main()
