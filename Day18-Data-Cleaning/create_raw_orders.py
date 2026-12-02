@@ -1,0 +1,59 @@
+import random
+from datetime import datetime
+
+import pandas as pd
+
+random.seed(42)
+
+NUM_ORDERS = 1000
+OUTPUT_FILE = "raw_orders.csv"
+
+PRODUCTS = [
+    ["Laptop", "Electronics", 150000],
+    ["Smartphone", "Electronics", 90000],
+    ["Headphones", "Electronics", 12000],
+    ["Rice 5kg", "Groceries", 1500],
+    ["Tea Packet", "Groceries", 650],
+    ["Coconut Oil", "Groceries", 900],
+    ["T-Shirt", "Clothing", 2500],
+    ["Jeans", "Clothing", 6500],
+    ["Sarong", "Clothing", 3200],
+    ["Notebook", "Stationery", 350],
+    ["Pen Box", "Stationery", 450],
+    ["Backpack", "Stationery", 5500],
+]
+
+CITIES = ["Colombo", "Kandy", "Galle", "Jaffna", "Matara", "Kurunegala"]
+
+
+def create_clean_rows():
+    rows = []
+
+    for i in range(NUM_ORDERS):
+        order_id = f"ORD{10001 + i}"
+        customer_id = f"CUST{random.randint(101, 400)}"
+
+        item = random.choice(PRODUCTS)
+        product = item[0]
+        category = item[1]
+        price = item[2]
+
+        quantity = random.randint(1, 10)
+        city = random.choice(CITIES)
+
+        month = random.randint(1, 12)
+        day = random.randint(1, 28)
+        date = f"2026-{month:02d}-{day:02d}"
+
+        rows.append([order_id, customer_id, product, category, quantity, price, city, date])
+
+    return rows
+
+
+def main():
+    rows = create_clean_rows()
+    print(len(rows))
+    print(rows[0])
+
+
+main()
