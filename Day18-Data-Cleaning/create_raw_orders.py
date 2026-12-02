@@ -89,7 +89,16 @@ def add_problems(rows):
             row[7] = date_object.strftime("%d-%m-%Y")      # 05-01-2026
         else:
             row[7] = date_object.strftime("%d %b %Y")      # 05 Jan 2026
-            
+
+    # Duplicate orders: copy 25 rows that have no other problem
+    clean_positions = []
+    for i in range(NUM_ORDERS):
+        if i not in positions:
+            clean_positions.append(i)
+
+    for row_number in random.sample(clean_positions, 25):
+        rows.append(list(rows[row_number]))
+
     return rows
 
 
