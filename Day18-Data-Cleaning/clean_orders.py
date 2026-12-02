@@ -77,6 +77,22 @@ def remove_invalid_quantity(df, log):
     return df
 
 
+def fill_missing_price(df, log):
+    missing_before = df["Price"].isnull().sum()
+
+    for product in df["Product"].unique():
+        mask = df["Product"] == product
+        median_price = df.loc[mask, "Price"].median()
+        df.loc[mask & df["Price"].isnull(), "Price"] = median_price
+
+    missing_after = df["Price"].isnull().sum()
+
+    message = f"Filled {missing_before - missing_after} missing prices using the median price of the same product (missing now: {missing_after})"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -90,5 +106,6 @@ def main():
     df = remove_duplicates(df, log)
     df = standardize_city(df, log)
     df = remove_invalid_quantity(df, log)
+    df = fill_missing_price(df, log)
 
 main()
