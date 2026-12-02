@@ -141,12 +141,15 @@ def add_calculated_columns(df, log):
     return df
 
 
+
 def main():
     log = []
 
     df = load_data(RAW_FILE)
     if df is None:
         return
+
+    raw_rows = len(df)
 
     print("\n|==== CLEANING STEPS ====|\n")
     df = fix_column_names(df, log)
@@ -157,5 +160,20 @@ def main():
     df = fill_missing_price(df, log)
     df = fix_dates(df, log)
     df = add_calculated_columns(df, log)
+
+    df.to_csv(CLEAN_FILE, index=False)
+    message = f"Saved {CLEAN_FILE}: {len(df)} rows, {len(df.columns)} columns"
+    print(message)
+    log.append(message)
+
+    print("\n|==== FINAL CHECK ====|\n")
+    print(f"Rows: {raw_rows} (raw) -> {len(df)} (clean)")
+    print(f"Missing values left : {df.isnull().sum().sum()}")
+    print(f"Duplicate rows left : {df.duplicated().sum()}")
+    print(f"Invalid quantities  : {(df['Quantity'] <= 0).sum()}")
+    print("\nData types:")
+    print(df.dtypes)
+    print("\nFirst 5 rows:")
+    print(df.head(5).to_string())
 
 main()
