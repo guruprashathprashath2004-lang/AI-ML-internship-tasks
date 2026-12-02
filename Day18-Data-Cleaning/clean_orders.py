@@ -62,6 +62,21 @@ def standardize_city(df, log):
     return df
 
 
+def remove_invalid_quantity(df, log):
+    before = len(df)
+    df["Quantity"] = pd.to_numeric(df["Quantity"], errors="coerce")
+
+    df = df[df["Quantity"] > 0]            # sariyaana quantity mattum (NaN-um poidum)
+    df = df.reset_index(drop=True)
+    df["Quantity"] = df["Quantity"].astype(int)
+    removed = before - len(df)
+
+    message = f"Removed {removed} orders with invalid quantity (0, negative or not a number) ({before} -> {len(df)} rows)"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -74,5 +89,6 @@ def main():
 
     df = remove_duplicates(df, log)
     df = standardize_city(df, log)
+    df = remove_invalid_quantity(df, log)
 
 main()
