@@ -21,6 +21,24 @@ def load_data(filename):
     return df
 
 
+def fix_column_names(df, log):
+    new_names = []
+    changes = []
+
+    for name in df.columns:
+        new_name = name.strip().replace(" ", "_")
+        new_names.append(new_name)
+        if new_name != name:
+            changes.append(f"{name} -> {new_name}")
+
+    df.columns = new_names
+
+    message = f"Fixed column names: {len(changes)} names changed ({', '.join(changes)})"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -28,7 +46,8 @@ def main():
     if df is None:
         return
 
-    print(df.head(3).to_string())
+    print("\n|==== CLEANING STEPS ====|\n")
+    df = fix_column_names(df, log)
 
 
 main()
