@@ -102,9 +102,18 @@ def add_problems(rows):
     return rows
 
 
+def save_rows(rows):
+    columns = ["Order ID", "Customer ID", "Product", "Category", "Quantity", "Price", "City", "Order Date"]
+    df = pd.DataFrame(rows, columns=columns)
+    df.to_csv(OUTPUT_FILE, index=False)
+
+    print(f"{OUTPUT_FILE} created with {len(df)} records.")
+
+
 def main():
     rows = create_clean_rows()
     rows = add_problems(rows)
-    print(len(rows))
+    save_rows(rows)
+
 
 main()
