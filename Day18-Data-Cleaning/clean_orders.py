@@ -39,6 +39,18 @@ def fix_column_names(df, log):
     return df
 
 
+def remove_duplicates(df, log):
+    before = len(df)
+    df = df.drop_duplicates()
+    df = df.reset_index(drop=True)
+    removed = before - len(df)
+
+    message = f"Removed {removed} duplicate orders ({before} -> {len(df)} rows)"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -48,6 +60,8 @@ def main():
 
     print("\n|==== CLEANING STEPS ====|\n")
     df = fix_column_names(df, log)
+
+    df = remove_duplicates(df, log)
 
 
 main()
