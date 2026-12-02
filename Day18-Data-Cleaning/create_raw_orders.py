@@ -69,6 +69,27 @@ def add_problems(rows):
     for k in range(len(invalid_quantity_rows)):
         rows[invalid_quantity_rows[k]][4] = bad_values[k % 4]
 
+        # Inconsistent city names
+    for k in range(len(messy_city_rows)):
+        row = rows[messy_city_rows[k]]
+        if k % 3 == 0:
+            row[6] = row[6].lower()            # colombo
+        elif k % 3 == 1:
+            row[6] = row[6].upper()            # COLOMBO
+        else:
+            row[6] = "  " + row[6] + " "       #   Colombo
+
+    # Incorrect date formats
+    for k in range(len(other_date_rows)):
+        row = rows[other_date_rows[k]]
+        date_object = datetime.strptime(row[7], "%Y-%m-%d")
+        if k % 3 == 0:
+            row[7] = date_object.strftime("%d/%m/%Y")      # 05/01/2026
+        elif k % 3 == 1:
+            row[7] = date_object.strftime("%d-%m-%Y")      # 05-01-2026
+        else:
+            row[7] = date_object.strftime("%d %b %Y")      # 05 Jan 2026
+            
     return rows
 
 
