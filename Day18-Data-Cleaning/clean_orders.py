@@ -1,0 +1,34 @@
+import os
+from datetime import datetime
+
+import pandas as pd
+
+RAW_FILE = "raw_orders.csv"
+CLEAN_FILE = "clean_orders.csv"
+LOG_FILE = "cleaning_log.txt"
+
+# Date formats (05/01/2026 = 5 January, DD/MM/YYYY)
+DATE_FORMATS = ["%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y"]
+
+
+def load_data(filename):
+    if not os.path.exists(filename):
+        print(f"File '{filename}' not found. Run create_raw_orders.py first.")
+        return None
+
+    df = pd.read_csv(filename)
+    print(f"Loaded '{filename}': {len(df)} rows, {len(df.columns)} columns")
+    return df
+
+
+def main():
+    log = []
+
+    df = load_data(RAW_FILE)
+    if df is None:
+        return
+
+    print(df.head(3).to_string())
+
+
+main()
