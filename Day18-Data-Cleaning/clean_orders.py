@@ -51,6 +51,17 @@ def remove_duplicates(df, log):
     return df
 
 
+def standardize_city(df, log):
+    old_cities = df["City"].copy()
+    df["City"] = df["City"].str.strip().str.title()
+    changed = (old_cities != df["City"]).sum()
+
+    message = f"Standardized City names (strip spaces + proper case): {changed} values changed, {df['City'].nunique()} cities now {sorted(df['City'].unique().tolist())}"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -62,6 +73,6 @@ def main():
     df = fix_column_names(df, log)
 
     df = remove_duplicates(df, log)
-
+    df = standardize_city(df, log)
 
 main()
