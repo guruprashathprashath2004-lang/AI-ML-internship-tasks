@@ -141,6 +141,18 @@ def add_calculated_columns(df, log):
     return df
 
 
+def save_log(log, filename):
+    file = open(filename, "w", encoding="utf-8")
+
+    file.write("===== CLEANING LOG =====\n")
+    step = 1
+    for line in log:
+        file.write(f"Step {step}: {line}\n")
+        step = step + 1
+
+    file.close()
+    print(f"\nCleaning log saved to {filename}")
+
 
 def main():
     log = []
@@ -153,7 +165,6 @@ def main():
 
     print("\n|==== CLEANING STEPS ====|\n")
     df = fix_column_names(df, log)
-
     df = remove_duplicates(df, log)
     df = standardize_city(df, log)
     df = remove_invalid_quantity(df, log)
@@ -175,5 +186,8 @@ def main():
     print(df.dtypes)
     print("\nFirst 5 rows:")
     print(df.head(5).to_string())
+
+    save_log(log, LOG_FILE)
+
 
 main()
