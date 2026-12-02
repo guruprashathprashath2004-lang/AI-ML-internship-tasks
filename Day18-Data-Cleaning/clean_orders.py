@@ -93,6 +93,43 @@ def fill_missing_price(df, log):
     return df
 
 
+def fix_date(text):
+    if pd.isnull(text):
+        return None
+
+    for date_format in DATE_FORMATS:
+        try:
+            return datetime.strptime(text.strip(), date_format).strftime("%Y-%m-%d")
+        except ValueError:
+            pass
+
+    return None
+
+
+def fix_dates(df, log):
+    old_dates = df["Order_Date"].tolist()
+    fixed_dates = []
+    changed = 0
+
+    for text in old_dates:
+        fixed = fix_date(text)
+        fixed_dates.append(fixed)
+        if fixed != text:
+            changed = changed + 1
+
+    df["Order_Date"] = pd.to_datetime(fixed_dates, errors="coerce")
+
+    before = len(df)
+    df = df.dropna(subset=["Order_Date"])
+    df = df.reset_index(drop=True)
+    removed = before - len(df)
+
+    message = f"Converted Order_Date to YYYY-MM-DD: {changed} dates reformatted, {removed} invalid dates removed"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -107,5 +144,6 @@ def main():
     df = standardize_city(df, log)
     df = remove_invalid_quantity(df, log)
     df = fill_missing_price(df, log)
+    df = fix_dates(df, log)
 
 main()
