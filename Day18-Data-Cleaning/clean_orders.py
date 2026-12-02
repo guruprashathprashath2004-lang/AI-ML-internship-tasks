@@ -130,6 +130,17 @@ def fix_dates(df, log):
     return df
 
 
+def add_calculated_columns(df, log):
+    df["Total"] = df["Quantity"] * df["Price"]
+    df["Order_Month"] = df["Order_Date"].dt.month
+    df["Order_Year"] = df["Order_Date"].dt.year
+
+    message = "Added calculated columns: Total (Quantity x Price), Order_Month, Order_Year"
+    print(message)
+    log.append(message)
+    return df
+
+
 def main():
     log = []
 
@@ -145,5 +156,6 @@ def main():
     df = remove_invalid_quantity(df, log)
     df = fill_missing_price(df, log)
     df = fix_dates(df, log)
+    df = add_calculated_columns(df, log)
 
 main()
