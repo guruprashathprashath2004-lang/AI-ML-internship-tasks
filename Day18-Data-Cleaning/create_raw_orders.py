@@ -50,10 +50,31 @@ def create_clean_rows():
     return rows
 
 
+def add_problems(rows):
+
+    # 330 different rows, each row gets only ONE problem
+    positions = random.sample(range(NUM_ORDERS), 330)
+
+    missing_price_rows = positions[0:30]
+    invalid_quantity_rows = positions[30:50]
+    messy_city_rows = positions[50:200]
+    other_date_rows = positions[200:330]
+
+    # Missing prices
+    for row_number in missing_price_rows:
+        rows[row_number][5] = None
+
+    # Invalid quantities (0 or negative)
+    bad_values = [0, -1, -2, -5]
+    for k in range(len(invalid_quantity_rows)):
+        rows[invalid_quantity_rows[k]][4] = bad_values[k % 4]
+
+    return rows
+
+
 def main():
     rows = create_clean_rows()
+    rows = add_problems(rows)
     print(len(rows))
-    print(rows[0])
-
 
 main()
