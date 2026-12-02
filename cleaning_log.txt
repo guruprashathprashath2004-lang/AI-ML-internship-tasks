@@ -1,0 +1,9 @@
+===== CLEANING LOG =====
+Step 1: Fixed column names: 3 names changed (Order ID -> Order_ID, Customer ID -> Customer_ID, Order Date -> Order_Date)
+Step 2: Removed 25 duplicate orders (1025 -> 1000 rows)
+Step 3: Standardized City names (strip spaces + proper case): 150 values changed, 6 cities now ['Colombo', 'Galle', 'Jaffna', 'Kandy', 'Kurunegala', 'Matara']
+Step 4: Removed 20 orders with invalid quantity (0, negative or not a number) (1000 -> 980 rows)
+Step 5: Filled 30 missing prices using the median price of the same product (missing now: 0)
+Step 6: Converted Order_Date to YYYY-MM-DD: 130 dates reformatted, 0 invalid dates removed
+Step 7: Added calculated columns: Total (Quantity x Price), Order_Month, Order_Year
+Step 8: Saved clean_orders.csv: 980 rows, 11 columns

@@ -1,0 +1,1026 @@
+Order ID,Customer ID,Product,Category,Quantity,Price,City,Order Date
+ORD10001,CUST158,Laptop,Electronics,5,150000.0,Kandy,05/04/2026
+ORD10002,CUST153,Pen Box,Stationery,9,450.0,Colombo,2026-10-14
+ORD10003,CUST117,Laptop,Electronics,2,150000.0,Kandy,2026-04-17
+ORD10004,CUST114,Sarong,Clothing,4,3200.0,Kurunegala,2026-11-23
+ORD10005,CUST380,T-Shirt,Clothing,4,2500.0,Jaffna,2026-10-09
+ORD10006,CUST104,Headphones,Electronics,7,12000.0,Galle,2026-05-05
+ORD10007,CUST211,Coconut Oil,Groceries,2,900.0,Colombo,2026-07-04
+ORD10008,CUST284,Coconut Oil,Groceries,10,900.0,Galle,24-01-2026
+ORD10009,CUST336,Sarong,Clothing,2,3200.0,Jaffna,18 Feb 2026
+ORD10010,CUST251,Pen Box,Stationery,10,,Galle,2026-10-07
+ORD10011,CUST136,Laptop,Electronics,4,150000.0,Galle,28 Feb 2026
+ORD10012,CUST220,Smartphone,Electronics,7,90000.0,Galle,2026-08-21
+ORD10013,CUST287,Headphones,Electronics,6,12000.0,Galle,22 Apr 2026
+ORD10014,CUST237,Backpack,Stationery,2,5500.0,Matara,2026-11-06
+ORD10015,CUST374,Backpack,Stationery,4,5500.0,Kandy,2026-08-13
+ORD10016,CUST239,Pen Box,Stationery,9,450.0,Kandy,11/11/2026
+ORD10017,CUST129,Rice 5kg,Groceries,1,1500.0,Galle,2026-07-09
+ORD10018,CUST134,Rice 5kg,Groceries,10,1500.0,Kurunegala,2026-06-07
+ORD10019,CUST356,T-Shirt,Clothing,8,2500.0,Kandy,2026-05-05
+ORD10020,CUST227,Backpack,Stationery,9,5500.0,Matara,24/05/2026
+ORD10021,CUST400,T-Shirt,Clothing,-5,2500.0,Jaffna,2026-06-08
+ORD10022,CUST171,Sarong,Clothing,8,3200.0,Colombo,2026-01-28
+ORD10023,CUST157,Headphones,Electronics,3,12000.0,Kurunegala,20-07-2026
+ORD10024,CUST133,T-Shirt,Clothing,7,2500.0,matara,2026-08-17
+ORD10025,CUST229,Sarong,Clothing,1,3200.0,Kurunegala,2026-12-04
+ORD10026,CUST375,Tea Packet,Groceries,6,650.0,Colombo,2026-05-14
+ORD10027,CUST181,Jeans,Clothing,1,6500.0,KURUNEGALA,2026-12-09
+ORD10028,CUST357,Headphones,Electronics,9,12000.0,Colombo,2026-11-10
+ORD10029,CUST360,Notebook,Stationery,4,350.0,Kandy,2026-06-25
+ORD10030,CUST183,Sarong,Clothing,9,3200.0,COLOMBO,2026-10-11
+ORD10031,CUST351,Laptop,Electronics,2,150000.0,Galle,2026-05-08
+ORD10032,CUST130,Rice 5kg,Groceries,10,1500.0,Colombo,2026-02-24
+ORD10033,CUST349,Smartphone,Electronics,9,90000.0,Kandy,22/03/2026
+ORD10034,CUST344,Sarong,Clothing,3,3200.0,Galle,2026-09-28
+ORD10035,CUST317,Rice 5kg,Groceries,9,1500.0,Kurunegala,07 Dec 2026
+ORD10036,CUST260,T-Shirt,Clothing,6,2500.0,  Jaffna ,2026-09-15
+ORD10037,CUST162,Rice 5kg,Groceries,4,1500.0,Colombo,2026-06-01
+ORD10038,CUST384,Rice 5kg,Groceries,10,1500.0,Kandy,2026-01-03
+ORD10039,CUST131,Rice 5kg,Groceries,2,1500.0,Colombo,2026-06-03
+ORD10040,CUST364,Rice 5kg,Groceries,5,1500.0,Kurunegala,2026-08-07
+ORD10041,CUST377,Headphones,Electronics,10,12000.0,Matara,2026-08-08
+ORD10042,CUST343,T-Shirt,Clothing,4,2500.0,Colombo,2026-02-22
+ORD10043,CUST321,Coconut Oil,Groceries,7,900.0,Jaffna,2026-08-28
+ORD10044,CUST128,Pen Box,Stationery,2,450.0,Colombo,24/07/2026
+ORD10045,CUST274,Smartphone,Electronics,4,90000.0,Kandy,2026-04-18
+ORD10046,CUST330,Headphones,Electronics,7,12000.0,Kandy,2026-05-15
+ORD10047,CUST228,Smartphone,Electronics,8,90000.0,Matara,2026-02-02
+ORD10048,CUST377,Laptop,Electronics,2,150000.0,Kandy,2026-03-14
+ORD10049,CUST349,Jeans,Clothing,4,,Jaffna,2026-01-06
+ORD10050,CUST295,Laptop,Electronics,7,150000.0,Galle,2026-08-10
+ORD10051,CUST317,Backpack,Stationery,9,5500.0,Kurunegala,16 Dec 2026
+ORD10052,CUST180,Rice 5kg,Groceries,5,1500.0,Kandy,2026-01-19
+ORD10053,CUST378,Laptop,Electronics,6,150000.0,Colombo,2026-01-19
+ORD10054,CUST345,Sarong,Clothing,9,3200.0,Kandy,2026-01-17
+ORD10055,CUST142,Headphones,Electronics,2,12000.0,Matara,2026-02-22
+ORD10056,CUST221,T-Shirt,Clothing,2,2500.0,matara,2026-04-19
+ORD10057,CUST121,Notebook,Stationery,2,350.0,Jaffna,2026-11-19
+ORD10058,CUST390,Sarong,Clothing,6,3200.0,Galle,22-04-2026
+ORD10059,CUST261,Rice 5kg,Groceries,5,1500.0,Jaffna,2026-03-22
+ORD10060,CUST254,Jeans,Clothing,6,6500.0,Colombo,2026-01-15
+ORD10061,CUST389,Smartphone,Electronics,2,90000.0,Matara,2026-04-17
+ORD10062,CUST236,Headphones,Electronics,0,12000.0,Colombo,2026-04-12
+ORD10063,CUST246,Headphones,Electronics,8,12000.0,Matara,2026-12-10
+ORD10064,CUST371,Laptop,Electronics,9,150000.0,Galle,2026-11-04
+ORD10065,CUST169,Tea Packet,Groceries,2,650.0,Colombo,2026-12-18
+ORD10066,CUST180,Tea Packet,Groceries,5,650.0,matara,2026-04-23
+ORD10067,CUST276,Rice 5kg,Groceries,5,1500.0,Matara,2026-08-09
+ORD10068,CUST127,Smartphone,Electronics,7,90000.0,Galle,2026-01-01
+ORD10069,CUST271,Headphones,Electronics,5,12000.0,Kandy,2026-12-15
+ORD10070,CUST383,Backpack,Stationery,7,5500.0,Matara,2026-01-04
+ORD10071,CUST139,Backpack,Stationery,3,5500.0,Matara,27/01/2026
+ORD10072,CUST290,Notebook,Stationery,9,350.0,Kandy,2026-07-05
+ORD10073,CUST122,Tea Packet,Groceries,6,650.0,Colombo,2026-06-07
+ORD10074,CUST228,Pen Box,Stationery,2,450.0,galle,2026-09-28
+ORD10075,CUST309,Notebook,Stationery,3,350.0,Kandy,2026-03-26
+ORD10076,CUST191,T-Shirt,Clothing,1,2500.0,Kandy,2026-12-11
+ORD10077,CUST311,Pen Box,Stationery,4,450.0,Galle,2026-03-26
+ORD10078,CUST156,T-Shirt,Clothing,1,2500.0,Jaffna,2026-04-07
+ORD10079,CUST336,Coconut Oil,Groceries,5,900.0,Kandy,2026-04-01
+ORD10080,CUST199,T-Shirt,Clothing,6,2500.0,Galle,2026-02-25
+ORD10081,CUST243,Coconut Oil,Groceries,9,900.0,jaffna,2026-11-27
+ORD10082,CUST375,Coconut Oil,Groceries,1,900.0,COLOMBO,2026-05-06
+ORD10083,CUST398,Tea Packet,Groceries,1,650.0,Colombo,14 Oct 2026
+ORD10084,CUST277,Backpack,Stationery,6,5500.0,Jaffna,2026-10-17
+ORD10085,CUST160,T-Shirt,Clothing,10,2500.0,Kandy,2026-05-02
+ORD10086,CUST324,Laptop,Electronics,9,150000.0,matara,2026-11-24
+ORD10087,CUST201,Coconut Oil,Groceries,7,900.0,  Colombo ,2026-11-11
+ORD10088,CUST261,Pen Box,Stationery,2,450.0,Kurunegala,2026-05-17
+ORD10089,CUST259,Pen Box,Stationery,7,450.0,Galle,2026-07-23
+ORD10090,CUST252,Sarong,Clothing,3,3200.0,Kandy,2026-07-22
+ORD10091,CUST295,Pen Box,Stationery,3,450.0,Matara,2026-10-10
+ORD10092,CUST308,Sarong,Clothing,1,3200.0,galle,2026-05-07
+ORD10093,CUST321,Notebook,Stationery,10,350.0,Kurunegala,15-06-2026
+ORD10094,CUST327,Jeans,Clothing,4,6500.0,Matara,2026-08-26
+ORD10095,CUST187,Pen Box,Stationery,2,450.0,Galle,2026-09-22
+ORD10096,CUST272,Smartphone,Electronics,4,90000.0,Kurunegala,2026-05-08
+ORD10097,CUST202,Headphones,Electronics,1,12000.0,Colombo,16 Apr 2026
+ORD10098,CUST138,Jeans,Clothing,7,6500.0,  Kurunegala ,2026-10-07
+ORD10099,CUST297,Jeans,Clothing,-5,6500.0,Kandy,2026-03-21
+ORD10100,CUST103,Smartphone,Electronics,7,90000.0,Kandy,2026-03-26
+ORD10101,CUST366,Jeans,Clothing,1,6500.0,Matara,2026-04-28
+ORD10102,CUST163,Jeans,Clothing,3,,Jaffna,2026-11-17
+ORD10103,CUST387,Notebook,Stationery,6,350.0,Jaffna,2026-10-27
+ORD10104,CUST359,T-Shirt,Clothing,9,2500.0,Jaffna,2026-03-24
+ORD10105,CUST344,Jeans,Clothing,5,6500.0,Kandy,09/11/2026
+ORD10106,CUST367,Jeans,Clothing,4,6500.0,GALLE,2026-08-03
+ORD10107,CUST247,Rice 5kg,Groceries,5,1500.0,GALLE,2026-06-18
+ORD10108,CUST142,Headphones,Electronics,3,12000.0,Kandy,2026-07-23
+ORD10109,CUST179,Backpack,Stationery,4,5500.0,Colombo,2026-07-14
+ORD10110,CUST270,Sarong,Clothing,8,3200.0,Jaffna,2026-01-07
+ORD10111,CUST316,T-Shirt,Clothing,10,2500.0,Kurunegala,2026-01-28
+ORD10112,CUST395,T-Shirt,Clothing,8,2500.0,Colombo,2026-06-10
+ORD10113,CUST300,T-Shirt,Clothing,9,2500.0,Kurunegala,2026-12-18
+ORD10114,CUST213,Jeans,Clothing,4,6500.0,Galle,16-07-2026
+ORD10115,CUST115,T-Shirt,Clothing,6,2500.0,Kurunegala,2026-11-26
+ORD10116,CUST308,Backpack,Stationery,3,5500.0,Jaffna,2026-03-20
+ORD10117,CUST374,Laptop,Electronics,7,150000.0,Matara,2026-10-22
+ORD10118,CUST114,Smartphone,Electronics,7,90000.0,Kandy,2026-08-06
+ORD10119,CUST126,Tea Packet,Groceries,7,650.0,Galle,2026-04-15
+ORD10120,CUST268,Coconut Oil,Groceries,7,900.0,Galle,2026-07-09
+ORD10121,CUST142,Jeans,Clothing,1,6500.0,Kurunegala,2026-09-02
+ORD10122,CUST280,Rice 5kg,Groceries,2,1500.0,Kurunegala,2026-01-25
+ORD10123,CUST116,Rice 5kg,Groceries,4,1500.0,Colombo,2026-10-05
+ORD10124,CUST223,Headphones,Electronics,8,12000.0,Kurunegala,2026-02-19
+ORD10125,CUST212,Jeans,Clothing,5,6500.0,GALLE,2026-03-20
+ORD10126,CUST159,Headphones,Electronics,5,12000.0,Colombo,01/10/2026
+ORD10127,CUST260,Notebook,Stationery,7,350.0,Jaffna,2026-12-07
+ORD10128,CUST139,Notebook,Stationery,4,350.0,Colombo,2026-12-25
+ORD10129,CUST255,Pen Box,Stationery,10,450.0,COLOMBO,2026-10-26
+ORD10130,CUST122,Coconut Oil,Groceries,9,900.0,jaffna,2026-11-12
+ORD10131,CUST136,Sarong,Clothing,6,3200.0,Colombo,2026-07-27
+ORD10132,CUST351,Smartphone,Electronics,7,90000.0,Galle,2026-11-27
+ORD10133,CUST336,Backpack,Stationery,3,5500.0,Jaffna,2026-03-24
+ORD10134,CUST368,Pen Box,Stationery,5,450.0,Matara,2026-09-25
+ORD10135,CUST348,Jeans,Clothing,7,6500.0,KURUNEGALA,2026-10-09
+ORD10136,CUST266,Rice 5kg,Groceries,2,1500.0,Galle,2026-08-08
+ORD10137,CUST338,Notebook,Stationery,10,350.0,Kurunegala,2026-07-11
+ORD10138,CUST115,Jeans,Clothing,6,,Kandy,2026-08-07
+ORD10139,CUST282,Tea Packet,Groceries,6,650.0,galle,2026-10-23
+ORD10140,CUST242,Sarong,Clothing,1,3200.0,Matara,03/04/2026
+ORD10141,CUST224,Backpack,Stationery,7,5500.0,Jaffna,2026-09-25
+ORD10142,CUST224,Backpack,Stationery,8,5500.0,Kurunegala,2026-12-16
+ORD10143,CUST330,Laptop,Electronics,2,150000.0,Galle,2026-04-13
+ORD10144,CUST225,Tea Packet,Groceries,10,650.0,Galle,2026-08-18
+ORD10145,CUST372,Coconut Oil,Groceries,7,900.0,Kurunegala,2026-09-11
+ORD10146,CUST281,Backpack,Stationery,8,5500.0,Galle,2026-05-09
+ORD10147,CUST219,Smartphone,Electronics,4,90000.0,Galle,2026-02-24
+ORD10148,CUST375,Backpack,Stationery,3,5500.0,Kandy,2026-04-24
+ORD10149,CUST348,Tea Packet,Groceries,10,650.0,matara,2026-10-10
+ORD10150,CUST152,Rice 5kg,Groceries,5,1500.0,Kandy,06/06/2026
+ORD10151,CUST255,Laptop,Electronics,9,150000.0,Kandy,2026-05-02
+ORD10152,CUST128,Sarong,Clothing,5,3200.0,Kurunegala,2026-03-21
+ORD10153,CUST352,Smartphone,Electronics,1,90000.0,Matara,2026-05-16
+ORD10154,CUST346,Jeans,Clothing,6,,Kandy,2026-01-09
+ORD10155,CUST345,Smartphone,Electronics,2,90000.0,Jaffna,03 Aug 2026
+ORD10156,CUST396,Pen Box,Stationery,1,450.0,Kandy,26-03-2026
+ORD10157,CUST389,Tea Packet,Groceries,2,650.0,Kandy,2026-02-18
+ORD10158,CUST314,Notebook,Stationery,10,350.0,Matara,2026-04-25
+ORD10159,CUST368,T-Shirt,Clothing,8,2500.0,Jaffna,2026-05-28
+ORD10160,CUST320,Tea Packet,Groceries,10,650.0,MATARA,2026-01-20
+ORD10161,CUST151,Rice 5kg,Groceries,4,1500.0,Galle,2026-11-03
+ORD10162,CUST181,Rice 5kg,Groceries,3,1500.0,Matara,2026-02-06
+ORD10163,CUST102,T-Shirt,Clothing,8,2500.0,Kurunegala,16-10-2026
+ORD10164,CUST250,Laptop,Electronics,4,150000.0,Galle,2026-12-10
+ORD10165,CUST333,Smartphone,Electronics,4,90000.0,Galle,2026-11-19
+ORD10166,CUST202,T-Shirt,Clothing,2,2500.0,  Matara ,2026-04-21
+ORD10167,CUST177,Tea Packet,Groceries,3,650.0,Colombo,2026-01-06
+ORD10168,CUST258,Notebook,Stationery,10,,Galle,2026-08-04
+ORD10169,CUST340,Backpack,Stationery,5,5500.0,Kurunegala,2026-07-09
+ORD10170,CUST357,Sarong,Clothing,8,3200.0,Jaffna,2026-02-20
+ORD10171,CUST121,T-Shirt,Clothing,6,2500.0,  Matara ,2026-05-01
+ORD10172,CUST147,Rice 5kg,Groceries,10,1500.0,  Matara ,2026-01-25
+ORD10173,CUST238,Notebook,Stationery,1,350.0,Kandy,2026-08-17
+ORD10174,CUST327,Tea Packet,Groceries,3,650.0,Matara,2026-07-21
+ORD10175,CUST352,Smartphone,Electronics,8,90000.0,galle,2026-07-11
+ORD10176,CUST265,Pen Box,Stationery,2,450.0,Kandy,2026-06-14
+ORD10177,CUST354,Tea Packet,Groceries,7,650.0,Matara,2026-01-15
+ORD10178,CUST146,Coconut Oil,Groceries,5,900.0,Galle,2026-02-25
+ORD10179,CUST307,Sarong,Clothing,1,3200.0,kurunegala,2026-09-15
+ORD10180,CUST312,Laptop,Electronics,4,150000.0,Matara,2026-06-20
+ORD10181,CUST356,Pen Box,Stationery,8,,Colombo,2026-04-09
+ORD10182,CUST382,Headphones,Electronics,5,12000.0,jaffna,2026-12-16
+ORD10183,CUST163,Laptop,Electronics,10,150000.0,Kandy,2026-12-06
+ORD10184,CUST260,Sarong,Clothing,1,3200.0,Matara,2026-07-03
+ORD10185,CUST216,Smartphone,Electronics,8,90000.0,Colombo,2026-11-27
+ORD10186,CUST179,Jeans,Clothing,5,6500.0,Matara,09-12-2026
+ORD10187,CUST313,Jeans,Clothing,8,6500.0,Kandy,18-08-2026
+ORD10188,CUST175,T-Shirt,Clothing,4,2500.0,Matara,2026-09-24
+ORD10189,CUST170,Smartphone,Electronics,5,90000.0,JAFFNA,2026-06-26
+ORD10190,CUST360,Tea Packet,Groceries,1,650.0,Galle,2026-12-10
+ORD10191,CUST397,Pen Box,Stationery,8,450.0,Kandy,18 Aug 2026
+ORD10192,CUST348,Coconut Oil,Groceries,6,900.0,Matara,2026-09-13
+ORD10193,CUST334,Coconut Oil,Groceries,4,900.0,Kurunegala,19 Apr 2026
+ORD10194,CUST297,Rice 5kg,Groceries,7,1500.0,Colombo,24-06-2026
+ORD10195,CUST343,Backpack,Stationery,7,5500.0,Jaffna,2026-11-26
+ORD10196,CUST178,Jeans,Clothing,1,6500.0,Kandy,2026-09-19
+ORD10197,CUST270,Smartphone,Electronics,8,90000.0,Colombo,15 Sep 2026
+ORD10198,CUST108,Backpack,Stationery,3,5500.0,Jaffna,2026-11-05
+ORD10199,CUST139,Jeans,Clothing,5,6500.0,Galle,2026-10-23
+ORD10200,CUST304,Pen Box,Stationery,2,450.0,Galle,2026-11-28
+ORD10201,CUST374,T-Shirt,Clothing,6,2500.0,Kurunegala,2026-12-25
+ORD10202,CUST350,Sarong,Clothing,1,3200.0,Matara,2026-02-08
+ORD10203,CUST248,Rice 5kg,Groceries,2,1500.0,Jaffna,2026-02-25
+ORD10204,CUST152,Jeans,Clothing,3,6500.0,kurunegala,2026-05-01
+ORD10205,CUST124,Coconut Oil,Groceries,1,900.0,Galle,2026-06-12
+ORD10206,CUST321,Headphones,Electronics,4,12000.0,Matara,2026-07-19
+ORD10207,CUST193,Headphones,Electronics,3,12000.0,Colombo,2026-10-28
+ORD10208,CUST296,Notebook,Stationery,4,350.0,Jaffna,2026-10-05
+ORD10209,CUST219,Jeans,Clothing,5,6500.0,Jaffna,2026-05-22
+ORD10210,CUST105,Jeans,Clothing,5,6500.0,Kurunegala,2026-09-06
+ORD10211,CUST138,Jeans,Clothing,6,6500.0,Matara,2026-05-21
+ORD10212,CUST318,Backpack,Stationery,5,5500.0,Jaffna,2026-05-07
+ORD10213,CUST297,Jeans,Clothing,2,6500.0,Kandy,2026-07-19
+ORD10214,CUST284,Notebook,Stationery,5,350.0,Kurunegala,01 May 2026
+ORD10215,CUST303,Tea Packet,Groceries,1,650.0,Matara,2026-11-25
+ORD10216,CUST126,Notebook,Stationery,8,350.0,GALLE,2026-04-20
+ORD10217,CUST281,Rice 5kg,Groceries,4,1500.0,Matara,2026-05-22
+ORD10218,CUST171,Pen Box,Stationery,2,450.0,Kurunegala,2026-11-02
+ORD10219,CUST259,Jeans,Clothing,1,6500.0,Matara,2026-06-24
+ORD10220,CUST168,Smartphone,Electronics,5,90000.0,Galle,2026-12-14
+ORD10221,CUST190,Rice 5kg,Groceries,-1,1500.0,Matara,2026-06-17
+ORD10222,CUST357,Tea Packet,Groceries,3,650.0,Galle,2026-08-26
+ORD10223,CUST252,Backpack,Stationery,6,5500.0,Colombo,03 Aug 2026
+ORD10224,CUST173,Rice 5kg,Groceries,7,1500.0,Matara,2026-06-03
+ORD10225,CUST303,Laptop,Electronics,5,150000.0,Matara,2026-02-15
+ORD10226,CUST289,Pen Box,Stationery,5,450.0,Matara,27-07-2026
+ORD10227,CUST291,Smartphone,Electronics,4,90000.0,Jaffna,2026-01-20
+ORD10228,CUST388,Coconut Oil,Groceries,10,900.0,Kandy,2026-11-03
+ORD10229,CUST338,Backpack,Stationery,5,5500.0,Kurunegala,2026-07-04
+ORD10230,CUST172,Laptop,Electronics,1,150000.0,Galle,2026-08-04
+ORD10231,CUST150,Rice 5kg,Groceries,9,1500.0,Kandy,2026-07-15
+ORD10232,CUST290,Pen Box,Stationery,9,450.0,Jaffna,2026-10-24
+ORD10233,CUST180,T-Shirt,Clothing,2,2500.0,  Jaffna ,2026-10-14
+ORD10234,CUST244,Laptop,Electronics,6,150000.0,KANDY,2026-08-15
+ORD10235,CUST221,Coconut Oil,Groceries,2,900.0,kurunegala,2026-06-18
+ORD10236,CUST284,Laptop,Electronics,7,150000.0,Galle,2026-04-04
+ORD10237,CUST333,Smartphone,Electronics,4,90000.0,Kurunegala,20/11/2026
+ORD10238,CUST111,Laptop,Electronics,6,150000.0,Kandy,2026-03-26
+ORD10239,CUST390,Rice 5kg,Groceries,2,1500.0,Matara,19/04/2026
+ORD10240,CUST211,Rice 5kg,Groceries,6,1500.0,Kandy,2026-10-01
+ORD10241,CUST242,Headphones,Electronics,3,12000.0,matara,2026-05-26
+ORD10242,CUST190,Smartphone,Electronics,1,90000.0,Kandy,2026-01-12
+ORD10243,CUST222,Notebook,Stationery,6,350.0,Colombo,2026-03-09
+ORD10244,CUST127,Headphones,Electronics,7,12000.0,Matara,2026-02-24
+ORD10245,CUST133,Jeans,Clothing,8,6500.0,Galle,2026-09-19
+ORD10246,CUST156,Jeans,Clothing,9,6500.0,Kandy,02/10/2026
+ORD10247,CUST367,Tea Packet,Groceries,8,650.0,Kurunegala,2026-01-02
+ORD10248,CUST346,T-Shirt,Clothing,7,2500.0,Kurunegala,2026-02-16
+ORD10249,CUST328,Smartphone,Electronics,2,90000.0,Galle,2026-10-05
+ORD10250,CUST134,Headphones,Electronics,5,12000.0,Matara,2026-11-19
+ORD10251,CUST381,Backpack,Stationery,6,5500.0,Jaffna,2026-10-17
+ORD10252,CUST251,Jeans,Clothing,9,6500.0,Matara,2026-07-04
+ORD10253,CUST159,Pen Box,Stationery,9,450.0,Kurunegala,2026-04-14
+ORD10254,CUST332,Rice 5kg,Groceries,7,1500.0,GALLE,2026-08-13
+ORD10255,CUST313,Backpack,Stationery,2,5500.0,Galle,11-07-2026
+ORD10256,CUST231,Coconut Oil,Groceries,3,900.0,Kurunegala,03/08/2026
+ORD10257,CUST147,Smartphone,Electronics,2,,Jaffna,2026-02-24
+ORD10258,CUST291,Headphones,Electronics,9,12000.0,  Colombo ,2026-10-18
+ORD10259,CUST388,Coconut Oil,Groceries,2,900.0,Jaffna,2026-06-28
+ORD10260,CUST317,Backpack,Stationery,1,5500.0,Galle,2026-10-10
+ORD10261,CUST281,Smartphone,Electronics,-5,90000.0,Matara,2026-04-05
+ORD10262,CUST347,Rice 5kg,Groceries,2,1500.0,Galle,2026-09-12
+ORD10263,CUST159,Tea Packet,Groceries,10,650.0,Kandy,2026-07-28
+ORD10264,CUST388,Notebook,Stationery,-1,350.0,Kurunegala,2026-11-18
+ORD10265,CUST114,Notebook,Stationery,5,350.0,Colombo,2026-03-09
+ORD10266,CUST259,Coconut Oil,Groceries,6,900.0,Colombo,2026-03-28
+ORD10267,CUST174,Notebook,Stationery,-5,350.0,Colombo,2026-03-24
+ORD10268,CUST116,Smartphone,Electronics,9,90000.0,Kandy,2026-07-14
+ORD10269,CUST333,Coconut Oil,Groceries,3,900.0,  Galle ,2026-05-24
+ORD10270,CUST267,Notebook,Stationery,10,350.0,Colombo,05 Jan 2026
+ORD10271,CUST181,Notebook,Stationery,1,350.0,Kurunegala,2026-02-09
+ORD10272,CUST327,Pen Box,Stationery,7,450.0,Jaffna,2026-10-15
+ORD10273,CUST313,Tea Packet,Groceries,4,650.0,Matara,12 Feb 2026
+ORD10274,CUST321,Smartphone,Electronics,5,90000.0,KURUNEGALA,2026-11-19
+ORD10275,CUST350,Sarong,Clothing,5,3200.0,Colombo,2026-04-13
+ORD10276,CUST129,Laptop,Electronics,4,150000.0,Galle,25/04/2026
+ORD10277,CUST171,Tea Packet,Groceries,5,650.0,Galle,2026-02-01
+ORD10278,CUST355,Backpack,Stationery,7,5500.0,  Kandy ,2026-03-13
+ORD10279,CUST373,Backpack,Stationery,4,5500.0,matara,2026-09-27
+ORD10280,CUST282,Smartphone,Electronics,7,90000.0,Kurunegala,2026-01-14
+ORD10281,CUST110,Jeans,Clothing,2,6500.0,Galle,2026-10-14
+ORD10282,CUST394,T-Shirt,Clothing,7,2500.0,Galle,2026-02-13
+ORD10283,CUST111,Coconut Oil,Groceries,3,900.0,Matara,2026-08-27
+ORD10284,CUST286,Smartphone,Electronics,7,90000.0,Colombo,2026-04-14
+ORD10285,CUST306,Sarong,Clothing,2,3200.0,Jaffna,2026-05-24
+ORD10286,CUST274,Rice 5kg,Groceries,6,1500.0,Kandy,2026-02-17
+ORD10287,CUST159,Sarong,Clothing,9,3200.0,Kandy,2026-06-12
+ORD10288,CUST176,Rice 5kg,Groceries,2,1500.0,Kandy,2026-05-07
+ORD10289,CUST189,Notebook,Stationery,3,350.0,Kurunegala,06-02-2026
+ORD10290,CUST353,Jeans,Clothing,10,6500.0,Matara,2026-08-22
+ORD10291,CUST390,Pen Box,Stationery,10,450.0,galle,2026-11-11
+ORD10292,CUST178,Jeans,Clothing,2,6500.0,  Jaffna ,2026-08-21
+ORD10293,CUST256,Tea Packet,Groceries,10,650.0,Colombo,2026-06-17
+ORD10294,CUST138,Tea Packet,Groceries,8,650.0,jaffna,2026-01-02
+ORD10295,CUST289,Tea Packet,Groceries,2,650.0,Kurunegala,2026-02-20
+ORD10296,CUST360,T-Shirt,Clothing,8,2500.0,Matara,2026-09-26
+ORD10297,CUST122,Jeans,Clothing,10,6500.0,Kurunegala,11/04/2026
+ORD10298,CUST344,Sarong,Clothing,3,3200.0,Colombo,2026-08-04
+ORD10299,CUST276,Backpack,Stationery,2,5500.0,  Matara ,2026-11-06
+ORD10300,CUST121,Rice 5kg,Groceries,8,1500.0,Jaffna,17-09-2026
+ORD10301,CUST182,Coconut Oil,Groceries,6,900.0,Galle,2026-07-14
+ORD10302,CUST274,Pen Box,Stationery,10,450.0,Colombo,2026-11-21
+ORD10303,CUST272,Smartphone,Electronics,6,90000.0,Colombo,2026-09-22
+ORD10304,CUST298,Tea Packet,Groceries,5,650.0,Kurunegala,2026-11-20
+ORD10305,CUST177,Coconut Oil,Groceries,2,900.0,Matara,2026-11-05
+ORD10306,CUST280,Tea Packet,Groceries,7,650.0,Kandy,2026-10-23
+ORD10307,CUST144,Tea Packet,Groceries,9,650.0,Jaffna,26-11-2026
+ORD10308,CUST269,Headphones,Electronics,9,,Colombo,2026-11-22
+ORD10309,CUST317,Sarong,Clothing,6,3200.0,Colombo,2026-06-10
+ORD10310,CUST193,Rice 5kg,Groceries,6,1500.0,Jaffna,2026-04-08
+ORD10311,CUST171,Headphones,Electronics,2,12000.0,Galle,17-02-2026
+ORD10312,CUST377,Backpack,Stationery,9,5500.0,Colombo,2026-11-11
+ORD10313,CUST168,Notebook,Stationery,7,350.0,Kandy,2026-03-06
+ORD10314,CUST185,Backpack,Stationery,8,5500.0,Colombo,2026-07-12
+ORD10315,CUST222,Jeans,Clothing,10,6500.0,Galle,2026-12-26
+ORD10316,CUST330,Rice 5kg,Groceries,9,1500.0,  Kandy ,2026-05-26
+ORD10317,CUST341,Rice 5kg,Groceries,6,1500.0,  Kurunegala ,2026-10-15
+ORD10318,CUST337,Tea Packet,Groceries,7,650.0,MATARA,2026-09-14
+ORD10319,CUST183,Rice 5kg,Groceries,10,1500.0,Kandy,2026-05-02
+ORD10320,CUST347,Coconut Oil,Groceries,9,900.0,Colombo,28 Dec 2026
+ORD10321,CUST365,Smartphone,Electronics,5,90000.0,Colombo,2026-03-09
+ORD10322,CUST331,Sarong,Clothing,3,3200.0,  Jaffna ,2026-02-08
+ORD10323,CUST331,Coconut Oil,Groceries,1,900.0,Jaffna,2026-01-13
+ORD10324,CUST358,Coconut Oil,Groceries,4,,Jaffna,2026-02-12
+ORD10325,CUST215,Laptop,Electronics,6,150000.0,colombo,2026-12-21
+ORD10326,CUST272,Headphones,Electronics,3,12000.0,Colombo,2026-05-27
+ORD10327,CUST342,Backpack,Stationery,3,5500.0,Kurunegala,2026-08-15
+ORD10328,CUST103,Smartphone,Electronics,1,90000.0,Galle,2026-04-27
+ORD10329,CUST177,Sarong,Clothing,10,3200.0,Matara,04 Jul 2026
+ORD10330,CUST248,Rice 5kg,Groceries,5,1500.0,Colombo,2026-01-08
+ORD10331,CUST315,Pen Box,Stationery,10,450.0,Jaffna,04/02/2026
+ORD10332,CUST356,Notebook,Stationery,9,350.0,Colombo,2026-11-17
+ORD10333,CUST395,Rice 5kg,Groceries,3,1500.0,GALLE,2026-07-01
+ORD10334,CUST281,Rice 5kg,Groceries,10,1500.0,  Jaffna ,2026-03-22
+ORD10335,CUST144,Sarong,Clothing,6,3200.0,Colombo,2026-09-18
+ORD10336,CUST360,Sarong,Clothing,9,3200.0,Colombo,2026-07-28
+ORD10337,CUST341,Laptop,Electronics,7,150000.0,Galle,2026-05-24
+ORD10338,CUST109,Coconut Oil,Groceries,2,900.0,Galle,2026-04-24
+ORD10339,CUST154,Notebook,Stationery,6,350.0,Kandy,12-01-2026
+ORD10340,CUST380,Coconut Oil,Groceries,3,900.0,Kurunegala,2026-08-23
+ORD10341,CUST346,Pen Box,Stationery,3,450.0,Kandy,2026-02-23
+ORD10342,CUST335,Laptop,Electronics,5,150000.0,Kandy,2026-01-26
+ORD10343,CUST203,Laptop,Electronics,-2,150000.0,Galle,2026-09-13
+ORD10344,CUST379,Jeans,Clothing,5,6500.0,Colombo,2026-11-07
+ORD10345,CUST247,Coconut Oil,Groceries,1,900.0,Kurunegala,2026-06-09
+ORD10346,CUST164,Coconut Oil,Groceries,7,900.0,  Jaffna ,2026-12-15
+ORD10347,CUST298,Coconut Oil,Groceries,3,900.0,Jaffna,2026-12-16
+ORD10348,CUST289,Sarong,Clothing,5,3200.0,Colombo,2026-12-14
+ORD10349,CUST141,T-Shirt,Clothing,10,2500.0,Kandy,2026-09-10
+ORD10350,CUST265,Smartphone,Electronics,2,90000.0,Galle,2026-11-10
+ORD10351,CUST257,Jeans,Clothing,10,6500.0,Kurunegala,06/07/2026
+ORD10352,CUST328,Coconut Oil,Groceries,8,900.0,colombo,2026-12-28
+ORD10353,CUST281,Notebook,Stationery,-2,350.0,Galle,2026-11-26
+ORD10354,CUST130,Smartphone,Electronics,7,90000.0,Galle,2026-09-26
+ORD10355,CUST182,Laptop,Electronics,3,150000.0,Matara,2026-11-26
+ORD10356,CUST325,Laptop,Electronics,3,150000.0,  Colombo ,2026-04-25
+ORD10357,CUST288,Coconut Oil,Groceries,7,900.0,Matara,2026-01-20
+ORD10358,CUST179,Pen Box,Stationery,8,450.0,Galle,2026-06-15
+ORD10359,CUST140,Notebook,Stationery,3,350.0,Matara,2026-06-13
+ORD10360,CUST261,Pen Box,Stationery,5,450.0,  Kandy ,2026-02-01
+ORD10361,CUST196,Jeans,Clothing,9,6500.0,Jaffna,2026-09-04
+ORD10362,CUST235,Tea Packet,Groceries,8,650.0,Kandy,2026-10-10
+ORD10363,CUST352,Rice 5kg,Groceries,2,1500.0,Kandy,2026-02-15
+ORD10364,CUST189,Backpack,Stationery,8,5500.0,colombo,2026-11-28
+ORD10365,CUST264,Pen Box,Stationery,6,450.0,Kurunegala,2026-02-18
+ORD10366,CUST378,Tea Packet,Groceries,5,650.0,KANDY,2026-12-23
+ORD10367,CUST190,Coconut Oil,Groceries,9,900.0,Kandy,2026-02-07
+ORD10368,CUST172,Rice 5kg,Groceries,8,1500.0,Colombo,2026-06-18
+ORD10369,CUST394,Coconut Oil,Groceries,-1,900.0,Matara,2026-03-20
+ORD10370,CUST145,Smartphone,Electronics,0,90000.0,Jaffna,2026-12-24
+ORD10371,CUST346,Sarong,Clothing,7,3200.0,Jaffna,2026-10-03
+ORD10372,CUST165,Coconut Oil,Groceries,2,900.0,jaffna,2026-08-22
+ORD10373,CUST365,Coconut Oil,Groceries,3,900.0,Matara,2026-11-19
+ORD10374,CUST194,Headphones,Electronics,7,12000.0,Matara,2026-01-27
+ORD10375,CUST164,Sarong,Clothing,3,3200.0,galle,2026-03-06
+ORD10376,CUST266,Backpack,Stationery,4,5500.0,Galle,2026-09-10
+ORD10377,CUST141,Tea Packet,Groceries,4,650.0,Kurunegala,2026-09-09
+ORD10378,CUST165,Pen Box,Stationery,5,450.0,Matara,2026-09-03
+ORD10379,CUST358,Pen Box,Stationery,3,450.0,Matara,2026-10-05
+ORD10380,CUST188,Pen Box,Stationery,10,450.0,Kurunegala,2026-10-11
+ORD10381,CUST389,Laptop,Electronics,1,150000.0,Colombo,21-01-2026
+ORD10382,CUST396,Tea Packet,Groceries,4,650.0,Matara,2026-07-20
+ORD10383,CUST116,Jeans,Clothing,9,6500.0,Galle,10/11/2026
+ORD10384,CUST348,Rice 5kg,Groceries,7,1500.0,Galle,2026-08-03
+ORD10385,CUST131,Headphones,Electronics,8,12000.0,Jaffna,2026-08-15
+ORD10386,CUST205,Coconut Oil,Groceries,10,900.0,Kandy,2026-06-28
+ORD10387,CUST264,Backpack,Stationery,6,5500.0,Jaffna,2026-03-25
+ORD10388,CUST290,Sarong,Clothing,9,3200.0,Colombo,08/06/2026
+ORD10389,CUST339,Smartphone,Electronics,5,90000.0,Jaffna,2026-04-05
+ORD10390,CUST150,Laptop,Electronics,5,150000.0,Jaffna,2026-10-14
+ORD10391,CUST228,Headphones,Electronics,6,12000.0,MATARA,2026-12-11
+ORD10392,CUST198,Headphones,Electronics,8,12000.0,Matara,2026-08-16
+ORD10393,CUST258,Jeans,Clothing,1,6500.0,Colombo,2026-07-17
+ORD10394,CUST335,Rice 5kg,Groceries,4,1500.0,Matara,2026-06-02
+ORD10395,CUST126,Tea Packet,Groceries,8,650.0,Matara,22 Nov 2026
+ORD10396,CUST341,Tea Packet,Groceries,9,650.0,Colombo,2026-02-14
+ORD10397,CUST169,Tea Packet,Groceries,6,650.0,Jaffna,2026-06-02
+ORD10398,CUST306,Laptop,Electronics,10,150000.0,Matara,2026-04-12
+ORD10399,CUST384,Tea Packet,Groceries,2,650.0,Jaffna,15-09-2026
+ORD10400,CUST382,Tea Packet,Groceries,10,650.0,KURUNEGALA,2026-10-04
+ORD10401,CUST166,Smartphone,Electronics,7,90000.0,Galle,2026-06-18
+ORD10402,CUST288,Headphones,Electronics,4,12000.0,Matara,13/09/2026
+ORD10403,CUST357,Laptop,Electronics,1,150000.0,Colombo,2026-03-23
+ORD10404,CUST271,Jeans,Clothing,9,6500.0,Jaffna,2026-03-20
+ORD10405,CUST364,Headphones,Electronics,6,12000.0,MATARA,2026-06-06
+ORD10406,CUST302,Notebook,Stationery,5,350.0,Matara,2026-06-17
+ORD10407,CUST361,Sarong,Clothing,8,3200.0,kurunegala,2026-10-10
+ORD10408,CUST344,Laptop,Electronics,6,,Galle,2026-11-04
+ORD10409,CUST314,Notebook,Stationery,5,350.0,Kurunegala,2026-12-21
+ORD10410,CUST114,Notebook,Stationery,8,350.0,Galle,2026-11-26
+ORD10411,CUST397,Notebook,Stationery,4,350.0,Kurunegala,2026-01-19
+ORD10412,CUST346,Headphones,Electronics,9,12000.0,Kurunegala,2026-12-20
+ORD10413,CUST295,Headphones,Electronics,4,12000.0,Colombo,2026-10-23
+ORD10414,CUST157,Rice 5kg,Groceries,1,1500.0,Jaffna,2026-06-14
+ORD10415,CUST178,T-Shirt,Clothing,4,2500.0,JAFFNA,2026-09-25
+ORD10416,CUST342,Backpack,Stationery,1,5500.0,Kurunegala,2026-03-17
+ORD10417,CUST207,Sarong,Clothing,6,3200.0,Kurunegala,2026-08-17
+ORD10418,CUST293,Coconut Oil,Groceries,3,900.0,Jaffna,2026-09-11
+ORD10419,CUST380,Coconut Oil,Groceries,5,900.0,Matara,2026-08-07
+ORD10420,CUST227,Tea Packet,Groceries,9,650.0,Galle,2026-04-10
+ORD10421,CUST248,Backpack,Stationery,4,5500.0,Kurunegala,2026-12-16
+ORD10422,CUST263,Jeans,Clothing,6,6500.0,matara,2026-12-09
+ORD10423,CUST248,Smartphone,Electronics,10,90000.0,KURUNEGALA,2026-09-13
+ORD10424,CUST303,Coconut Oil,Groceries,3,900.0,  Galle ,2026-01-10
+ORD10425,CUST141,Coconut Oil,Groceries,8,900.0,Kurunegala,2026-05-24
+ORD10426,CUST346,Rice 5kg,Groceries,4,1500.0,Matara,2026-05-18
+ORD10427,CUST240,Headphones,Electronics,2,12000.0,Matara,2026-12-19
+ORD10428,CUST223,Rice 5kg,Groceries,1,1500.0,Kurunegala,2026-09-08
+ORD10429,CUST220,Laptop,Electronics,2,150000.0,Jaffna,2026-06-23
+ORD10430,CUST342,Smartphone,Electronics,3,90000.0,Colombo,2026-09-06
+ORD10431,CUST309,Pen Box,Stationery,8,450.0,Jaffna,07-11-2026
+ORD10432,CUST248,Coconut Oil,Groceries,5,,Kurunegala,2026-01-25
+ORD10433,CUST146,Pen Box,Stationery,10,450.0,Kandy,24-09-2026
+ORD10434,CUST120,Headphones,Electronics,7,12000.0,Kandy,2026-01-27
+ORD10435,CUST304,Jeans,Clothing,3,6500.0,Kurunegala,2026-05-02
+ORD10436,CUST105,Tea Packet,Groceries,10,650.0,Matara,2026-02-11
+ORD10437,CUST246,Jeans,Clothing,9,6500.0,Matara,2026-08-05
+ORD10438,CUST359,Jeans,Clothing,5,6500.0,Kandy,2026-02-11
+ORD10439,CUST184,Backpack,Stationery,8,5500.0,Kurunegala,2026-05-23
+ORD10440,CUST196,Laptop,Electronics,6,150000.0,Galle,2026-10-22
+ORD10441,CUST199,Headphones,Electronics,10,12000.0,Kurunegala,27/07/2026
+ORD10442,CUST319,Sarong,Clothing,6,3200.0,Colombo,2026-07-22
+ORD10443,CUST149,Headphones,Electronics,3,12000.0,Jaffna,2026-06-08
+ORD10444,CUST104,Tea Packet,Groceries,7,650.0,Kandy,2026-08-25
+ORD10445,CUST237,Coconut Oil,Groceries,5,900.0,Matara,2026-12-19
+ORD10446,CUST106,Tea Packet,Groceries,6,650.0,  Kurunegala ,2026-04-02
+ORD10447,CUST161,Jeans,Clothing,5,6500.0,Kandy,2026-07-22
+ORD10448,CUST358,Backpack,Stationery,5,5500.0,Kurunegala,21-02-2026
+ORD10449,CUST252,Coconut Oil,Groceries,10,900.0,Kandy,05-04-2026
+ORD10450,CUST345,Headphones,Electronics,8,12000.0,Kurunegala,2026-10-12
+ORD10451,CUST313,Backpack,Stationery,9,5500.0,Jaffna,2026-09-26
+ORD10452,CUST212,Rice 5kg,Groceries,10,1500.0,Colombo,2026-09-15
+ORD10453,CUST371,Backpack,Stationery,6,5500.0,COLOMBO,2026-10-04
+ORD10454,CUST132,Sarong,Clothing,9,3200.0,KANDY,2026-10-18
+ORD10455,CUST177,Headphones,Electronics,6,12000.0,Matara,2026-08-04
+ORD10456,CUST206,Backpack,Stationery,10,5500.0,jaffna,2026-02-17
+ORD10457,CUST329,Laptop,Electronics,8,150000.0,Kandy,2026-09-14
+ORD10458,CUST334,Notebook,Stationery,1,350.0,MATARA,2026-08-22
+ORD10459,CUST258,Backpack,Stationery,1,5500.0,Jaffna,2026-05-27
+ORD10460,CUST102,Backpack,Stationery,4,5500.0,Matara,2026-02-02
+ORD10461,CUST317,Coconut Oil,Groceries,0,900.0,Matara,2026-01-03
+ORD10462,CUST342,Laptop,Electronics,5,150000.0,JAFFNA,2026-03-25
+ORD10463,CUST170,Pen Box,Stationery,7,450.0,Galle,2026-07-15
+ORD10464,CUST294,T-Shirt,Clothing,2,2500.0,Kurunegala,28 Nov 2026
+ORD10465,CUST377,Headphones,Electronics,6,12000.0,Colombo,2026-03-18
+ORD10466,CUST302,Sarong,Clothing,3,3200.0,Kurunegala,2026-04-27
+ORD10467,CUST102,Laptop,Electronics,5,150000.0,Jaffna,24/11/2026
+ORD10468,CUST379,T-Shirt,Clothing,9,2500.0,jaffna,2026-04-08
+ORD10469,CUST336,Coconut Oil,Groceries,3,900.0,Galle,2026-04-24
+ORD10470,CUST158,Laptop,Electronics,7,150000.0,Matara,2026-01-08
+ORD10471,CUST206,Smartphone,Electronics,2,90000.0,Matara,2026-01-15
+ORD10472,CUST125,Rice 5kg,Groceries,1,1500.0,Jaffna,08-08-2026
+ORD10473,CUST377,Rice 5kg,Groceries,1,1500.0,Kandy,2026-09-10
+ORD10474,CUST220,Backpack,Stationery,10,5500.0,Galle,2026-10-20
+ORD10475,CUST265,Rice 5kg,Groceries,5,1500.0,KANDY,2026-11-17
+ORD10476,CUST214,T-Shirt,Clothing,5,2500.0,Galle,2026-01-18
+ORD10477,CUST190,Pen Box,Stationery,7,450.0,Matara,2026-08-02
+ORD10478,CUST277,Pen Box,Stationery,7,450.0,Matara,2026-06-23
+ORD10479,CUST314,T-Shirt,Clothing,3,2500.0,GALLE,2026-07-06
+ORD10480,CUST376,Jeans,Clothing,4,6500.0,Kandy,2026-05-28
+ORD10481,CUST174,Jeans,Clothing,1,6500.0,Matara,14/07/2026
+ORD10482,CUST386,Sarong,Clothing,3,3200.0,Jaffna,09/04/2026
+ORD10483,CUST205,Coconut Oil,Groceries,2,900.0,Jaffna,2026-06-03
+ORD10484,CUST375,Backpack,Stationery,4,5500.0,Colombo,2026-05-13
+ORD10485,CUST121,Smartphone,Electronics,4,,Matara,2026-12-22
+ORD10486,CUST387,Rice 5kg,Groceries,8,1500.0,Kandy,2026-06-10
+ORD10487,CUST108,Rice 5kg,Groceries,4,1500.0,Kurunegala,2026-02-24
+ORD10488,CUST346,Rice 5kg,Groceries,0,1500.0,Kurunegala,2026-04-13
+ORD10489,CUST223,Sarong,Clothing,6,3200.0,Galle,15/07/2026
+ORD10490,CUST374,Pen Box,Stationery,6,450.0,Galle,2026-05-12
+ORD10491,CUST363,Jeans,Clothing,8,6500.0,Colombo,2026-12-16
+ORD10492,CUST264,Rice 5kg,Groceries,6,1500.0,Galle,2026-07-02
+ORD10493,CUST389,Rice 5kg,Groceries,3,1500.0,Colombo,2026-05-18
+ORD10494,CUST400,Notebook,Stationery,7,350.0,galle,2026-03-07
+ORD10495,CUST269,Rice 5kg,Groceries,7,1500.0,Matara,2026-04-16
+ORD10496,CUST382,Pen Box,Stationery,6,450.0,Galle,2026-08-24
+ORD10497,CUST352,Jeans,Clothing,3,6500.0,Kurunegala,2026-06-06
+ORD10498,CUST172,Backpack,Stationery,9,5500.0,Jaffna,2026-03-18
+ORD10499,CUST131,Sarong,Clothing,1,,Colombo,2026-11-02
+ORD10500,CUST104,T-Shirt,Clothing,3,2500.0,KURUNEGALA,2026-04-03
+ORD10501,CUST178,Laptop,Electronics,4,150000.0,Matara,2026-08-12
+ORD10502,CUST131,Notebook,Stationery,10,350.0,Jaffna,2026-11-16
+ORD10503,CUST109,Laptop,Electronics,9,150000.0,Matara,2026-07-01
+ORD10504,CUST109,Sarong,Clothing,5,3200.0,Matara,01-05-2026
+ORD10505,CUST358,Backpack,Stationery,7,5500.0,Kandy,2026-02-04
+ORD10506,CUST369,Headphones,Electronics,4,12000.0,Kandy,17-10-2026
+ORD10507,CUST230,Coconut Oil,Groceries,5,900.0,Jaffna,2026-02-12
+ORD10508,CUST308,Jeans,Clothing,10,6500.0,Kandy,2026-12-08
+ORD10509,CUST254,Pen Box,Stationery,2,450.0,Kurunegala,2026-11-25
+ORD10510,CUST117,Smartphone,Electronics,7,90000.0,Jaffna,2026-07-18
+ORD10511,CUST344,Laptop,Electronics,1,150000.0,Kurunegala,03/03/2026
+ORD10512,CUST356,T-Shirt,Clothing,6,,Matara,2026-02-17
+ORD10513,CUST122,Rice 5kg,Groceries,4,1500.0,Kurunegala,2026-10-16
+ORD10514,CUST239,Laptop,Electronics,2,150000.0,Kurunegala,2026-05-18
+ORD10515,CUST389,Pen Box,Stationery,1,450.0,Kandy,2026-06-01
+ORD10516,CUST207,Notebook,Stationery,3,350.0,Kurunegala,2026-07-03
+ORD10517,CUST254,Headphones,Electronics,10,12000.0,Kandy,2026-10-27
+ORD10518,CUST300,Pen Box,Stationery,9,450.0,Galle,2026-07-25
+ORD10519,CUST172,Backpack,Stationery,2,5500.0,Matara,2026-12-12
+ORD10520,CUST128,Smartphone,Electronics,7,90000.0,Kandy,2026-02-11
+ORD10521,CUST304,Coconut Oil,Groceries,1,900.0,Kurunegala,2026-05-26
+ORD10522,CUST331,Jeans,Clothing,4,6500.0,Galle,2026-09-13
+ORD10523,CUST322,Headphones,Electronics,10,12000.0,kurunegala,2026-07-03
+ORD10524,CUST252,Rice 5kg,Groceries,2,1500.0,Colombo,2026-05-05
+ORD10525,CUST295,Backpack,Stationery,3,5500.0,Kurunegala,2026-07-11
+ORD10526,CUST285,Smartphone,Electronics,2,90000.0,Colombo,2026-05-15
+ORD10527,CUST285,Tea Packet,Groceries,2,650.0,Kandy,2026-02-06
+ORD10528,CUST321,Jeans,Clothing,9,6500.0,Matara,2026-09-14
+ORD10529,CUST153,Laptop,Electronics,2,150000.0,Galle,2026-09-03
+ORD10530,CUST267,T-Shirt,Clothing,1,,Galle,2026-07-13
+ORD10531,CUST144,Backpack,Stationery,9,5500.0,Kandy,2026-10-17
+ORD10532,CUST187,Pen Box,Stationery,7,450.0,Kandy,2026-03-09
+ORD10533,CUST255,Tea Packet,Groceries,8,650.0,Kandy,2026-02-06
+ORD10534,CUST323,Tea Packet,Groceries,7,650.0,galle,2026-08-26
+ORD10535,CUST140,Coconut Oil,Groceries,5,900.0,Kandy,2026-12-21
+ORD10536,CUST354,Notebook,Stationery,10,350.0,Kandy,04-08-2026
+ORD10537,CUST170,Tea Packet,Groceries,1,650.0,JAFFNA,2026-06-27
+ORD10538,CUST295,Coconut Oil,Groceries,8,900.0,Galle,2026-07-27
+ORD10539,CUST170,Tea Packet,Groceries,6,650.0,Matara,2026-12-07
+ORD10540,CUST346,Coconut Oil,Groceries,3,900.0,  Jaffna ,2026-06-10
+ORD10541,CUST352,Notebook,Stationery,4,350.0,Galle,2026-07-09
+ORD10542,CUST302,Coconut Oil,Groceries,2,900.0,Matara,2026-04-19
+ORD10543,CUST380,Headphones,Electronics,9,12000.0,Colombo,2026-12-15
+ORD10544,CUST208,Jeans,Clothing,5,6500.0,Kurunegala,2026-02-27
+ORD10545,CUST310,Pen Box,Stationery,8,450.0,Kandy,10 Nov 2026
+ORD10546,CUST224,Tea Packet,Groceries,3,650.0,Kurunegala,2026-07-26
+ORD10547,CUST294,Smartphone,Electronics,8,,Matara,2026-08-19
+ORD10548,CUST306,Sarong,Clothing,9,3200.0,Kurunegala,18-07-2026
+ORD10549,CUST119,Coconut Oil,Groceries,9,900.0,Matara,2026-11-03
+ORD10550,CUST156,Rice 5kg,Groceries,6,1500.0,Kandy,2026-11-20
+ORD10551,CUST123,Notebook,Stationery,7,350.0,Galle,2026-07-04
+ORD10552,CUST106,Smartphone,Electronics,5,90000.0,  Kandy ,2026-09-24
+ORD10553,CUST366,Sarong,Clothing,10,3200.0,  Kurunegala ,2026-10-08
+ORD10554,CUST329,Coconut Oil,Groceries,7,900.0,  Jaffna ,2026-11-19
+ORD10555,CUST357,Headphones,Electronics,6,12000.0,Colombo,2026-08-04
+ORD10556,CUST252,T-Shirt,Clothing,2,2500.0,Colombo,2026-12-05
+ORD10557,CUST279,Tea Packet,Groceries,6,650.0,Jaffna,17 Apr 2026
+ORD10558,CUST348,Coconut Oil,Groceries,8,900.0,Colombo,2026-08-24
+ORD10559,CUST332,Coconut Oil,Groceries,2,900.0,Galle,2026-01-26
+ORD10560,CUST159,Laptop,Electronics,6,150000.0,Kurunegala,2026-02-22
+ORD10561,CUST185,Backpack,Stationery,4,5500.0,Matara,2026-03-18
+ORD10562,CUST182,Coconut Oil,Groceries,9,900.0,  Jaffna ,2026-08-08
+ORD10563,CUST308,Pen Box,Stationery,3,450.0,Kandy,22-11-2026
+ORD10564,CUST322,T-Shirt,Clothing,1,2500.0,Kurunegala,2026-10-07
+ORD10565,CUST331,Notebook,Stationery,7,350.0,Jaffna,2026-01-23
+ORD10566,CUST210,Rice 5kg,Groceries,5,1500.0,Kurunegala,2026-02-19
+ORD10567,CUST153,Sarong,Clothing,3,3200.0,Galle,2026-06-07
+ORD10568,CUST335,Smartphone,Electronics,5,90000.0,Kurunegala,2026-08-17
+ORD10569,CUST261,Notebook,Stationery,7,350.0,Matara,2026-07-19
+ORD10570,CUST159,Coconut Oil,Groceries,6,900.0,Jaffna,2026-10-06
+ORD10571,CUST253,Notebook,Stationery,-5,350.0,Colombo,2026-11-05
+ORD10572,CUST261,Smartphone,Electronics,4,90000.0,Galle,2026-02-06
+ORD10573,CUST292,Backpack,Stationery,3,5500.0,Matara,2026-07-14
+ORD10574,CUST171,Notebook,Stationery,-2,350.0,Jaffna,2026-03-16
+ORD10575,CUST376,Backpack,Stationery,3,5500.0,Matara,16/03/2026
+ORD10576,CUST248,Headphones,Electronics,3,,Galle,2026-08-20
+ORD10577,CUST128,Coconut Oil,Groceries,1,900.0,Jaffna,2026-03-07
+ORD10578,CUST297,Sarong,Clothing,9,3200.0,KURUNEGALA,2026-08-14
+ORD10579,CUST352,T-Shirt,Clothing,8,2500.0,Jaffna,2026-03-03
+ORD10580,CUST390,Laptop,Electronics,4,150000.0,Galle,2026-01-09
+ORD10581,CUST216,Sarong,Clothing,5,3200.0,Kandy,2026-08-19
+ORD10582,CUST354,Sarong,Clothing,9,,Colombo,2026-10-04
+ORD10583,CUST238,Sarong,Clothing,6,3200.0,Matara,2026-01-25
+ORD10584,CUST326,Sarong,Clothing,4,3200.0,Jaffna,2026-02-24
+ORD10585,CUST227,Tea Packet,Groceries,1,650.0,Jaffna,2026-05-12
+ORD10586,CUST145,Jeans,Clothing,2,6500.0,kandy,2026-04-26
+ORD10587,CUST280,Backpack,Stationery,10,5500.0,Kurunegala,2026-07-06
+ORD10588,CUST172,Rice 5kg,Groceries,4,1500.0,Colombo,2026-10-12
+ORD10589,CUST373,Tea Packet,Groceries,10,650.0,Matara,2026-03-11
+ORD10590,CUST250,Tea Packet,Groceries,10,650.0,  Galle ,2026-09-22
+ORD10591,CUST149,Headphones,Electronics,7,12000.0,COLOMBO,2026-05-28
+ORD10592,CUST165,Backpack,Stationery,3,5500.0,Kandy,2026-03-23
+ORD10593,CUST265,Rice 5kg,Groceries,7,1500.0,Jaffna,2026-03-19
+ORD10594,CUST238,Pen Box,Stationery,7,450.0,Jaffna,2026-08-03
+ORD10595,CUST148,T-Shirt,Clothing,9,2500.0,Kurunegala,2026-05-23
+ORD10596,CUST289,Jeans,Clothing,8,6500.0,Galle,2026-10-01
+ORD10597,CUST148,Backpack,Stationery,8,5500.0,Kurunegala,2026-11-23
+ORD10598,CUST284,Smartphone,Electronics,9,90000.0,Jaffna,2026-04-14
+ORD10599,CUST209,Jeans,Clothing,5,6500.0,Galle,2026-05-11
+ORD10600,CUST381,Notebook,Stationery,3,350.0,Matara,2026-08-26
+ORD10601,CUST276,Pen Box,Stationery,1,450.0,Colombo,2026-02-21
+ORD10602,CUST336,Laptop,Electronics,2,150000.0,  Kandy ,2026-08-15
+ORD10603,CUST101,T-Shirt,Clothing,4,2500.0,Kurunegala,2026-03-21
+ORD10604,CUST255,Headphones,Electronics,5,12000.0,Colombo,2026-11-12
+ORD10605,CUST229,Smartphone,Electronics,6,90000.0,Kurunegala,2026-11-06
+ORD10606,CUST127,T-Shirt,Clothing,5,2500.0,KURUNEGALA,2026-12-25
+ORD10607,CUST220,T-Shirt,Clothing,2,2500.0,Kurunegala,2026-02-01
+ORD10608,CUST210,Jeans,Clothing,2,6500.0,Kandy,2026-10-08
+ORD10609,CUST366,Pen Box,Stationery,8,450.0,Colombo,2026-01-23
+ORD10610,CUST276,Smartphone,Electronics,7,90000.0,Kurunegala,2026-03-16
+ORD10611,CUST137,Rice 5kg,Groceries,7,1500.0,Colombo,2026-12-26
+ORD10612,CUST153,Smartphone,Electronics,6,90000.0,  Galle ,2026-05-05
+ORD10613,CUST296,Headphones,Electronics,3,12000.0,Colombo,2026-09-19
+ORD10614,CUST105,Notebook,Stationery,3,350.0,Jaffna,2026-06-24
+ORD10615,CUST210,Pen Box,Stationery,3,450.0,Jaffna,2026-10-22
+ORD10616,CUST327,Rice 5kg,Groceries,2,1500.0,Colombo,2026-03-25
+ORD10617,CUST164,Notebook,Stationery,7,350.0,Galle,2026-07-11
+ORD10618,CUST172,Rice 5kg,Groceries,5,1500.0,Kurunegala,2026-02-08
+ORD10619,CUST384,Notebook,Stationery,10,350.0,Kurunegala,2026-10-10
+ORD10620,CUST114,Pen Box,Stationery,5,450.0,  Kandy ,2026-09-20
+ORD10621,CUST361,Rice 5kg,Groceries,7,1500.0,  Galle ,2026-11-02
+ORD10622,CUST223,Jeans,Clothing,7,6500.0,Colombo,2026-04-16
+ORD10623,CUST137,Sarong,Clothing,1,3200.0,Galle,2026-06-05
+ORD10624,CUST299,Notebook,Stationery,7,350.0,Galle,2026-09-22
+ORD10625,CUST189,Jeans,Clothing,2,6500.0,Colombo,2026-10-03
+ORD10626,CUST108,Tea Packet,Groceries,4,650.0,Colombo,2026-01-26
+ORD10627,CUST304,Sarong,Clothing,5,3200.0,Kurunegala,2026-12-17
+ORD10628,CUST313,T-Shirt,Clothing,7,2500.0,  Colombo ,2026-11-18
+ORD10629,CUST376,Notebook,Stationery,3,350.0,  Galle ,2026-02-10
+ORD10630,CUST141,Sarong,Clothing,4,3200.0,Kandy,2026-09-11
+ORD10631,CUST301,Notebook,Stationery,2,350.0,Galle,2026-12-14
+ORD10632,CUST223,Laptop,Electronics,4,150000.0,Colombo,2026-07-04
+ORD10633,CUST333,Notebook,Stationery,10,350.0,colombo,2026-05-22
+ORD10634,CUST190,Smartphone,Electronics,1,90000.0,Kurunegala,2026-03-23
+ORD10635,CUST106,Headphones,Electronics,8,12000.0,Galle,2026-09-17
+ORD10636,CUST233,Headphones,Electronics,6,12000.0,Kandy,2026-12-25
+ORD10637,CUST238,Backpack,Stationery,2,5500.0,Colombo,2026-06-26
+ORD10638,CUST320,Tea Packet,Groceries,9,650.0,Colombo,23 May 2026
+ORD10639,CUST396,Pen Box,Stationery,2,450.0,Jaffna,2026-08-17
+ORD10640,CUST285,Laptop,Electronics,8,150000.0,Matara,2026-03-12
+ORD10641,CUST181,Tea Packet,Groceries,2,650.0,Matara,24 Nov 2026
+ORD10642,CUST160,Rice 5kg,Groceries,9,1500.0,  Colombo ,2026-01-28
+ORD10643,CUST107,Rice 5kg,Groceries,1,1500.0,Jaffna,2026-06-13
+ORD10644,CUST177,Headphones,Electronics,1,12000.0,Matara,2026-12-24
+ORD10645,CUST315,Rice 5kg,Groceries,-2,1500.0,Kandy,2026-07-24
+ORD10646,CUST264,Tea Packet,Groceries,2,,Matara,2026-06-04
+ORD10647,CUST358,Pen Box,Stationery,1,450.0,  Kandy ,2026-04-26
+ORD10648,CUST365,Laptop,Electronics,7,150000.0,Colombo,2026-08-28
+ORD10649,CUST245,Tea Packet,Groceries,6,650.0,Colombo,2026-09-15
+ORD10650,CUST105,Coconut Oil,Groceries,4,900.0,Galle,2026-10-26
+ORD10651,CUST256,Backpack,Stationery,10,5500.0,Kandy,2026-08-12
+ORD10652,CUST353,Rice 5kg,Groceries,9,1500.0,kandy,2026-03-01
+ORD10653,CUST310,Laptop,Electronics,4,150000.0,Matara,21 Jun 2026
+ORD10654,CUST105,Coconut Oil,Groceries,1,900.0,Kurunegala,2026-07-28
+ORD10655,CUST258,Smartphone,Electronics,4,90000.0,  Matara ,2026-04-14
+ORD10656,CUST352,Laptop,Electronics,3,150000.0,kurunegala,2026-05-03
+ORD10657,CUST123,Rice 5kg,Groceries,9,1500.0,Jaffna,2026-12-12
+ORD10658,CUST335,Backpack,Stationery,2,5500.0,Matara,2026-02-17
+ORD10659,CUST169,Pen Box,Stationery,7,450.0,Colombo,2026-10-19
+ORD10660,CUST132,T-Shirt,Clothing,3,2500.0,Kandy,2026-05-09
+ORD10661,CUST262,T-Shirt,Clothing,6,2500.0,galle,2026-08-09
+ORD10662,CUST220,Smartphone,Electronics,4,90000.0,Kandy,04-10-2026
+ORD10663,CUST180,Smartphone,Electronics,3,90000.0,Jaffna,2026-08-11
+ORD10664,CUST309,Smartphone,Electronics,9,90000.0,Galle,2026-04-15
+ORD10665,CUST258,Jeans,Clothing,5,6500.0,COLOMBO,2026-02-06
+ORD10666,CUST256,Backpack,Stationery,10,5500.0,colombo,2026-04-27
+ORD10667,CUST268,Headphones,Electronics,2,12000.0,Kurunegala,2026-04-12
+ORD10668,CUST303,Sarong,Clothing,1,3200.0,Kurunegala,2026-05-09
+ORD10669,CUST190,Laptop,Electronics,7,150000.0,JAFFNA,2026-09-24
+ORD10670,CUST382,Rice 5kg,Groceries,2,1500.0,Jaffna,2026-02-26
+ORD10671,CUST172,Smartphone,Electronics,1,90000.0,colombo,2026-04-05
+ORD10672,CUST202,T-Shirt,Clothing,6,2500.0,Kurunegala,2026-11-21
+ORD10673,CUST144,Notebook,Stationery,10,350.0,Galle,2026-02-01
+ORD10674,CUST134,Rice 5kg,Groceries,8,1500.0,Kandy,2026-02-28
+ORD10675,CUST270,Smartphone,Electronics,1,90000.0,Jaffna,2026-01-06
+ORD10676,CUST394,T-Shirt,Clothing,7,2500.0,Jaffna,2026-01-13
+ORD10677,CUST319,Headphones,Electronics,6,12000.0,Kandy,2026-03-09
+ORD10678,CUST244,Jeans,Clothing,3,6500.0,COLOMBO,2026-10-20
+ORD10679,CUST226,Pen Box,Stationery,5,450.0,Jaffna,2026-07-18
+ORD10680,CUST346,Laptop,Electronics,2,150000.0,galle,2026-07-05
+ORD10681,CUST315,Rice 5kg,Groceries,9,1500.0,Kandy,2026-11-26
+ORD10682,CUST379,Laptop,Electronics,7,150000.0,Kurunegala,16-06-2026
+ORD10683,CUST379,Jeans,Clothing,6,6500.0,Matara,11 Sep 2026
+ORD10684,CUST299,Tea Packet,Groceries,3,650.0,Colombo,2026-06-20
+ORD10685,CUST213,Laptop,Electronics,5,150000.0,Colombo,2026-08-17
+ORD10686,CUST284,Notebook,Stationery,4,350.0,Kandy,2026-02-08
+ORD10687,CUST224,Tea Packet,Groceries,9,650.0,Kurunegala,2026-01-25
+ORD10688,CUST213,Notebook,Stationery,7,350.0,Galle,2026-03-06
+ORD10689,CUST222,Notebook,Stationery,6,350.0,Kurunegala,2026-12-12
+ORD10690,CUST115,Backpack,Stationery,6,5500.0,  Matara ,2026-10-05
+ORD10691,CUST389,Rice 5kg,Groceries,8,1500.0,Matara,2026-05-06
+ORD10692,CUST352,Laptop,Electronics,2,150000.0,Colombo,2026-04-20
+ORD10693,CUST213,Laptop,Electronics,9,150000.0,Jaffna,2026-01-11
+ORD10694,CUST204,Headphones,Electronics,6,12000.0,Kurunegala,2026-03-26
+ORD10695,CUST266,Laptop,Electronics,1,150000.0,Kandy,2026-10-23
+ORD10696,CUST173,Smartphone,Electronics,9,90000.0,GALLE,2026-02-12
+ORD10697,CUST303,Notebook,Stationery,2,350.0,Galle,2026-05-11
+ORD10698,CUST170,Headphones,Electronics,7,12000.0,Kurunegala,2026-08-21
+ORD10699,CUST263,Headphones,Electronics,9,12000.0,Kurunegala,2026-10-26
+ORD10700,CUST283,Rice 5kg,Groceries,10,1500.0,Kandy,2026-07-10
+ORD10701,CUST251,Headphones,Electronics,3,12000.0,Kurunegala,2026-01-23
+ORD10702,CUST394,T-Shirt,Clothing,10,2500.0,Colombo,20-03-2026
+ORD10703,CUST263,Notebook,Stationery,4,350.0,Kurunegala,2026-10-04
+ORD10704,CUST355,Headphones,Electronics,6,12000.0,Kurunegala,2026-02-08
+ORD10705,CUST278,Coconut Oil,Groceries,3,900.0,Kurunegala,27/02/2026
+ORD10706,CUST272,Jeans,Clothing,1,6500.0,Galle,2026-04-08
+ORD10707,CUST135,Coconut Oil,Groceries,5,900.0,Colombo,2026-12-01
+ORD10708,CUST125,T-Shirt,Clothing,8,,Kurunegala,2026-07-06
+ORD10709,CUST312,Jeans,Clothing,7,6500.0,Galle,2026-09-13
+ORD10710,CUST152,Jeans,Clothing,10,6500.0,Kurunegala,2026-11-08
+ORD10711,CUST184,Jeans,Clothing,2,6500.0,Colombo,01/05/2026
+ORD10712,CUST264,Tea Packet,Groceries,2,650.0,Colombo,2026-06-06
+ORD10713,CUST293,Headphones,Electronics,2,12000.0,Matara,2026-02-11
+ORD10714,CUST348,Backpack,Stationery,1,5500.0,Jaffna,2026-11-06
+ORD10715,CUST323,Headphones,Electronics,1,12000.0,COLOMBO,2026-06-07
+ORD10716,CUST198,T-Shirt,Clothing,9,2500.0,Kurunegala,2026-12-18
+ORD10717,CUST236,Pen Box,Stationery,5,450.0,Galle,2026-04-04
+ORD10718,CUST126,T-Shirt,Clothing,10,2500.0,MATARA,2026-08-05
+ORD10719,CUST128,Coconut Oil,Groceries,1,900.0,Jaffna,2026-02-10
+ORD10720,CUST346,Rice 5kg,Groceries,2,1500.0,Colombo,2026-04-06
+ORD10721,CUST250,Smartphone,Electronics,8,90000.0,Colombo,2026-05-26
+ORD10722,CUST304,Jeans,Clothing,8,6500.0,Kurunegala,2026-05-03
+ORD10723,CUST379,T-Shirt,Clothing,3,2500.0,Galle,2026-07-12
+ORD10724,CUST196,Jeans,Clothing,1,6500.0,Galle,2026-08-15
+ORD10725,CUST235,Rice 5kg,Groceries,5,1500.0,Matara,2026-01-05
+ORD10726,CUST150,Smartphone,Electronics,6,90000.0,Matara,2026-07-25
+ORD10727,CUST217,Sarong,Clothing,1,3200.0,Jaffna,2026-09-14
+ORD10728,CUST375,Pen Box,Stationery,8,450.0,matara,2026-04-16
+ORD10729,CUST254,Smartphone,Electronics,7,90000.0,Kurunegala,2026-01-17
+ORD10730,CUST393,Sarong,Clothing,10,3200.0,Kurunegala,2026-10-05
+ORD10731,CUST162,Jeans,Clothing,3,6500.0,Kandy,2026-04-26
+ORD10732,CUST199,Headphones,Electronics,1,12000.0,Jaffna,2026-02-22
+ORD10733,CUST323,Rice 5kg,Groceries,3,1500.0,Matara,11 May 2026
+ORD10734,CUST135,Smartphone,Electronics,7,90000.0,Matara,2026-07-18
+ORD10735,CUST267,Tea Packet,Groceries,9,650.0,Jaffna,2026-01-26
+ORD10736,CUST368,T-Shirt,Clothing,2,2500.0,Jaffna,2026-03-05
+ORD10737,CUST391,Notebook,Stationery,10,350.0,Colombo,2026-02-19
+ORD10738,CUST152,Tea Packet,Groceries,9,,Galle,2026-07-09
+ORD10739,CUST297,Pen Box,Stationery,8,450.0,Matara,2026-10-16
+ORD10740,CUST120,Headphones,Electronics,5,12000.0,Jaffna,2026-03-20
+ORD10741,CUST306,Laptop,Electronics,7,150000.0,Galle,2026-12-08
+ORD10742,CUST126,Backpack,Stationery,8,5500.0,Galle,2026-06-01
+ORD10743,CUST273,Tea Packet,Groceries,5,650.0,Galle,2026-08-28
+ORD10744,CUST151,Rice 5kg,Groceries,3,1500.0,Galle,2026-12-15
+ORD10745,CUST265,Tea Packet,Groceries,7,650.0,Matara,2026-11-03
+ORD10746,CUST197,Jeans,Clothing,4,6500.0,  Jaffna ,2026-12-16
+ORD10747,CUST365,Coconut Oil,Groceries,1,900.0,Matara,03-03-2026
+ORD10748,CUST260,Backpack,Stationery,9,5500.0,Jaffna,2026-03-25
+ORD10749,CUST369,Notebook,Stationery,1,350.0,Kandy,27 Apr 2026
+ORD10750,CUST203,Laptop,Electronics,4,150000.0,Colombo,2026-08-02
+ORD10751,CUST285,Backpack,Stationery,4,5500.0,Galle,2026-06-27
+ORD10752,CUST338,Sarong,Clothing,7,3200.0,Kurunegala,2026-02-22
+ORD10753,CUST116,Rice 5kg,Groceries,6,1500.0,Jaffna,15/10/2026
+ORD10754,CUST191,Jeans,Clothing,10,6500.0,Matara,2026-06-12
+ORD10755,CUST184,Tea Packet,Groceries,2,650.0,galle,2026-01-13
+ORD10756,CUST126,Headphones,Electronics,10,12000.0,  Kandy ,2026-04-21
+ORD10757,CUST216,Pen Box,Stationery,4,,Galle,2026-11-14
+ORD10758,CUST363,Laptop,Electronics,1,150000.0,Jaffna,2026-03-21
+ORD10759,CUST189,Notebook,Stationery,1,350.0,Kandy,2026-05-20
+ORD10760,CUST257,Backpack,Stationery,5,5500.0,Jaffna,2026-07-28
+ORD10761,CUST279,Jeans,Clothing,5,6500.0,Kandy,2026-08-10
+ORD10762,CUST367,Notebook,Stationery,7,350.0,matara,2026-02-01
+ORD10763,CUST362,Pen Box,Stationery,-1,450.0,Matara,2026-11-20
+ORD10764,CUST245,Tea Packet,Groceries,2,650.0,Jaffna,2026-02-11
+ORD10765,CUST242,Pen Box,Stationery,6,450.0,Galle,2026-05-21
+ORD10766,CUST253,Rice 5kg,Groceries,3,1500.0,MATARA,2026-04-02
+ORD10767,CUST307,Pen Box,Stationery,6,450.0,  Kurunegala ,2026-03-24
+ORD10768,CUST114,Pen Box,Stationery,8,450.0,  Galle ,2026-05-14
+ORD10769,CUST308,T-Shirt,Clothing,1,2500.0,Matara,2026-12-19
+ORD10770,CUST198,Coconut Oil,Groceries,4,900.0,Kurunegala,2026-09-21
+ORD10771,CUST344,Pen Box,Stationery,6,450.0,Matara,2026-05-28
+ORD10772,CUST188,Pen Box,Stationery,9,450.0,Kandy,2026-05-04
+ORD10773,CUST342,Headphones,Electronics,5,12000.0,Kurunegala,2026-09-25
+ORD10774,CUST194,Pen Box,Stationery,6,450.0,Kurunegala,08 Feb 2026
+ORD10775,CUST282,Rice 5kg,Groceries,5,1500.0,Jaffna,2026-06-12
+ORD10776,CUST234,Notebook,Stationery,5,350.0,Jaffna,2026-02-16
+ORD10777,CUST128,Pen Box,Stationery,10,450.0,Matara,03 Oct 2026
+ORD10778,CUST342,Rice 5kg,Groceries,9,1500.0,Colombo,2026-11-13
+ORD10779,CUST372,Tea Packet,Groceries,7,650.0,Colombo,2026-03-05
+ORD10780,CUST203,Coconut Oil,Groceries,7,900.0,Matara,2026-08-05
+ORD10781,CUST262,Backpack,Stationery,3,5500.0,Colombo,2026-08-11
+ORD10782,CUST191,Coconut Oil,Groceries,1,900.0,Colombo,2026-08-09
+ORD10783,CUST208,Headphones,Electronics,10,12000.0,Kandy,2026-08-26
+ORD10784,CUST146,Headphones,Electronics,10,12000.0,  Jaffna ,2026-11-14
+ORD10785,CUST307,T-Shirt,Clothing,8,2500.0,Jaffna,2026-01-02
+ORD10786,CUST374,Rice 5kg,Groceries,6,1500.0,Colombo,2026-06-25
+ORD10787,CUST372,Rice 5kg,Groceries,1,1500.0,Kurunegala,21/01/2026
+ORD10788,CUST228,Rice 5kg,Groceries,6,1500.0,Galle,2026-03-04
+ORD10789,CUST297,Sarong,Clothing,10,3200.0,Galle,03 Mar 2026
+ORD10790,CUST124,Tea Packet,Groceries,5,650.0,  Jaffna ,2026-12-17
+ORD10791,CUST369,Coconut Oil,Groceries,7,900.0,Kurunegala,2026-03-11
+ORD10792,CUST351,Coconut Oil,Groceries,4,900.0,Kandy,2026-07-01
+ORD10793,CUST217,Rice 5kg,Groceries,3,1500.0,Kandy,2026-12-01
+ORD10794,CUST359,Headphones,Electronics,2,12000.0,  Galle ,2026-12-21
+ORD10795,CUST120,T-Shirt,Clothing,5,2500.0,Matara,2026-10-02
+ORD10796,CUST125,Pen Box,Stationery,2,450.0,Kurunegala,2026-01-02
+ORD10797,CUST160,T-Shirt,Clothing,8,2500.0,Jaffna,2026-02-18
+ORD10798,CUST230,Jeans,Clothing,3,6500.0,Kandy,2026-12-22
+ORD10799,CUST105,Tea Packet,Groceries,7,650.0,Kurunegala,2026-02-22
+ORD10800,CUST367,Tea Packet,Groceries,10,650.0,MATARA,2026-12-05
+ORD10801,CUST315,Smartphone,Electronics,9,90000.0,Kurunegala,2026-10-04
+ORD10802,CUST245,Smartphone,Electronics,2,90000.0,Jaffna,20-04-2026
+ORD10803,CUST203,Tea Packet,Groceries,9,650.0,Kandy,2026-06-23
+ORD10804,CUST310,Tea Packet,Groceries,3,650.0,Colombo,2026-09-16
+ORD10805,CUST207,Backpack,Stationery,8,,Galle,2026-04-01
+ORD10806,CUST107,Pen Box,Stationery,2,450.0,Colombo,2026-10-22
+ORD10807,CUST353,Headphones,Electronics,2,12000.0,Matara,2026-02-24
+ORD10808,CUST152,Tea Packet,Groceries,4,650.0,Jaffna,2026-05-09
+ORD10809,CUST338,Laptop,Electronics,2,150000.0,Kandy,2026-01-28
+ORD10810,CUST249,Coconut Oil,Groceries,6,900.0,Jaffna,2026-12-04
+ORD10811,CUST149,Laptop,Electronics,1,150000.0,Kandy,2026-11-21
+ORD10812,CUST188,Coconut Oil,Groceries,6,900.0,Jaffna,2026-10-09
+ORD10813,CUST148,Coconut Oil,Groceries,6,900.0,Kandy,2026-02-13
+ORD10814,CUST305,Jeans,Clothing,5,6500.0,Jaffna,2026-12-28
+ORD10815,CUST345,T-Shirt,Clothing,3,2500.0,Colombo,2026-03-23
+ORD10816,CUST131,Headphones,Electronics,2,12000.0,Jaffna,2026-10-16
+ORD10817,CUST392,Pen Box,Stationery,8,450.0,Kandy,2026-10-13
+ORD10818,CUST284,Notebook,Stationery,1,350.0,Kurunegala,2026-12-05
+ORD10819,CUST348,Jeans,Clothing,2,6500.0,Jaffna,02 Aug 2026
+ORD10820,CUST133,Tea Packet,Groceries,6,,Colombo,2026-12-28
+ORD10821,CUST369,Backpack,Stationery,10,5500.0,Kurunegala,2026-10-08
+ORD10822,CUST274,Sarong,Clothing,9,3200.0,Kurunegala,20 Dec 2026
+ORD10823,CUST149,T-Shirt,Clothing,4,2500.0,Jaffna,2026-06-22
+ORD10824,CUST298,Headphones,Electronics,9,12000.0,Matara,2026-01-01
+ORD10825,CUST181,Sarong,Clothing,8,3200.0,JAFFNA,2026-03-03
+ORD10826,CUST352,Coconut Oil,Groceries,4,,Galle,2026-05-02
+ORD10827,CUST360,Rice 5kg,Groceries,9,1500.0,Kurunegala,2026-07-13
+ORD10828,CUST221,Smartphone,Electronics,8,90000.0,JAFFNA,2026-10-15
+ORD10829,CUST146,Jeans,Clothing,8,6500.0,Galle,16 Feb 2026
+ORD10830,CUST110,Smartphone,Electronics,0,90000.0,Jaffna,2026-01-18
+ORD10831,CUST382,Laptop,Electronics,2,150000.0,Matara,2026-10-21
+ORD10832,CUST256,Sarong,Clothing,9,3200.0,Kandy,2026-11-22
+ORD10833,CUST334,Coconut Oil,Groceries,6,900.0,Colombo,2026-04-28
+ORD10834,CUST333,Coconut Oil,Groceries,-2,900.0,Matara,2026-10-16
+ORD10835,CUST287,Backpack,Stationery,8,5500.0,Colombo,2026-02-25
+ORD10836,CUST214,Laptop,Electronics,6,150000.0,Galle,2026-11-26
+ORD10837,CUST250,Sarong,Clothing,9,3200.0,Galle,2026-12-04
+ORD10838,CUST124,Headphones,Electronics,8,12000.0,Kandy,2026-12-24
+ORD10839,CUST310,Smartphone,Electronics,5,90000.0,Matara,2026-04-07
+ORD10840,CUST162,T-Shirt,Clothing,4,2500.0,Jaffna,2026-04-23
+ORD10841,CUST274,Smartphone,Electronics,7,90000.0,Colombo,2026-11-27
+ORD10842,CUST164,Jeans,Clothing,8,6500.0,Kurunegala,2026-10-17
+ORD10843,CUST169,Jeans,Clothing,1,6500.0,Matara,2026-12-02
+ORD10844,CUST384,T-Shirt,Clothing,10,2500.0,Jaffna,25/09/2026
+ORD10845,CUST191,Backpack,Stationery,10,5500.0,Kandy,2026-12-27
+ORD10846,CUST166,Smartphone,Electronics,7,90000.0,Kurunegala,2026-10-20
+ORD10847,CUST265,Sarong,Clothing,7,3200.0,Jaffna,23-10-2026
+ORD10848,CUST228,Tea Packet,Groceries,7,650.0,Galle,2026-05-15
+ORD10849,CUST169,Headphones,Electronics,7,12000.0,Matara,2026-12-24
+ORD10850,CUST363,Tea Packet,Groceries,9,650.0,Galle,24 Dec 2026
+ORD10851,CUST384,Pen Box,Stationery,4,450.0,Kandy,2026-04-20
+ORD10852,CUST249,Pen Box,Stationery,6,450.0,Kurunegala,2026-03-23
+ORD10853,CUST192,Sarong,Clothing,9,3200.0,Kurunegala,11/11/2026
+ORD10854,CUST160,Coconut Oil,Groceries,9,900.0,Jaffna,19-10-2026
+ORD10855,CUST314,Pen Box,Stationery,9,450.0,Galle,2026-07-26
+ORD10856,CUST107,Sarong,Clothing,2,3200.0,Colombo,2026-07-05
+ORD10857,CUST128,Pen Box,Stationery,1,450.0,Kandy,2026-05-25
+ORD10858,CUST183,Tea Packet,Groceries,5,650.0,Kandy,2026-01-23
+ORD10859,CUST252,Rice 5kg,Groceries,9,1500.0,colombo,2026-06-27
+ORD10860,CUST332,Smartphone,Electronics,-1,90000.0,Kurunegala,2026-12-18
+ORD10861,CUST215,Backpack,Stationery,9,5500.0,Jaffna,17/04/2026
+ORD10862,CUST248,Backpack,Stationery,1,5500.0,Jaffna,2026-07-14
+ORD10863,CUST261,Sarong,Clothing,1,3200.0,Colombo,2026-12-09
+ORD10864,CUST204,Notebook,Stationery,8,350.0,KANDY,2026-11-23
+ORD10865,CUST289,Notebook,Stationery,9,350.0,Kurunegala,07/10/2026
+ORD10866,CUST200,Tea Packet,Groceries,8,650.0,Kandy,2026-11-03
+ORD10867,CUST196,Headphones,Electronics,9,12000.0,Colombo,2026-07-02
+ORD10868,CUST320,Tea Packet,Groceries,9,650.0,Galle,2026-03-06
+ORD10869,CUST400,Tea Packet,Groceries,1,650.0,galle,2026-08-23
+ORD10870,CUST180,Laptop,Electronics,3,,Galle,2026-10-02
+ORD10871,CUST255,Jeans,Clothing,10,6500.0,Matara,2026-06-03
+ORD10872,CUST263,Sarong,Clothing,4,3200.0,Kandy,03/09/2026
+ORD10873,CUST359,Headphones,Electronics,7,12000.0,Matara,2026-09-13
+ORD10874,CUST148,Coconut Oil,Groceries,4,900.0,Kandy,11-11-2026
+ORD10875,CUST270,Coconut Oil,Groceries,5,900.0,  Kandy ,2026-10-17
+ORD10876,CUST344,Sarong,Clothing,1,3200.0,Colombo,2026-11-12
+ORD10877,CUST329,Rice 5kg,Groceries,10,1500.0,Matara,2026-04-02
+ORD10878,CUST265,T-Shirt,Clothing,2,2500.0,Jaffna,2026-05-18
+ORD10879,CUST245,Laptop,Electronics,9,150000.0,Galle,2026-09-26
+ORD10880,CUST361,Jeans,Clothing,8,,Colombo,2026-05-21
+ORD10881,CUST199,Coconut Oil,Groceries,9,900.0,Colombo,2026-02-06
+ORD10882,CUST376,Sarong,Clothing,1,3200.0,Kurunegala,2026-02-07
+ORD10883,CUST210,Pen Box,Stationery,7,450.0,Colombo,2026-04-18
+ORD10884,CUST323,Pen Box,Stationery,2,450.0,  Kurunegala ,2026-11-05
+ORD10885,CUST113,Jeans,Clothing,6,6500.0,Colombo,2026-02-03
+ORD10886,CUST128,Headphones,Electronics,5,12000.0,Matara,2026-02-19
+ORD10887,CUST217,Tea Packet,Groceries,7,650.0,Jaffna,21/08/2026
+ORD10888,CUST308,T-Shirt,Clothing,6,2500.0,Colombo,2026-07-22
+ORD10889,CUST161,Sarong,Clothing,1,3200.0,kurunegala,2026-12-20
+ORD10890,CUST133,Backpack,Stationery,10,5500.0,COLOMBO,2026-12-28
+ORD10891,CUST138,Coconut Oil,Groceries,9,900.0,Colombo,2026-05-26
+ORD10892,CUST255,Notebook,Stationery,2,350.0,Galle,2026-08-13
+ORD10893,CUST303,Pen Box,Stationery,1,450.0,  Jaffna ,2026-03-18
+ORD10894,CUST213,Headphones,Electronics,7,12000.0,Matara,2026-05-21
+ORD10895,CUST174,Tea Packet,Groceries,6,650.0,Colombo,28 Sep 2026
+ORD10896,CUST385,Headphones,Electronics,2,12000.0,Colombo,2026-01-19
+ORD10897,CUST302,Sarong,Clothing,9,3200.0,Colombo,2026-05-07
+ORD10898,CUST277,Rice 5kg,Groceries,7,1500.0,Kurunegala,2026-09-05
+ORD10899,CUST183,Headphones,Electronics,4,12000.0,Matara,2026-05-07
+ORD10900,CUST159,Headphones,Electronics,10,12000.0,Colombo,2026-09-15
+ORD10901,CUST382,Smartphone,Electronics,5,90000.0,Kurunegala,2026-02-09
+ORD10902,CUST151,Rice 5kg,Groceries,10,1500.0,Jaffna,2026-06-12
+ORD10903,CUST166,Pen Box,Stationery,4,450.0,Colombo,2026-05-20
+ORD10904,CUST136,Rice 5kg,Groceries,6,1500.0,Jaffna,2026-08-11
+ORD10905,CUST257,Backpack,Stationery,10,5500.0,Kandy,2026-10-19
+ORD10906,CUST287,Coconut Oil,Groceries,7,900.0,Kandy,2026-01-11
+ORD10907,CUST227,Rice 5kg,Groceries,7,1500.0,galle,2026-06-05
+ORD10908,CUST270,Jeans,Clothing,8,6500.0,Jaffna,25-06-2026
+ORD10909,CUST257,Jeans,Clothing,9,6500.0,Colombo,2026-03-21
+ORD10910,CUST142,Tea Packet,Groceries,3,650.0,Matara,2026-04-09
+ORD10911,CUST140,Backpack,Stationery,2,5500.0,  Colombo ,2026-09-21
+ORD10912,CUST116,Notebook,Stationery,10,350.0,Jaffna,07 Oct 2026
+ORD10913,CUST119,Sarong,Clothing,5,3200.0,MATARA,2026-09-16
+ORD10914,CUST177,Coconut Oil,Groceries,7,900.0,Kandy,2026-10-24
+ORD10915,CUST249,Headphones,Electronics,8,,Matara,2026-09-03
+ORD10916,CUST304,Coconut Oil,Groceries,9,900.0,Colombo,2026-11-08
+ORD10917,CUST185,Sarong,Clothing,3,3200.0,JAFFNA,2026-03-06
+ORD10918,CUST390,Notebook,Stationery,3,350.0,kurunegala,2026-12-16
+ORD10919,CUST284,Laptop,Electronics,4,150000.0,Jaffna,2026-04-03
+ORD10920,CUST236,Coconut Oil,Groceries,4,900.0,Colombo,2026-11-07
+ORD10921,CUST366,Coconut Oil,Groceries,7,900.0,JAFFNA,2026-08-02
+ORD10922,CUST121,Pen Box,Stationery,6,450.0,Colombo,17 Dec 2026
+ORD10923,CUST241,Backpack,Stationery,5,5500.0,Matara,19 Sep 2026
+ORD10924,CUST190,T-Shirt,Clothing,7,2500.0,Galle,2026-10-21
+ORD10925,CUST140,Sarong,Clothing,5,3200.0,Jaffna,17-04-2026
+ORD10926,CUST308,Coconut Oil,Groceries,6,900.0,Jaffna,2026-08-20
+ORD10927,CUST104,Sarong,Clothing,3,3200.0,Jaffna,2026-03-08
+ORD10928,CUST140,Sarong,Clothing,5,3200.0,Kandy,2026-03-06
+ORD10929,CUST181,Coconut Oil,Groceries,10,900.0,Kurunegala,22/02/2026
+ORD10930,CUST218,T-Shirt,Clothing,6,2500.0,Kurunegala,16 Feb 2026
+ORD10931,CUST346,Jeans,Clothing,4,6500.0,Matara,2026-03-21
+ORD10932,CUST311,Laptop,Electronics,4,150000.0,Colombo,2026-03-19
+ORD10933,CUST183,Headphones,Electronics,9,12000.0,Colombo,2026-10-05
+ORD10934,CUST129,Headphones,Electronics,5,12000.0,Kandy,2026-09-13
+ORD10935,CUST389,Pen Box,Stationery,1,450.0,Kurunegala,2026-12-22
+ORD10936,CUST246,Smartphone,Electronics,4,90000.0,Jaffna,16/10/2026
+ORD10937,CUST347,Headphones,Electronics,4,12000.0,JAFFNA,2026-10-05
+ORD10938,CUST399,Headphones,Electronics,10,12000.0,Kurunegala,2026-09-09
+ORD10939,CUST186,Backpack,Stationery,6,5500.0,Jaffna,2026-10-19
+ORD10940,CUST136,Rice 5kg,Groceries,7,1500.0,Jaffna,04-03-2026
+ORD10941,CUST109,Rice 5kg,Groceries,9,1500.0,Matara,2026-11-14
+ORD10942,CUST177,Notebook,Stationery,2,350.0,Kandy,2026-08-20
+ORD10943,CUST120,Sarong,Clothing,9,3200.0,Colombo,2026-02-16
+ORD10944,CUST167,Notebook,Stationery,9,350.0,Colombo,21/11/2026
+ORD10945,CUST321,Sarong,Clothing,7,3200.0,Galle,2026-01-23
+ORD10946,CUST372,T-Shirt,Clothing,4,2500.0,Jaffna,2026-07-12
+ORD10947,CUST395,Smartphone,Electronics,7,90000.0,Kandy,2026-05-16
+ORD10948,CUST220,Smartphone,Electronics,5,90000.0,Matara,2026-09-14
+ORD10949,CUST232,Rice 5kg,Groceries,1,1500.0,Kurunegala,26/12/2026
+ORD10950,CUST104,Notebook,Stationery,9,350.0,Colombo,01 Sep 2026
+ORD10951,CUST293,Pen Box,Stationery,4,450.0,Kurunegala,2026-06-14
+ORD10952,CUST286,Smartphone,Electronics,3,90000.0,Jaffna,19-11-2026
+ORD10953,CUST230,Tea Packet,Groceries,9,650.0,Jaffna,2026-10-12
+ORD10954,CUST242,Pen Box,Stationery,7,450.0,Kandy,18 Jul 2026
+ORD10955,CUST386,Jeans,Clothing,3,6500.0,Galle,2026-09-18
+ORD10956,CUST348,Tea Packet,Groceries,5,650.0,Matara,2026-06-25
+ORD10957,CUST304,Backpack,Stationery,3,5500.0,Kurunegala,2026-02-24
+ORD10958,CUST218,Jeans,Clothing,3,6500.0,Colombo,2026-04-17
+ORD10959,CUST306,Coconut Oil,Groceries,9,900.0,  Matara ,2026-12-22
+ORD10960,CUST127,Headphones,Electronics,7,12000.0,Kurunegala,2026-01-26
+ORD10961,CUST147,Headphones,Electronics,8,12000.0,Matara,2026-07-03
+ORD10962,CUST133,Tea Packet,Groceries,4,650.0,Galle,2026-02-20
+ORD10963,CUST120,Backpack,Stationery,7,5500.0,Jaffna,2026-10-21
+ORD10964,CUST367,Tea Packet,Groceries,10,650.0,Colombo,21 Mar 2026
+ORD10965,CUST354,Jeans,Clothing,1,6500.0,Kandy,2026-11-26
+ORD10966,CUST366,Tea Packet,Groceries,4,650.0,colombo,2026-10-17
+ORD10967,CUST365,Backpack,Stationery,4,5500.0,Matara,2026-03-22
+ORD10968,CUST119,Coconut Oil,Groceries,4,900.0,Kurunegala,2026-01-06
+ORD10969,CUST145,Tea Packet,Groceries,7,650.0,Galle,2026-11-13
+ORD10970,CUST308,Notebook,Stationery,4,350.0,Matara,2026-01-24
+ORD10971,CUST136,Smartphone,Electronics,9,90000.0,Galle,27-12-2026
+ORD10972,CUST387,Notebook,Stationery,6,350.0,Galle,2026-05-08
+ORD10973,CUST200,Jeans,Clothing,7,6500.0,Matara,2026-01-09
+ORD10974,CUST190,T-Shirt,Clothing,9,2500.0,Colombo,2026-09-03
+ORD10975,CUST358,Tea Packet,Groceries,6,650.0,Colombo,2026-09-09
+ORD10976,CUST376,Notebook,Stationery,5,350.0,Kurunegala,2026-08-13
+ORD10977,CUST389,Jeans,Clothing,4,6500.0,Galle,22/08/2026
+ORD10978,CUST336,Notebook,Stationery,1,350.0,Jaffna,2026-02-09
+ORD10979,CUST135,T-Shirt,Clothing,4,2500.0,Kurunegala,08/12/2026
+ORD10980,CUST262,T-Shirt,Clothing,6,2500.0,Matara,2026-09-01
+ORD10981,CUST235,Rice 5kg,Groceries,5,1500.0,Colombo,2026-07-22
+ORD10982,CUST276,Smartphone,Electronics,9,90000.0,Kandy,2026-08-11
+ORD10983,CUST282,Rice 5kg,Groceries,10,,Galle,2026-03-24
+ORD10984,CUST198,Jeans,Clothing,4,6500.0,Kandy,2026-12-08
+ORD10985,CUST236,Rice 5kg,Groceries,4,1500.0,kandy,2026-04-27
+ORD10986,CUST283,Headphones,Electronics,2,12000.0,Colombo,22-02-2026
+ORD10987,CUST353,Notebook,Stationery,1,350.0,Matara,2026-01-28
+ORD10988,CUST347,Coconut Oil,Groceries,10,900.0,  Galle ,2026-08-19
+ORD10989,CUST241,Jeans,Clothing,3,6500.0,Matara,2026-05-13
+ORD10990,CUST214,Notebook,Stationery,3,350.0,Colombo,2026-09-26
+ORD10991,CUST317,Jeans,Clothing,9,6500.0,Colombo,2026-09-12
+ORD10992,CUST302,Pen Box,Stationery,3,450.0,jaffna,2026-02-23
+ORD10993,CUST366,Jeans,Clothing,6,6500.0,Kurunegala,2026-01-01
+ORD10994,CUST208,T-Shirt,Clothing,10,2500.0,Colombo,12 Jun 2026
+ORD10995,CUST233,Headphones,Electronics,9,12000.0,Galle,2026-04-09
+ORD10996,CUST342,Notebook,Stationery,6,350.0,GALLE,2026-03-16
+ORD10997,CUST318,Rice 5kg,Groceries,7,1500.0,Kurunegala,2026-06-12
+ORD10998,CUST306,Tea Packet,Groceries,8,650.0,Kandy,2026-10-05
+ORD10999,CUST395,Pen Box,Stationery,4,450.0,Colombo,2026-12-09
+ORD11000,CUST221,Sarong,Clothing,7,3200.0,Jaffna,2026-04-05
+ORD10398,CUST306,Laptop,Electronics,10,150000.0,Matara,2026-04-12
+ORD10734,CUST135,Smartphone,Electronics,7,90000.0,Matara,2026-07-18
+ORD10975,CUST358,Tea Packet,Groceries,6,650.0,Colombo,2026-09-09
+ORD10470,CUST158,Laptop,Electronics,7,150000.0,Matara,2026-01-08
+ORD10312,CUST377,Backpack,Stationery,9,5500.0,Colombo,2026-11-11
+ORD10564,CUST322,T-Shirt,Clothing,1,2500.0,Kurunegala,2026-10-07
+ORD10079,CUST336,Coconut Oil,Groceries,5,900.0,Kandy,2026-04-01
+ORD10345,CUST247,Coconut Oil,Groceries,1,900.0,Kurunegala,2026-06-09
+ORD10176,CUST265,Pen Box,Stationery,2,450.0,Kandy,2026-06-14
+ORD10374,CUST194,Headphones,Electronics,7,12000.0,Matara,2026-01-27
+ORD10969,CUST145,Tea Packet,Groceries,7,650.0,Galle,2026-11-13
+ORD10672,CUST202,T-Shirt,Clothing,6,2500.0,Kurunegala,2026-11-21
+ORD10510,CUST117,Smartphone,Electronics,7,90000.0,Jaffna,2026-07-18
+ORD10028,CUST357,Headphones,Electronics,9,12000.0,Colombo,2026-11-10
+ORD10260,CUST317,Backpack,Stationery,1,5500.0,Galle,2026-10-10
+ORD10434,CUST120,Headphones,Electronics,7,12000.0,Kandy,2026-01-27
+ORD10892,CUST255,Notebook,Stationery,2,350.0,Galle,2026-08-13
+ORD10188,CUST175,T-Shirt,Clothing,4,2500.0,Matara,2026-09-24
+ORD10611,CUST137,Rice 5kg,Groceries,7,1500.0,Colombo,2026-12-26
+ORD10384,CUST348,Rice 5kg,Groceries,7,1500.0,Galle,2026-08-03
+ORD10017,CUST129,Rice 5kg,Groceries,1,1500.0,Galle,2026-07-09
+ORD10067,CUST276,Rice 5kg,Groceries,5,1500.0,Matara,2026-08-09
+ORD10886,CUST128,Headphones,Electronics,5,12000.0,Matara,2026-02-19
+ORD10726,CUST150,Smartphone,Electronics,6,90000.0,Matara,2026-07-25
+ORD10906,CUST287,Coconut Oil,Groceries,7,900.0,Kandy,2026-01-11

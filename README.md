@@ -163,3 +163,17 @@ Patient Data Cleaning System using Pandas (500 patient records).
 **Features:** Detect missing values, missing count and percentage per column,
 remove rows with too many missing values, fill numeric columns with the median,
 fill Gender using mode, compare before and after, bonus: cleaning report
+
+## Day 18: Data Cleaning & Transformation
+E-Commerce Data Cleaning Pipeline using Pandas (raw_orders.csv to clean_orders.csv).
+
+**Run:**
+1. `python Day18-Data-Cleaning/create_raw_orders.py` (creates raw_orders.csv with 1025 orders and intentional problems)
+2. `python Day18-Data-Cleaning/clean_orders.py` (creates clean_orders.csv and cleaning_log.txt)
+
+**Requires:** `pip install pandas`
+
+**Cleaning steps:** fix column names, remove duplicate orders, standardize city names,
+remove invalid quantities, fill missing prices (median price of each product),
+convert mixed date formats to YYYY-MM-DD, add calculated columns,
+bonus: cleaning log of every transformation
