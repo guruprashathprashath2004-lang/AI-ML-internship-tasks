@@ -1,0 +1,43 @@
+import pandas as pd
+import random
+
+random.seed(42)
+
+CUSTOMER_COUNT = 1000
+OUTPUT_FILE = "customer_data.csv"
+
+CITIES = ["Colombo", "Kandy", "Galle", "Jaffna", "Matara", "Kurunegala"]
+CATEGORIES = ["Electronics", "Fashion", "Groceries", "Books", "Home"]
+HEADER = ["CUSTOMER_ID", "AGE", "GENDER", "CITY", "INCOME", "PURCHASE_AMOUNT", "PRODUCT_CATEGORY"]
+
+
+def create_dataset():
+    datas = []
+
+    for i in range(CUSTOMER_COUNT):
+        customer_ID = 1001 + i
+        age = random.randint(25, 60)
+        gender = random.choice(["Male", "Female"])
+        city = random.choice(CITIES)
+        income = random.randint(20000, 200000)
+        purchase_amount = random.randint(0, 100000)
+        product_category = random.choice(CATEGORIES)
+
+        datas.append([customer_ID, age, gender, city, income, purchase_amount, product_category])
+
+    return datas
+
+
+def save_dataset(dataset):
+    save_file = pd.DataFrame(dataset, columns=HEADER)
+    save_file.to_csv(OUTPUT_FILE, index=False)
+
+    print(f"'{OUTPUT_FILE}' created with 1000 records")
+
+
+def main():
+    dataset = create_dataset()
+    save_dataset(dataset)
+
+
+main()
