@@ -72,6 +72,27 @@ def never_purchase(dataset):
     print(f"\nCustomers found : {len(result)}")
 
 
+def based_on_spend(dataset):
+
+    spend_category = []
+
+    for i in dataset["PURCHASE_AMOUNT"]:
+
+        if i > 70000:
+            spend_category.append("Regular")
+        elif i > 30000:
+            spend_category.append("Premium")
+        else:
+            spend_category.append("Low Value")
+
+    dataset["SPEND_CATOGORY"] = spend_category
+
+    print()
+    print("|==== Customers based on spending (Low value, regular, Premium) ====|\n".center(90))
+
+    print(dataset[["CUSTOMER_ID", "PURCHASE_AMOUNT", "SPEND_CATOGORY"]].head(10))
+
+
 def main():
     dataset = load_csv_file(FILE_NAME)
     print(dataset.shape)
@@ -82,5 +103,6 @@ def main():
     filter_city(dataset)
     high_income_and_spending(dataset)
     never_purchase(dataset)
+    based_on_spend(dataset)
 
 main()
