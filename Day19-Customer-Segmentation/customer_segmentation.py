@@ -79,9 +79,9 @@ def based_on_spend(dataset):
     for i in dataset["PURCHASE_AMOUNT"]:
 
         if i > 70000:
-            spend_category.append("Regular")
-        elif i > 30000:
             spend_category.append("Premium")
+        elif i > 30000:
+            spend_category.append("Regular")
         else:
             spend_category.append("Low Value")
 
