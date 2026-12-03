@@ -1,7 +1,8 @@
 import pandas as pd
+import numpy as np
 import random
 
-random.seed(42)
+np.random.seed(42)
 
 CUSTOMER_COUNT = 1000
 OUTPUT_FILE = "customer_data.csv"
@@ -14,13 +15,17 @@ HEADER = ["CUSTOMER_ID", "AGE", "GENDER", "CITY", "INCOME", "PURCHASE_AMOUNT", "
 def create_dataset():
     datas = []
 
+    purchase = np.random.randint(0, 100001, CUSTOMER_COUNT)
+    never_bought = np.random.rand(CUSTOMER_COUNT) < 0.15
+    purchase[never_bought] = 0
+
     for i in range(CUSTOMER_COUNT):
         customer_ID = 1001 + i
         age = random.randint(25, 60)
         gender = random.choice(["Male", "Female"])
         city = random.choice(CITIES)
         income = random.randint(20000, 200000)
-        purchase_amount = random.randint(0, 100000)
+        purchase_amount = int(purchase[i])
         product_category = random.choice(CATEGORIES)
 
         datas.append([customer_ID, age, gender, city, income, purchase_amount, product_category])
