@@ -177,3 +177,13 @@ E-Commerce Data Cleaning Pipeline using Pandas (raw_orders.csv to clean_orders.c
 remove invalid quantities, fill missing prices (median price of each product),
 convert mixed date formats to YYYY-MM-DD, add calculated columns,
 bonus: cleaning log of every transformation
+
+## Day 19: Filtering and Conditional Selection
+Customer Segmentation System using Pandas (1,000 customer records).
+
+**Run:** `python Day19-Customer-Segmentation/customer_segmentation.py`
+**Requires:** `pip install pandas numpy`
+
+**Features:** Filters for age above 40, income above 100,000, spending above 50,000,
+Colombo customers, high income and high spending, never purchased,
+bonus: Premium / Regular / Low Value categories
