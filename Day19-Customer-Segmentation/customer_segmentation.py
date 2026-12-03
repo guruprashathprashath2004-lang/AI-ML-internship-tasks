@@ -32,11 +32,22 @@ def income_above_1L(dataset):
     print(f"\nCustomers found : {len(result)}")
 
 
+def spend_above_50000(dataset):
+
+    print()
+    print("|==== Customers spending > 50,000 ====|\n".center(90))
+
+    result = dataset[dataset["PURCHASE_AMOUNT"] > 50000].reset_index(drop=True)
+    print(result.head(10))
+    print(f"\nCustomers found : {len(result)}")
+
+
 def main():
     dataset = load_csv_file(FILE_NAME)
     print(dataset.shape)
 
     age_above_40(dataset)
     income_above_1L(dataset)
+    spend_above_50000(dataset)
 
 main()
