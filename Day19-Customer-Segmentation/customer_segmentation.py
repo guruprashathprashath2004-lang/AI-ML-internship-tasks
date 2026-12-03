@@ -17,10 +17,19 @@ def age_above_40(dataset):
     print()
     print("|==== Customers above age 40 ====|\n".center(90))
 
-    result = dataset[dataset["AGE"] >= 40].reset_index(drop=True)
+    result = dataset[dataset["AGE"] > 40].reset_index(drop=True)
     print(result.head(10))
     print(f"\nCustomers found : {len(result)}")
         
+
+def income_above_1L(dataset):
+
+    print()
+    print("|==== Customers with income > 100,000 ====|\n".center(90))
+
+    result = dataset[dataset["INCOME"] > 100000].reset_index(drop=True)
+    print(result.head(10))
+    print(f"\nCustomers found : {len(result)}")
 
 
 def main():
@@ -28,5 +37,6 @@ def main():
     print(dataset.shape)
 
     age_above_40(dataset)
+    income_above_1L(dataset)
 
 main()
