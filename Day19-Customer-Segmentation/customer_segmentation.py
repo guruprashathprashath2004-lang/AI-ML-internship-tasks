@@ -18,7 +18,7 @@ def age_above_40(dataset):
     print("|==== Customers above age 40 ====|\n".center(90))
 
     result = dataset[dataset["AGE"] > 40].reset_index(drop=True)
-    print(result.head(10))
+    print(result.head(10).to_string())
     print(f"\nCustomers found : {len(result)}")
         
 
@@ -28,7 +28,7 @@ def income_above_1L(dataset):
     print("|==== Customers with income > 100,000 ====|\n".center(90))
 
     result = dataset[dataset["INCOME"] > 100000].reset_index(drop=True)
-    print(result.head(10))
+    print(result.head(10).to_string())
     print(f"\nCustomers found : {len(result)}")
 
 
@@ -38,7 +38,7 @@ def spend_above_50000(dataset):
     print("|==== Customers spending > 50,000 ====|\n".center(90))
 
     result = dataset[dataset["PURCHASE_AMOUNT"] > 50000].reset_index(drop=True)
-    print(result.head(10))
+    print(result.head(10).to_string())
     print(f"\nCustomers found : {len(result)}")
 
 
@@ -48,7 +48,7 @@ def filter_city(dataset):
     print("|==== Colombo customers ====|\n".center(90))
 
     result = dataset[dataset["CITY"] == "Colombo"].reset_index(drop=True)
-    print(result.head(10))
+    print(result.head(10).to_string())
     print(f"\nCustomers found : {len(result)}")
 
 
@@ -58,7 +58,7 @@ def high_income_and_spending(dataset):
     print("|==== High-income + high-spending customers ====|\n".center(90))
 
     result = dataset[(dataset["INCOME"] > 100000) & (dataset["PURCHASE_AMOUNT"] > 50000)].reset_index(drop=True)
-    print(result.head(10))
+    print(result.head(10).to_string())
     print(f"\nCustomers found : {len(result)}")
 
 
@@ -68,7 +68,7 @@ def never_purchase(dataset):
     print("|==== Customers who have never purchased ====|\n".center(90))
 
     result = dataset[dataset["PURCHASE_AMOUNT"] == 0 ].reset_index(drop=True)
-    print(result.head(10))
+    print(result.head(10).to_string())
     print(f"\nCustomers found : {len(result)}")
 
 
@@ -90,11 +90,15 @@ def based_on_spend(dataset):
     print()
     print("|==== Customers based on spending (Low value, regular, Premium) ====|\n".center(90))
 
-    print(dataset[["CUSTOMER_ID", "PURCHASE_AMOUNT", "SPEND_CATOGORY"]].head(10))
+    print(dataset[["CUSTOMER_ID", "PURCHASE_AMOUNT", "SPEND_CATOGORY"]].head(10).to_string())
 
 
 def main():
     dataset = load_csv_file(FILE_NAME)
+
+    if dataset is None:
+        return
+
     print(dataset.shape)
 
     age_above_40(dataset)
