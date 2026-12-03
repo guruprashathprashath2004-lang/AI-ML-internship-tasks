@@ -12,10 +12,21 @@ def load_csv_file(filename):
     print(f"Loaded '{filename}': {len(dataset)} rows, {len(dataset.columns)} columns")
     return dataset
 
+def age_above_40(dataset):
+
+    print()
+    print("|==== Customers above age 40 ====|\n".center(90))
+
+    result = dataset[dataset["AGE"] >= 40].reset_index(drop=True)
+    print(result.head(10))
+    print(f"\nCustomers found : {len(result)}")
+        
+
 
 def main():
     dataset = load_csv_file(FILE_NAME)
     print(dataset.shape)
 
+    age_above_40(dataset)
 
 main()
