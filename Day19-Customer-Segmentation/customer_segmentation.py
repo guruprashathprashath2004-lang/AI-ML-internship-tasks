@@ -42,6 +42,16 @@ def spend_above_50000(dataset):
     print(f"\nCustomers found : {len(result)}")
 
 
+def filter_city(dataset):
+
+    print()
+    print("|==== Colombo customers ====|\n".center(90))
+
+    result = dataset[dataset["CITY"] == "Colombo"].reset_index(drop=True)
+    print(result.head(10))
+    print(f"\nCustomers found : {len(result)}")
+
+
 def main():
     dataset = load_csv_file(FILE_NAME)
     print(dataset.shape)
@@ -49,5 +59,6 @@ def main():
     age_above_40(dataset)
     income_above_1L(dataset)
     spend_above_50000(dataset)
+    filter_city(dataset)
 
 main()
