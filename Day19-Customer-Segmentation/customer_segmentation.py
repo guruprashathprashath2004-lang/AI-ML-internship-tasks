@@ -52,6 +52,16 @@ def filter_city(dataset):
     print(f"\nCustomers found : {len(result)}")
 
 
+def high_income_and_spending(dataset):
+
+    print()
+    print("|==== High-income + high-spending customers ====|\n".center(90))
+
+    result = dataset[(dataset["INCOME"] > 100000) & (dataset["PURCHASE_AMOUNT"] > 50000)].reset_index(drop=True)
+    print(result.head(10))
+    print(f"\nCustomers found : {len(result)}")
+
+
 def main():
     dataset = load_csv_file(FILE_NAME)
     print(dataset.shape)
@@ -60,5 +70,6 @@ def main():
     income_above_1L(dataset)
     spend_above_50000(dataset)
     filter_city(dataset)
+    high_income_and_spending(dataset)
 
 main()
