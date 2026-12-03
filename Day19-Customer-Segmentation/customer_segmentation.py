@@ -62,6 +62,16 @@ def high_income_and_spending(dataset):
     print(f"\nCustomers found : {len(result)}")
 
 
+def never_purchase(dataset):
+
+    print()
+    print("|==== Customers who have never purchased ====|\n".center(90))
+
+    result = dataset[dataset["PURCHASE_AMOUNT"] == 0 ].reset_index(drop=True)
+    print(result.head(10))
+    print(f"\nCustomers found : {len(result)}")
+
+
 def main():
     dataset = load_csv_file(FILE_NAME)
     print(dataset.shape)
@@ -71,5 +81,6 @@ def main():
     spend_above_50000(dataset)
     filter_city(dataset)
     high_income_and_spending(dataset)
+    never_purchase(dataset)
 
 main()
