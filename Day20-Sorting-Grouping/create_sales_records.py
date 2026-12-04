@@ -50,10 +50,17 @@ def create_sales_rows():
     return rows
 
 
+def save_rows(rows):
+    columns = ["Order_ID", "Salesperson", "Region", "Product", "Category", "Quantity", "Revenue", "Profit"]
+    df = pd.DataFrame(rows, columns=columns)
+    df.to_csv(OUTPUT_FILE, index=False)
+
+    print(f"{OUTPUT_FILE} created with {len(df)} records.")
+
+
 def main():
     rows = create_sales_rows()
-    print(len(rows))
-    print(rows[0])
+    save_rows(rows)
 
 
 main()
