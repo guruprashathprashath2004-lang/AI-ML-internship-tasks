@@ -39,6 +39,12 @@ def show_revenue_by_category(df):
     print_group_table("REVENUE BY CATEGORY", "Category", revenue)
 
 
+def show_profit_by_salesperson(df):
+    profit = df.groupby("Salesperson")["Profit"].sum()
+    profit = profit.sort_values(ascending=False)
+    print_group_table("PROFIT BY SALESPERSON", "Salesperson", profit)
+
+
 def main():
     df = load_data(DATA_FILE)
     if df is None:
@@ -46,6 +52,7 @@ def main():
 
     show_revenue_by_region(df)
     show_revenue_by_category(df)
+    show_profit_by_salesperson(df)
 
 
 main()
