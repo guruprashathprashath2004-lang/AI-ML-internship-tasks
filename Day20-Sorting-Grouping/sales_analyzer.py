@@ -15,12 +15,30 @@ def load_data(filename):
     return df
 
 
+def print_group_table(title, label, totals):
+    print(f"\n|==== {title} ====|\n")
+    print(f"{label:<16}{'Total':>16}")
+    print("-" * 32)
+
+    for name in totals.index:
+        print(f"{name:<16}{totals[name]:>16,}")
+
+    print("-" * 32)
+    print(f"{'All':<16}{totals.sum():>16,}")
+
+
+def show_revenue_by_region(df):
+    revenue = df.groupby("Region")["Revenue"].sum()
+    revenue = revenue.sort_values(ascending=False)
+    print_group_table("REVENUE BY REGION", "Region", revenue)
+
+
 def main():
     df = load_data(DATA_FILE)
     if df is None:
         return
 
-    print(df.head(3).to_string())
+    show_revenue_by_region(df)
 
 
 main()
