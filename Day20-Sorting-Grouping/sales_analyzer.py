@@ -33,12 +33,19 @@ def show_revenue_by_region(df):
     print_group_table("REVENUE BY REGION", "Region", revenue)
 
 
+def show_revenue_by_category(df):
+    revenue = df.groupby("Category")["Revenue"].sum()
+    revenue = revenue.sort_values(ascending=False)
+    print_group_table("REVENUE BY CATEGORY", "Category", revenue)
+
+
 def main():
     df = load_data(DATA_FILE)
     if df is None:
         return
 
     show_revenue_by_region(df)
+    show_revenue_by_category(df)
 
 
 main()
