@@ -69,6 +69,21 @@ def show_best_region(df):
     print(f"Profit  : {profit[best]:,}")
 
 
+def show_best_category(df):
+    quantity = df.groupby("Category")["Quantity"].sum()
+    revenue = df.groupby("Category")["Revenue"].sum()
+
+    best = quantity.idxmax()
+
+    print("\n|==== BEST-SELLING CATEGORY ====|\n")
+    print(f"Category   : {best}")
+    print(f"Units sold : {quantity[best]:,}")
+    print(f"Revenue    : {revenue[best]:,}")
+
+    best_revenue = revenue.idxmax()
+    print(f"\nHighest revenue category: {best_revenue}  ({revenue[best_revenue]:,})")
+
+
 def main():
     df = load_data(DATA_FILE)
     if df is None:
@@ -79,6 +94,7 @@ def main():
     show_profit_by_salesperson(df)
     show_top_salesperson(df)
     show_best_region(df)
+    show_best_category(df)
 
 
 main()
