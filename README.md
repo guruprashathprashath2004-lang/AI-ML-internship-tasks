@@ -187,3 +187,16 @@ Customer Segmentation System using Pandas (1,000 customer records).
 **Features:** Filters for age above 40, income above 100,000, spending above 50,000,
 Colombo customers, high income and high spending, never purchased,
 bonus: Premium / Regular / Low Value categories
+
+## Day 20: Sorting + Grouping
+Sales Performance Analyzer using Pandas groupby and sort_values (2000 sales records).
+
+**Run:**
+1. `python Day20-Sorting-Grouping/create_sales_records.py` (creates sales_records.csv)
+2. `python Day20-Sorting-Grouping/sales_analyzer.py`
+
+**Requires:** `pip install pandas`
+
+**Features:** Revenue by region, revenue by category, profit by salesperson,
+top salesperson, best-performing region, best-selling category,
+bonus: regions ranked by total profit

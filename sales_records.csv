@@ -1,0 +1,2001 @@
+Order_ID,Salesperson,Region,Product,Category,Quantity,Revenue,Profit
+ORD20001,Nimal,Western,Backpack,Stationery,5,27500,7150
+ORD20002,Amal,Central,Headphones,Electronics,2,24000,3600
+ORD20003,Saman,Western,Notebook,Stationery,7,2450,735
+ORD20004,Kamal,Western,Smartphone,Electronics,4,360000,43200
+ORD20005,Amal,Eastern,Notebook,Stationery,1,350,105
+ORD20006,Saman,Central,Backpack,Stationery,9,49500,12870
+ORD20007,Dilani,Central,Jeans,Clothing,10,65000,14300
+ORD20008,Ruwan,Western,Headphones,Electronics,7,84000,12600
+ORD20009,Kasun,Southern,Headphones,Electronics,4,48000,7200
+ORD20010,Kasun,Western,Smartphone,Electronics,7,630000,75600
+ORD20011,Nimal,Southern,Coconut Oil,Groceries,10,9000,810
+ORD20012,Ruwan,Western,Backpack,Stationery,8,44000,11440
+ORD20013,Saman,Western,T-Shirt,Clothing,2,5000,1250
+ORD20014,Saman,Southern,Pen Box,Stationery,10,4500,1440
+ORD20015,Kasun,Eastern,Rice 5kg,Groceries,2,3000,240
+ORD20016,Kamal,Central,Tea Packet,Groceries,2,1300,130
+ORD20017,Amal,Western,T-Shirt,Clothing,5,12500,3125
+ORD20018,Nadeesha,Southern,Headphones,Electronics,6,72000,10800
+ORD20019,Kasun,Central,Pen Box,Stationery,5,2250,720
+ORD20020,Nimal,Eastern,Pen Box,Stationery,3,1350,432
+ORD20021,Saman,Central,Headphones,Electronics,8,96000,14400
+ORD20022,Dilani,Southern,Pen Box,Stationery,9,4050,1296
+ORD20023,Amal,Southern,Laptop,Electronics,4,600000,72000
+ORD20024,Kamal,Southern,T-Shirt,Clothing,5,12500,3125
+ORD20025,Nimal,Central,Notebook,Stationery,6,2100,630
+ORD20026,Amal,Northern,T-Shirt,Clothing,8,20000,5000
+ORD20027,Sunil,Southern,Headphones,Electronics,4,48000,7200
+ORD20028,Saman,Eastern,Tea Packet,Groceries,10,6500,650
+ORD20029,Dilani,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD20030,Amal,Central,Sarong,Clothing,8,25600,7168
+ORD20031,Nimal,Western,Smartphone,Electronics,3,270000,32400
+ORD20032,Sunil,Northern,Notebook,Stationery,2,700,210
+ORD20033,Dilani,Northern,Notebook,Stationery,8,2800,840
+ORD20034,Saman,Southern,Sarong,Clothing,1,3200,896
+ORD20035,Nimal,Eastern,Tea Packet,Groceries,6,3900,390
+ORD20036,Nimal,Southern,T-Shirt,Clothing,3,7500,1875
+ORD20037,Nadeesha,Western,Backpack,Stationery,5,27500,7150
+ORD20038,Saman,Central,Sarong,Clothing,2,6400,1792
+ORD20039,Ruwan,Eastern,Notebook,Stationery,4,1400,420
+ORD20040,Sunil,Southern,Headphones,Electronics,9,108000,16200
+ORD20041,Saman,Western,Notebook,Stationery,6,2100,630
+ORD20042,Nadeesha,Western,Smartphone,Electronics,6,540000,64800
+ORD20043,Ruwan,Central,Laptop,Electronics,4,600000,72000
+ORD20044,Chamari,Western,Smartphone,Electronics,8,720000,86400
+ORD20045,Nimal,Eastern,Headphones,Electronics,3,36000,5400
+ORD20046,Nadeesha,Eastern,Headphones,Electronics,5,60000,9000
+ORD20047,Saman,Eastern,T-Shirt,Clothing,4,10000,2500
+ORD20048,Saman,Central,Backpack,Stationery,5,27500,7150
+ORD20049,Dilani,Southern,Jeans,Clothing,9,58500,12870
+ORD20050,Nadeesha,Western,Rice 5kg,Groceries,4,6000,480
+ORD20051,Nimal,Southern,Laptop,Electronics,10,1500000,180000
+ORD20052,Saman,Central,Notebook,Stationery,4,1400,420
+ORD20053,Kamal,Western,Backpack,Stationery,1,5500,1430
+ORD20054,Amal,Western,Laptop,Electronics,6,900000,108000
+ORD20055,Nimal,Eastern,Rice 5kg,Groceries,5,7500,600
+ORD20056,Nadeesha,Central,Sarong,Clothing,3,9600,2688
+ORD20057,Chamari,Eastern,Jeans,Clothing,4,26000,5720
+ORD20058,Nadeesha,Northern,Rice 5kg,Groceries,2,3000,240
+ORD20059,Nimal,Northern,Coconut Oil,Groceries,7,6300,567
+ORD20060,Dilani,Northern,Backpack,Stationery,1,5500,1430
+ORD20061,Nimal,Western,T-Shirt,Clothing,6,15000,3750
+ORD20062,Nimal,Central,Rice 5kg,Groceries,4,6000,480
+ORD20063,Saman,Northern,Headphones,Electronics,7,84000,12600
+ORD20064,Sunil,Southern,Jeans,Clothing,4,26000,5720
+ORD20065,Nimal,Northern,Sarong,Clothing,2,6400,1792
+ORD20066,Kamal,Eastern,Laptop,Electronics,2,300000,36000
+ORD20067,Amal,Central,T-Shirt,Clothing,8,20000,5000
+ORD20068,Nadeesha,Central,T-Shirt,Clothing,1,2500,625
+ORD20069,Sunil,Northern,Laptop,Electronics,7,1050000,126000
+ORD20070,Ruwan,Northern,Tea Packet,Groceries,7,4550,455
+ORD20071,Saman,Northern,Headphones,Electronics,4,48000,7200
+ORD20072,Ruwan,Central,Laptop,Electronics,10,1500000,180000
+ORD20073,Saman,Western,Backpack,Stationery,6,33000,8580
+ORD20074,Kamal,Western,Notebook,Stationery,8,2800,840
+ORD20075,Saman,Eastern,Headphones,Electronics,1,12000,1800
+ORD20076,Saman,Western,Headphones,Electronics,2,24000,3600
+ORD20077,Chamari,Western,Pen Box,Stationery,4,1800,576
+ORD20078,Dilani,Western,Notebook,Stationery,4,1400,420
+ORD20079,Chamari,Eastern,Laptop,Electronics,10,1500000,180000
+ORD20080,Nimal,Northern,Pen Box,Stationery,10,4500,1440
+ORD20081,Chamari,Eastern,Coconut Oil,Groceries,5,4500,405
+ORD20082,Amal,Southern,Rice 5kg,Groceries,5,7500,600
+ORD20083,Dilani,Central,Pen Box,Stationery,5,2250,720
+ORD20084,Nadeesha,Southern,Smartphone,Electronics,1,90000,10800
+ORD20085,Nadeesha,Eastern,Notebook,Stationery,2,700,210
+ORD20086,Nimal,Eastern,Rice 5kg,Groceries,9,13500,1080
+ORD20087,Ruwan,Central,Coconut Oil,Groceries,2,1800,162
+ORD20088,Amal,Southern,Tea Packet,Groceries,3,1950,195
+ORD20089,Nadeesha,Eastern,Backpack,Stationery,5,27500,7150
+ORD20090,Chamari,Eastern,Laptop,Electronics,9,1350000,162000
+ORD20091,Ruwan,Western,Headphones,Electronics,5,60000,9000
+ORD20092,Nimal,Western,Backpack,Stationery,9,49500,12870
+ORD20093,Sunil,Southern,Tea Packet,Groceries,10,6500,650
+ORD20094,Amal,Southern,Rice 5kg,Groceries,5,7500,600
+ORD20095,Saman,Northern,Tea Packet,Groceries,1,650,65
+ORD20096,Nimal,Northern,Tea Packet,Groceries,1,650,65
+ORD20097,Kamal,Southern,Headphones,Electronics,5,60000,9000
+ORD20098,Sunil,Northern,Sarong,Clothing,7,22400,6272
+ORD20099,Saman,Western,Smartphone,Electronics,2,180000,21600
+ORD20100,Sunil,Eastern,Laptop,Electronics,6,900000,108000
+ORD20101,Chamari,Eastern,Headphones,Electronics,7,84000,12600
+ORD20102,Sunil,Western,Tea Packet,Groceries,6,3900,390
+ORD20103,Kamal,Southern,Rice 5kg,Groceries,4,6000,480
+ORD20104,Nimal,Southern,Sarong,Clothing,7,22400,6272
+ORD20105,Chamari,Central,Rice 5kg,Groceries,3,4500,360
+ORD20106,Sunil,Northern,Laptop,Electronics,3,450000,54000
+ORD20107,Kasun,Northern,Pen Box,Stationery,4,1800,576
+ORD20108,Ruwan,Central,Backpack,Stationery,2,11000,2860
+ORD20109,Dilani,Western,Jeans,Clothing,4,26000,5720
+ORD20110,Amal,Northern,Coconut Oil,Groceries,5,4500,405
+ORD20111,Amal,Central,Laptop,Electronics,4,600000,72000
+ORD20112,Dilani,Southern,Tea Packet,Groceries,2,1300,130
+ORD20113,Ruwan,Southern,Pen Box,Stationery,9,4050,1296
+ORD20114,Dilani,Eastern,Coconut Oil,Groceries,1,900,81
+ORD20115,Nimal,Southern,Headphones,Electronics,10,120000,18000
+ORD20116,Ruwan,Western,Smartphone,Electronics,10,900000,108000
+ORD20117,Dilani,Southern,Backpack,Stationery,6,33000,8580
+ORD20118,Dilani,Eastern,Sarong,Clothing,2,6400,1792
+ORD20119,Dilani,Eastern,Rice 5kg,Groceries,5,7500,600
+ORD20120,Kamal,Northern,Laptop,Electronics,9,1350000,162000
+ORD20121,Saman,Central,Coconut Oil,Groceries,7,6300,567
+ORD20122,Nimal,Southern,Notebook,Stationery,6,2100,630
+ORD20123,Nimal,Southern,Sarong,Clothing,5,16000,4480
+ORD20124,Dilani,Southern,T-Shirt,Clothing,5,12500,3125
+ORD20125,Saman,Central,Rice 5kg,Groceries,7,10500,840
+ORD20126,Dilani,Central,Notebook,Stationery,10,3500,1050
+ORD20127,Ruwan,Northern,Sarong,Clothing,1,3200,896
+ORD20128,Ruwan,Southern,Rice 5kg,Groceries,7,10500,840
+ORD20129,Chamari,Eastern,Pen Box,Stationery,6,2700,864
+ORD20130,Nadeesha,Northern,Jeans,Clothing,4,26000,5720
+ORD20131,Saman,Northern,Backpack,Stationery,3,16500,4290
+ORD20132,Nimal,Southern,Sarong,Clothing,10,32000,8960
+ORD20133,Kasun,Western,Rice 5kg,Groceries,5,7500,600
+ORD20134,Amal,Central,Headphones,Electronics,1,12000,1800
+ORD20135,Kamal,Central,Jeans,Clothing,10,65000,14300
+ORD20136,Nimal,Northern,T-Shirt,Clothing,10,25000,6250
+ORD20137,Amal,Northern,Jeans,Clothing,7,45500,10010
+ORD20138,Amal,Central,Pen Box,Stationery,1,450,144
+ORD20139,Nimal,Northern,Rice 5kg,Groceries,3,4500,360
+ORD20140,Saman,Northern,Laptop,Electronics,9,1350000,162000
+ORD20141,Amal,Western,Jeans,Clothing,3,19500,4290
+ORD20142,Nadeesha,Eastern,Sarong,Clothing,10,32000,8960
+ORD20143,Kasun,Northern,Notebook,Stationery,9,3150,945
+ORD20144,Dilani,Eastern,Jeans,Clothing,3,19500,4290
+ORD20145,Nadeesha,Northern,Tea Packet,Groceries,4,2600,260
+ORD20146,Ruwan,Eastern,Jeans,Clothing,4,26000,5720
+ORD20147,Ruwan,Northern,Smartphone,Electronics,5,450000,54000
+ORD20148,Amal,Southern,Coconut Oil,Groceries,6,5400,486
+ORD20149,Saman,Western,Headphones,Electronics,3,36000,5400
+ORD20150,Amal,Northern,Backpack,Stationery,3,16500,4290
+ORD20151,Amal,Western,T-Shirt,Clothing,7,17500,4375
+ORD20152,Kasun,Eastern,Jeans,Clothing,7,45500,10010
+ORD20153,Kamal,Central,T-Shirt,Clothing,7,17500,4375
+ORD20154,Chamari,Western,Notebook,Stationery,7,2450,735
+ORD20155,Nadeesha,Western,Coconut Oil,Groceries,5,4500,405
+ORD20156,Dilani,Northern,Sarong,Clothing,9,28800,8064
+ORD20157,Chamari,Central,Jeans,Clothing,4,26000,5720
+ORD20158,Ruwan,Northern,Jeans,Clothing,1,6500,1430
+ORD20159,Dilani,Southern,Pen Box,Stationery,7,3150,1008
+ORD20160,Sunil,Northern,Headphones,Electronics,10,120000,18000
+ORD20161,Saman,Western,T-Shirt,Clothing,10,25000,6250
+ORD20162,Chamari,Western,Smartphone,Electronics,7,630000,75600
+ORD20163,Sunil,Northern,Headphones,Electronics,1,12000,1800
+ORD20164,Ruwan,Northern,Coconut Oil,Groceries,4,3600,324
+ORD20165,Nadeesha,Southern,Coconut Oil,Groceries,7,6300,567
+ORD20166,Ruwan,Northern,Tea Packet,Groceries,2,1300,130
+ORD20167,Nadeesha,Western,Backpack,Stationery,9,49500,12870
+ORD20168,Kamal,Southern,Rice 5kg,Groceries,2,3000,240
+ORD20169,Kamal,Western,Rice 5kg,Groceries,4,6000,480
+ORD20170,Kamal,Eastern,Headphones,Electronics,4,48000,7200
+ORD20171,Sunil,Northern,Pen Box,Stationery,2,900,288
+ORD20172,Chamari,Central,Jeans,Clothing,5,32500,7150
+ORD20173,Kasun,Central,Notebook,Stationery,10,3500,1050
+ORD20174,Nimal,Central,Tea Packet,Groceries,2,1300,130
+ORD20175,Chamari,Western,Tea Packet,Groceries,10,6500,650
+ORD20176,Dilani,Northern,Backpack,Stationery,4,22000,5720
+ORD20177,Nimal,Eastern,Backpack,Stationery,4,22000,5720
+ORD20178,Nimal,Southern,Pen Box,Stationery,10,4500,1440
+ORD20179,Nimal,Eastern,Laptop,Electronics,6,900000,108000
+ORD20180,Saman,Northern,Pen Box,Stationery,6,2700,864
+ORD20181,Nimal,Eastern,Pen Box,Stationery,6,2700,864
+ORD20182,Kamal,Northern,Jeans,Clothing,2,13000,2860
+ORD20183,Dilani,Southern,Pen Box,Stationery,8,3600,1152
+ORD20184,Sunil,Northern,Headphones,Electronics,9,108000,16200
+ORD20185,Ruwan,Eastern,Sarong,Clothing,8,25600,7168
+ORD20186,Nadeesha,Northern,Backpack,Stationery,10,55000,14300
+ORD20187,Ruwan,Southern,Rice 5kg,Groceries,2,3000,240
+ORD20188,Ruwan,Northern,Rice 5kg,Groceries,8,12000,960
+ORD20189,Chamari,Eastern,Pen Box,Stationery,7,3150,1008
+ORD20190,Kasun,Western,Jeans,Clothing,6,39000,8580
+ORD20191,Sunil,Northern,Rice 5kg,Groceries,6,9000,720
+ORD20192,Ruwan,Southern,Tea Packet,Groceries,10,6500,650
+ORD20193,Ruwan,Eastern,Laptop,Electronics,9,1350000,162000
+ORD20194,Amal,Western,Rice 5kg,Groceries,7,10500,840
+ORD20195,Nadeesha,Eastern,Rice 5kg,Groceries,8,12000,960
+ORD20196,Nadeesha,Northern,Laptop,Electronics,2,300000,36000
+ORD20197,Ruwan,Central,T-Shirt,Clothing,4,10000,2500
+ORD20198,Ruwan,Eastern,Coconut Oil,Groceries,8,7200,648
+ORD20199,Saman,Eastern,Coconut Oil,Groceries,7,6300,567
+ORD20200,Saman,Southern,Coconut Oil,Groceries,8,7200,648
+ORD20201,Ruwan,Southern,Tea Packet,Groceries,4,2600,260
+ORD20202,Nimal,Central,Coconut Oil,Groceries,2,1800,162
+ORD20203,Saman,Central,Rice 5kg,Groceries,4,6000,480
+ORD20204,Nadeesha,Southern,Backpack,Stationery,10,55000,14300
+ORD20205,Saman,Eastern,Tea Packet,Groceries,2,1300,130
+ORD20206,Amal,Southern,Rice 5kg,Groceries,6,9000,720
+ORD20207,Sunil,Southern,Laptop,Electronics,9,1350000,162000
+ORD20208,Sunil,Southern,Laptop,Electronics,1,150000,18000
+ORD20209,Saman,Southern,Backpack,Stationery,3,16500,4290
+ORD20210,Nadeesha,Western,Laptop,Electronics,10,1500000,180000
+ORD20211,Ruwan,Northern,Jeans,Clothing,8,52000,11440
+ORD20212,Kasun,Central,Laptop,Electronics,5,750000,90000
+ORD20213,Nadeesha,Western,Smartphone,Electronics,7,630000,75600
+ORD20214,Nadeesha,Western,Notebook,Stationery,1,350,105
+ORD20215,Sunil,Central,Notebook,Stationery,5,1750,525
+ORD20216,Nimal,Central,Smartphone,Electronics,9,810000,97200
+ORD20217,Dilani,Eastern,Notebook,Stationery,10,3500,1050
+ORD20218,Amal,Eastern,T-Shirt,Clothing,8,20000,5000
+ORD20219,Nadeesha,Southern,Notebook,Stationery,7,2450,735
+ORD20220,Ruwan,Eastern,Notebook,Stationery,1,350,105
+ORD20221,Chamari,Western,Rice 5kg,Groceries,4,6000,480
+ORD20222,Ruwan,Western,Headphones,Electronics,4,48000,7200
+ORD20223,Sunil,Eastern,Smartphone,Electronics,3,270000,32400
+ORD20224,Kamal,Northern,Jeans,Clothing,10,65000,14300
+ORD20225,Nadeesha,Southern,Laptop,Electronics,4,600000,72000
+ORD20226,Ruwan,Southern,Backpack,Stationery,8,44000,11440
+ORD20227,Nimal,Central,Tea Packet,Groceries,10,6500,650
+ORD20228,Amal,Northern,Smartphone,Electronics,9,810000,97200
+ORD20229,Amal,Central,Tea Packet,Groceries,3,1950,195
+ORD20230,Nimal,Western,Headphones,Electronics,5,60000,9000
+ORD20231,Chamari,Eastern,Tea Packet,Groceries,8,5200,520
+ORD20232,Nimal,Northern,Backpack,Stationery,5,27500,7150
+ORD20233,Dilani,Southern,Sarong,Clothing,9,28800,8064
+ORD20234,Nadeesha,Northern,Smartphone,Electronics,10,900000,108000
+ORD20235,Kamal,Northern,Backpack,Stationery,6,33000,8580
+ORD20236,Chamari,Southern,Laptop,Electronics,2,300000,36000
+ORD20237,Amal,Eastern,Notebook,Stationery,1,350,105
+ORD20238,Ruwan,Eastern,Laptop,Electronics,3,450000,54000
+ORD20239,Nadeesha,Eastern,Pen Box,Stationery,8,3600,1152
+ORD20240,Ruwan,Central,Notebook,Stationery,7,2450,735
+ORD20241,Nadeesha,Western,Jeans,Clothing,6,39000,8580
+ORD20242,Dilani,Southern,Coconut Oil,Groceries,2,1800,162
+ORD20243,Sunil,Southern,T-Shirt,Clothing,8,20000,5000
+ORD20244,Ruwan,Northern,Sarong,Clothing,1,3200,896
+ORD20245,Nadeesha,Western,Coconut Oil,Groceries,5,4500,405
+ORD20246,Kasun,Western,T-Shirt,Clothing,9,22500,5625
+ORD20247,Kamal,Eastern,Jeans,Clothing,7,45500,10010
+ORD20248,Kamal,Central,Sarong,Clothing,6,19200,5376
+ORD20249,Chamari,Northern,Pen Box,Stationery,8,3600,1152
+ORD20250,Kamal,Central,Tea Packet,Groceries,9,5850,585
+ORD20251,Sunil,Southern,Jeans,Clothing,8,52000,11440
+ORD20252,Nimal,Western,Pen Box,Stationery,10,4500,1440
+ORD20253,Amal,Central,Tea Packet,Groceries,9,5850,585
+ORD20254,Kamal,Eastern,T-Shirt,Clothing,2,5000,1250
+ORD20255,Amal,Western,Jeans,Clothing,2,13000,2860
+ORD20256,Sunil,Northern,Backpack,Stationery,5,27500,7150
+ORD20257,Saman,Southern,T-Shirt,Clothing,8,20000,5000
+ORD20258,Nadeesha,Central,Jeans,Clothing,9,58500,12870
+ORD20259,Sunil,Northern,Rice 5kg,Groceries,10,15000,1200
+ORD20260,Saman,Central,Smartphone,Electronics,5,450000,54000
+ORD20261,Dilani,Southern,Sarong,Clothing,5,16000,4480
+ORD20262,Kamal,Southern,Backpack,Stationery,5,27500,7150
+ORD20263,Chamari,Eastern,Pen Box,Stationery,8,3600,1152
+ORD20264,Sunil,Northern,Sarong,Clothing,8,25600,7168
+ORD20265,Kasun,Southern,Sarong,Clothing,9,28800,8064
+ORD20266,Dilani,Northern,Coconut Oil,Groceries,4,3600,324
+ORD20267,Amal,Eastern,T-Shirt,Clothing,4,10000,2500
+ORD20268,Dilani,Western,Coconut Oil,Groceries,8,7200,648
+ORD20269,Dilani,Northern,Pen Box,Stationery,3,1350,432
+ORD20270,Nadeesha,Western,Headphones,Electronics,9,108000,16200
+ORD20271,Chamari,Southern,Smartphone,Electronics,8,720000,86400
+ORD20272,Nimal,Eastern,Jeans,Clothing,1,6500,1430
+ORD20273,Sunil,Northern,Pen Box,Stationery,3,1350,432
+ORD20274,Nimal,Northern,Tea Packet,Groceries,6,3900,390
+ORD20275,Chamari,Northern,Pen Box,Stationery,2,900,288
+ORD20276,Kasun,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD20277,Nadeesha,Eastern,Laptop,Electronics,10,1500000,180000
+ORD20278,Nimal,Central,Pen Box,Stationery,5,2250,720
+ORD20279,Amal,Western,T-Shirt,Clothing,2,5000,1250
+ORD20280,Nimal,Northern,Headphones,Electronics,5,60000,9000
+ORD20281,Kamal,Western,Coconut Oil,Groceries,1,900,81
+ORD20282,Ruwan,Southern,Coconut Oil,Groceries,7,6300,567
+ORD20283,Sunil,Central,Sarong,Clothing,7,22400,6272
+ORD20284,Chamari,Central,Headphones,Electronics,3,36000,5400
+ORD20285,Nimal,Eastern,T-Shirt,Clothing,10,25000,6250
+ORD20286,Amal,Northern,Notebook,Stationery,3,1050,315
+ORD20287,Amal,Northern,Pen Box,Stationery,5,2250,720
+ORD20288,Nadeesha,Southern,Pen Box,Stationery,1,450,144
+ORD20289,Nadeesha,Southern,Pen Box,Stationery,9,4050,1296
+ORD20290,Sunil,Western,Jeans,Clothing,6,39000,8580
+ORD20291,Chamari,Southern,Pen Box,Stationery,7,3150,1008
+ORD20292,Ruwan,Northern,Tea Packet,Groceries,4,2600,260
+ORD20293,Dilani,Northern,Smartphone,Electronics,4,360000,43200
+ORD20294,Dilani,Eastern,Coconut Oil,Groceries,10,9000,810
+ORD20295,Ruwan,Southern,Laptop,Electronics,7,1050000,126000
+ORD20296,Ruwan,Western,Notebook,Stationery,1,350,105
+ORD20297,Chamari,Northern,Tea Packet,Groceries,4,2600,260
+ORD20298,Chamari,Southern,Rice 5kg,Groceries,4,6000,480
+ORD20299,Chamari,Southern,Pen Box,Stationery,3,1350,432
+ORD20300,Nimal,Western,Tea Packet,Groceries,8,5200,520
+ORD20301,Kamal,Eastern,Coconut Oil,Groceries,3,2700,243
+ORD20302,Nimal,Southern,Coconut Oil,Groceries,7,6300,567
+ORD20303,Sunil,Central,Headphones,Electronics,9,108000,16200
+ORD20304,Kasun,Eastern,Sarong,Clothing,5,16000,4480
+ORD20305,Sunil,Southern,Jeans,Clothing,5,32500,7150
+ORD20306,Kasun,Western,Jeans,Clothing,2,13000,2860
+ORD20307,Sunil,Central,Pen Box,Stationery,7,3150,1008
+ORD20308,Saman,Southern,Smartphone,Electronics,7,630000,75600
+ORD20309,Kamal,Southern,Sarong,Clothing,2,6400,1792
+ORD20310,Nadeesha,Southern,Pen Box,Stationery,5,2250,720
+ORD20311,Chamari,Northern,Pen Box,Stationery,6,2700,864
+ORD20312,Nimal,Central,Jeans,Clothing,1,6500,1430
+ORD20313,Chamari,Eastern,Coconut Oil,Groceries,10,9000,810
+ORD20314,Amal,Western,Pen Box,Stationery,8,3600,1152
+ORD20315,Ruwan,Northern,Smartphone,Electronics,3,270000,32400
+ORD20316,Kamal,Western,Tea Packet,Groceries,8,5200,520
+ORD20317,Nimal,Western,Rice 5kg,Groceries,9,13500,1080
+ORD20318,Sunil,Northern,Jeans,Clothing,6,39000,8580
+ORD20319,Saman,Northern,Notebook,Stationery,3,1050,315
+ORD20320,Dilani,Western,Jeans,Clothing,10,65000,14300
+ORD20321,Dilani,Southern,Laptop,Electronics,6,900000,108000
+ORD20322,Amal,Northern,Jeans,Clothing,4,26000,5720
+ORD20323,Kasun,Western,Pen Box,Stationery,6,2700,864
+ORD20324,Saman,Southern,Laptop,Electronics,7,1050000,126000
+ORD20325,Ruwan,Central,Smartphone,Electronics,8,720000,86400
+ORD20326,Nimal,Central,Pen Box,Stationery,10,4500,1440
+ORD20327,Kamal,Western,Coconut Oil,Groceries,4,3600,324
+ORD20328,Sunil,Eastern,Rice 5kg,Groceries,2,3000,240
+ORD20329,Saman,Central,Notebook,Stationery,4,1400,420
+ORD20330,Amal,Southern,Headphones,Electronics,10,120000,18000
+ORD20331,Kamal,Southern,Headphones,Electronics,3,36000,5400
+ORD20332,Saman,Southern,Headphones,Electronics,2,24000,3600
+ORD20333,Kamal,Central,Laptop,Electronics,6,900000,108000
+ORD20334,Amal,Eastern,Coconut Oil,Groceries,1,900,81
+ORD20335,Sunil,Southern,Laptop,Electronics,3,450000,54000
+ORD20336,Dilani,Eastern,Smartphone,Electronics,2,180000,21600
+ORD20337,Nadeesha,Northern,Coconut Oil,Groceries,9,8100,729
+ORD20338,Chamari,Western,Jeans,Clothing,9,58500,12870
+ORD20339,Amal,Eastern,Laptop,Electronics,9,1350000,162000
+ORD20340,Ruwan,Northern,Pen Box,Stationery,1,450,144
+ORD20341,Kamal,Northern,T-Shirt,Clothing,7,17500,4375
+ORD20342,Nimal,Northern,Backpack,Stationery,8,44000,11440
+ORD20343,Nimal,Western,Coconut Oil,Groceries,10,9000,810
+ORD20344,Sunil,Western,Headphones,Electronics,5,60000,9000
+ORD20345,Chamari,Eastern,Sarong,Clothing,6,19200,5376
+ORD20346,Dilani,Eastern,Sarong,Clothing,5,16000,4480
+ORD20347,Nadeesha,Eastern,Notebook,Stationery,7,2450,735
+ORD20348,Nimal,Western,Pen Box,Stationery,9,4050,1296
+ORD20349,Amal,Northern,Jeans,Clothing,4,26000,5720
+ORD20350,Dilani,Southern,Jeans,Clothing,7,45500,10010
+ORD20351,Dilani,Western,Coconut Oil,Groceries,7,6300,567
+ORD20352,Kasun,Southern,Coconut Oil,Groceries,3,2700,243
+ORD20353,Nadeesha,Western,Smartphone,Electronics,2,180000,21600
+ORD20354,Nimal,Northern,Smartphone,Electronics,6,540000,64800
+ORD20355,Sunil,Eastern,Laptop,Electronics,10,1500000,180000
+ORD20356,Saman,Eastern,Coconut Oil,Groceries,2,1800,162
+ORD20357,Dilani,Southern,Pen Box,Stationery,7,3150,1008
+ORD20358,Kamal,Southern,Notebook,Stationery,5,1750,525
+ORD20359,Kasun,Western,Notebook,Stationery,9,3150,945
+ORD20360,Amal,Central,Pen Box,Stationery,8,3600,1152
+ORD20361,Amal,Western,Coconut Oil,Groceries,9,8100,729
+ORD20362,Kasun,Western,Tea Packet,Groceries,10,6500,650
+ORD20363,Amal,Northern,Sarong,Clothing,10,32000,8960
+ORD20364,Chamari,Eastern,Laptop,Electronics,10,1500000,180000
+ORD20365,Ruwan,Western,Headphones,Electronics,5,60000,9000
+ORD20366,Ruwan,Southern,Coconut Oil,Groceries,1,900,81
+ORD20367,Sunil,Central,Notebook,Stationery,7,2450,735
+ORD20368,Nimal,Central,Backpack,Stationery,1,5500,1430
+ORD20369,Nimal,Eastern,Rice 5kg,Groceries,7,10500,840
+ORD20370,Dilani,Northern,Coconut Oil,Groceries,3,2700,243
+ORD20371,Kasun,Southern,Backpack,Stationery,6,33000,8580
+ORD20372,Chamari,Eastern,Smartphone,Electronics,1,90000,10800
+ORD20373,Sunil,Central,Notebook,Stationery,1,350,105
+ORD20374,Nimal,Southern,Jeans,Clothing,7,45500,10010
+ORD20375,Nadeesha,Eastern,Jeans,Clothing,7,45500,10010
+ORD20376,Ruwan,Central,Sarong,Clothing,2,6400,1792
+ORD20377,Kasun,Northern,Smartphone,Electronics,5,450000,54000
+ORD20378,Chamari,Northern,Sarong,Clothing,5,16000,4480
+ORD20379,Kamal,Central,T-Shirt,Clothing,10,25000,6250
+ORD20380,Kamal,Western,Rice 5kg,Groceries,5,7500,600
+ORD20381,Amal,Central,Tea Packet,Groceries,5,3250,325
+ORD20382,Kasun,Western,Laptop,Electronics,8,1200000,144000
+ORD20383,Dilani,Central,Headphones,Electronics,7,84000,12600
+ORD20384,Saman,Central,Sarong,Clothing,9,28800,8064
+ORD20385,Kasun,Western,T-Shirt,Clothing,1,2500,625
+ORD20386,Dilani,Western,Jeans,Clothing,2,13000,2860
+ORD20387,Kasun,Eastern,T-Shirt,Clothing,10,25000,6250
+ORD20388,Dilani,Northern,Tea Packet,Groceries,2,1300,130
+ORD20389,Dilani,Western,Coconut Oil,Groceries,3,2700,243
+ORD20390,Chamari,Northern,Backpack,Stationery,6,33000,8580
+ORD20391,Nimal,Northern,Smartphone,Electronics,4,360000,43200
+ORD20392,Dilani,Eastern,T-Shirt,Clothing,9,22500,5625
+ORD20393,Nimal,Northern,Tea Packet,Groceries,6,3900,390
+ORD20394,Amal,Southern,Headphones,Electronics,2,24000,3600
+ORD20395,Saman,Western,Sarong,Clothing,9,28800,8064
+ORD20396,Amal,Southern,Coconut Oil,Groceries,3,2700,243
+ORD20397,Amal,Western,Headphones,Electronics,5,60000,9000
+ORD20398,Amal,Central,Notebook,Stationery,3,1050,315
+ORD20399,Nimal,Central,Pen Box,Stationery,8,3600,1152
+ORD20400,Nadeesha,Eastern,Notebook,Stationery,8,2800,840
+ORD20401,Chamari,Eastern,Coconut Oil,Groceries,6,5400,486
+ORD20402,Sunil,Northern,Smartphone,Electronics,8,720000,86400
+ORD20403,Nadeesha,Southern,Tea Packet,Groceries,10,6500,650
+ORD20404,Kamal,Southern,Sarong,Clothing,2,6400,1792
+ORD20405,Ruwan,Northern,Jeans,Clothing,1,6500,1430
+ORD20406,Kamal,Southern,Tea Packet,Groceries,2,1300,130
+ORD20407,Nimal,Eastern,Notebook,Stationery,9,3150,945
+ORD20408,Dilani,Northern,Notebook,Stationery,9,3150,945
+ORD20409,Kamal,Northern,Notebook,Stationery,4,1400,420
+ORD20410,Kasun,Eastern,Jeans,Clothing,9,58500,12870
+ORD20411,Sunil,Western,Jeans,Clothing,2,13000,2860
+ORD20412,Kasun,Western,Sarong,Clothing,3,9600,2688
+ORD20413,Kamal,Central,Backpack,Stationery,8,44000,11440
+ORD20414,Nadeesha,Eastern,Sarong,Clothing,10,32000,8960
+ORD20415,Sunil,Southern,Coconut Oil,Groceries,5,4500,405
+ORD20416,Dilani,Northern,Coconut Oil,Groceries,10,9000,810
+ORD20417,Kamal,Southern,Smartphone,Electronics,6,540000,64800
+ORD20418,Nimal,Eastern,Pen Box,Stationery,7,3150,1008
+ORD20419,Ruwan,Southern,Backpack,Stationery,10,55000,14300
+ORD20420,Sunil,Southern,Smartphone,Electronics,10,900000,108000
+ORD20421,Sunil,Southern,Tea Packet,Groceries,7,4550,455
+ORD20422,Sunil,Eastern,Backpack,Stationery,2,11000,2860
+ORD20423,Ruwan,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD20424,Sunil,Eastern,Smartphone,Electronics,7,630000,75600
+ORD20425,Saman,Southern,Laptop,Electronics,6,900000,108000
+ORD20426,Ruwan,Central,Rice 5kg,Groceries,6,9000,720
+ORD20427,Nadeesha,Central,Rice 5kg,Groceries,3,4500,360
+ORD20428,Sunil,Western,Tea Packet,Groceries,2,1300,130
+ORD20429,Saman,Eastern,Backpack,Stationery,9,49500,12870
+ORD20430,Kamal,Southern,Notebook,Stationery,3,1050,315
+ORD20431,Chamari,Northern,Headphones,Electronics,3,36000,5400
+ORD20432,Sunil,Eastern,Headphones,Electronics,8,96000,14400
+ORD20433,Kamal,Northern,Coconut Oil,Groceries,4,3600,324
+ORD20434,Nadeesha,Eastern,Tea Packet,Groceries,8,5200,520
+ORD20435,Amal,Eastern,Rice 5kg,Groceries,5,7500,600
+ORD20436,Nadeesha,Central,Coconut Oil,Groceries,10,9000,810
+ORD20437,Nadeesha,Northern,Tea Packet,Groceries,7,4550,455
+ORD20438,Saman,Eastern,T-Shirt,Clothing,3,7500,1875
+ORD20439,Amal,Eastern,Headphones,Electronics,5,60000,9000
+ORD20440,Kamal,Northern,Coconut Oil,Groceries,9,8100,729
+ORD20441,Nimal,Eastern,Smartphone,Electronics,5,450000,54000
+ORD20442,Nimal,Central,Tea Packet,Groceries,8,5200,520
+ORD20443,Saman,Central,T-Shirt,Clothing,2,5000,1250
+ORD20444,Amal,Northern,Coconut Oil,Groceries,1,900,81
+ORD20445,Dilani,Western,T-Shirt,Clothing,9,22500,5625
+ORD20446,Kasun,Central,T-Shirt,Clothing,2,5000,1250
+ORD20447,Kasun,Central,Laptop,Electronics,6,900000,108000
+ORD20448,Nimal,Southern,Headphones,Electronics,3,36000,5400
+ORD20449,Kamal,Southern,Jeans,Clothing,3,19500,4290
+ORD20450,Nadeesha,Northern,Notebook,Stationery,1,350,105
+ORD20451,Nimal,Western,Tea Packet,Groceries,4,2600,260
+ORD20452,Sunil,Eastern,Backpack,Stationery,10,55000,14300
+ORD20453,Saman,Northern,Smartphone,Electronics,5,450000,54000
+ORD20454,Amal,Southern,Smartphone,Electronics,1,90000,10800
+ORD20455,Amal,Northern,Pen Box,Stationery,10,4500,1440
+ORD20456,Nadeesha,Western,Smartphone,Electronics,8,720000,86400
+ORD20457,Chamari,Eastern,Laptop,Electronics,9,1350000,162000
+ORD20458,Chamari,Central,Backpack,Stationery,3,16500,4290
+ORD20459,Ruwan,Northern,Laptop,Electronics,10,1500000,180000
+ORD20460,Kasun,Central,Notebook,Stationery,7,2450,735
+ORD20461,Sunil,Western,Sarong,Clothing,6,19200,5376
+ORD20462,Nimal,Eastern,Sarong,Clothing,9,28800,8064
+ORD20463,Saman,Eastern,Laptop,Electronics,7,1050000,126000
+ORD20464,Nadeesha,Western,Pen Box,Stationery,7,3150,1008
+ORD20465,Kasun,Southern,Backpack,Stationery,1,5500,1430
+ORD20466,Kasun,Western,Coconut Oil,Groceries,4,3600,324
+ORD20467,Nimal,Eastern,Backpack,Stationery,6,33000,8580
+ORD20468,Sunil,Western,Coconut Oil,Groceries,9,8100,729
+ORD20469,Kasun,Central,Pen Box,Stationery,8,3600,1152
+ORD20470,Nadeesha,Central,Headphones,Electronics,2,24000,3600
+ORD20471,Nadeesha,Western,Tea Packet,Groceries,4,2600,260
+ORD20472,Kamal,Central,Laptop,Electronics,6,900000,108000
+ORD20473,Ruwan,Eastern,T-Shirt,Clothing,9,22500,5625
+ORD20474,Nadeesha,Southern,Laptop,Electronics,4,600000,72000
+ORD20475,Ruwan,Southern,Laptop,Electronics,6,900000,108000
+ORD20476,Ruwan,Western,Coconut Oil,Groceries,7,6300,567
+ORD20477,Dilani,Northern,T-Shirt,Clothing,6,15000,3750
+ORD20478,Sunil,Northern,Backpack,Stationery,8,44000,11440
+ORD20479,Kasun,Eastern,Tea Packet,Groceries,2,1300,130
+ORD20480,Dilani,Western,T-Shirt,Clothing,10,25000,6250
+ORD20481,Sunil,Eastern,Tea Packet,Groceries,6,3900,390
+ORD20482,Nimal,Western,Coconut Oil,Groceries,5,4500,405
+ORD20483,Ruwan,Northern,Notebook,Stationery,7,2450,735
+ORD20484,Sunil,Northern,Coconut Oil,Groceries,8,7200,648
+ORD20485,Kamal,Southern,Notebook,Stationery,7,2450,735
+ORD20486,Ruwan,Western,Smartphone,Electronics,7,630000,75600
+ORD20487,Kasun,Eastern,Backpack,Stationery,3,16500,4290
+ORD20488,Kamal,Central,Notebook,Stationery,8,2800,840
+ORD20489,Kamal,Central,Smartphone,Electronics,4,360000,43200
+ORD20490,Kasun,Southern,T-Shirt,Clothing,10,25000,6250
+ORD20491,Kamal,Eastern,Headphones,Electronics,8,96000,14400
+ORD20492,Kasun,Southern,Jeans,Clothing,2,13000,2860
+ORD20493,Chamari,Central,Sarong,Clothing,6,19200,5376
+ORD20494,Dilani,Southern,Pen Box,Stationery,5,2250,720
+ORD20495,Amal,Western,Laptop,Electronics,3,450000,54000
+ORD20496,Nadeesha,Eastern,T-Shirt,Clothing,9,22500,5625
+ORD20497,Nimal,Southern,Tea Packet,Groceries,8,5200,520
+ORD20498,Amal,Eastern,Tea Packet,Groceries,8,5200,520
+ORD20499,Amal,Western,Headphones,Electronics,2,24000,3600
+ORD20500,Nadeesha,Central,Backpack,Stationery,8,44000,11440
+ORD20501,Nimal,Southern,Pen Box,Stationery,6,2700,864
+ORD20502,Nimal,Eastern,Sarong,Clothing,5,16000,4480
+ORD20503,Ruwan,Central,Backpack,Stationery,3,16500,4290
+ORD20504,Kasun,Eastern,Rice 5kg,Groceries,2,3000,240
+ORD20505,Amal,Central,Rice 5kg,Groceries,8,12000,960
+ORD20506,Kamal,Southern,Sarong,Clothing,10,32000,8960
+ORD20507,Kasun,Northern,Sarong,Clothing,3,9600,2688
+ORD20508,Chamari,Western,Smartphone,Electronics,5,450000,54000
+ORD20509,Dilani,Northern,Sarong,Clothing,7,22400,6272
+ORD20510,Dilani,Eastern,Smartphone,Electronics,3,270000,32400
+ORD20511,Kasun,Western,Jeans,Clothing,8,52000,11440
+ORD20512,Saman,Southern,Headphones,Electronics,9,108000,16200
+ORD20513,Chamari,Central,Headphones,Electronics,7,84000,12600
+ORD20514,Saman,Western,Smartphone,Electronics,9,810000,97200
+ORD20515,Sunil,Southern,Headphones,Electronics,3,36000,5400
+ORD20516,Kasun,Central,Coconut Oil,Groceries,9,8100,729
+ORD20517,Ruwan,Western,Tea Packet,Groceries,4,2600,260
+ORD20518,Saman,Southern,Headphones,Electronics,5,60000,9000
+ORD20519,Chamari,Eastern,Smartphone,Electronics,9,810000,97200
+ORD20520,Sunil,Eastern,Notebook,Stationery,3,1050,315
+ORD20521,Sunil,Eastern,Backpack,Stationery,10,55000,14300
+ORD20522,Kasun,Eastern,Laptop,Electronics,1,150000,18000
+ORD20523,Nimal,Western,Pen Box,Stationery,10,4500,1440
+ORD20524,Ruwan,Central,Notebook,Stationery,7,2450,735
+ORD20525,Chamari,Western,Jeans,Clothing,9,58500,12870
+ORD20526,Ruwan,Southern,Jeans,Clothing,4,26000,5720
+ORD20527,Dilani,Southern,Jeans,Clothing,2,13000,2860
+ORD20528,Kamal,Central,Jeans,Clothing,7,45500,10010
+ORD20529,Nadeesha,Northern,Rice 5kg,Groceries,6,9000,720
+ORD20530,Chamari,Central,Coconut Oil,Groceries,6,5400,486
+ORD20531,Kasun,Northern,Headphones,Electronics,6,72000,10800
+ORD20532,Saman,Eastern,Smartphone,Electronics,6,540000,64800
+ORD20533,Amal,Northern,Smartphone,Electronics,5,450000,54000
+ORD20534,Nadeesha,Central,Headphones,Electronics,2,24000,3600
+ORD20535,Kamal,Southern,T-Shirt,Clothing,10,25000,6250
+ORD20536,Dilani,Central,Headphones,Electronics,6,72000,10800
+ORD20537,Chamari,Southern,Rice 5kg,Groceries,3,4500,360
+ORD20538,Nadeesha,Eastern,Jeans,Clothing,8,52000,11440
+ORD20539,Ruwan,Northern,Laptop,Electronics,2,300000,36000
+ORD20540,Dilani,Eastern,Jeans,Clothing,4,26000,5720
+ORD20541,Amal,Eastern,Coconut Oil,Groceries,1,900,81
+ORD20542,Kamal,Southern,Jeans,Clothing,10,65000,14300
+ORD20543,Nadeesha,Southern,Sarong,Clothing,1,3200,896
+ORD20544,Nimal,Northern,Headphones,Electronics,5,60000,9000
+ORD20545,Kasun,Northern,Coconut Oil,Groceries,1,900,81
+ORD20546,Dilani,Western,Notebook,Stationery,9,3150,945
+ORD20547,Amal,Southern,Sarong,Clothing,5,16000,4480
+ORD20548,Nimal,Northern,Sarong,Clothing,8,25600,7168
+ORD20549,Saman,Southern,Notebook,Stationery,10,3500,1050
+ORD20550,Nimal,Central,Smartphone,Electronics,7,630000,75600
+ORD20551,Kasun,Southern,Sarong,Clothing,6,19200,5376
+ORD20552,Sunil,Central,Notebook,Stationery,9,3150,945
+ORD20553,Dilani,Eastern,Laptop,Electronics,1,150000,18000
+ORD20554,Kamal,Central,Backpack,Stationery,6,33000,8580
+ORD20555,Nadeesha,Eastern,Jeans,Clothing,3,19500,4290
+ORD20556,Chamari,Eastern,Headphones,Electronics,6,72000,10800
+ORD20557,Chamari,Southern,Headphones,Electronics,7,84000,12600
+ORD20558,Chamari,Southern,Notebook,Stationery,6,2100,630
+ORD20559,Saman,Eastern,Sarong,Clothing,8,25600,7168
+ORD20560,Chamari,Southern,Jeans,Clothing,1,6500,1430
+ORD20561,Kasun,Southern,Pen Box,Stationery,2,900,288
+ORD20562,Dilani,Eastern,Tea Packet,Groceries,1,650,65
+ORD20563,Chamari,Northern,Tea Packet,Groceries,10,6500,650
+ORD20564,Chamari,Central,Backpack,Stationery,1,5500,1430
+ORD20565,Chamari,Northern,Headphones,Electronics,9,108000,16200
+ORD20566,Chamari,Northern,Headphones,Electronics,4,48000,7200
+ORD20567,Kamal,Eastern,Backpack,Stationery,2,11000,2860
+ORD20568,Amal,Western,Jeans,Clothing,6,39000,8580
+ORD20569,Dilani,Central,T-Shirt,Clothing,4,10000,2500
+ORD20570,Dilani,Eastern,Notebook,Stationery,8,2800,840
+ORD20571,Kamal,Central,Sarong,Clothing,4,12800,3584
+ORD20572,Saman,Southern,Pen Box,Stationery,8,3600,1152
+ORD20573,Saman,Northern,Coconut Oil,Groceries,3,2700,243
+ORD20574,Nadeesha,Eastern,Coconut Oil,Groceries,9,8100,729
+ORD20575,Kasun,Southern,Notebook,Stationery,8,2800,840
+ORD20576,Amal,Central,Tea Packet,Groceries,9,5850,585
+ORD20577,Ruwan,Central,Tea Packet,Groceries,5,3250,325
+ORD20578,Amal,Northern,Coconut Oil,Groceries,8,7200,648
+ORD20579,Kasun,Eastern,Backpack,Stationery,5,27500,7150
+ORD20580,Ruwan,Western,Notebook,Stationery,9,3150,945
+ORD20581,Dilani,Northern,Coconut Oil,Groceries,3,2700,243
+ORD20582,Ruwan,Western,Tea Packet,Groceries,2,1300,130
+ORD20583,Kasun,Northern,Pen Box,Stationery,5,2250,720
+ORD20584,Nadeesha,Central,Rice 5kg,Groceries,9,13500,1080
+ORD20585,Ruwan,Eastern,Backpack,Stationery,5,27500,7150
+ORD20586,Sunil,Western,Notebook,Stationery,10,3500,1050
+ORD20587,Amal,Central,Laptop,Electronics,9,1350000,162000
+ORD20588,Amal,Central,Laptop,Electronics,2,300000,36000
+ORD20589,Dilani,Southern,Backpack,Stationery,8,44000,11440
+ORD20590,Nimal,Central,Laptop,Electronics,9,1350000,162000
+ORD20591,Sunil,Northern,Pen Box,Stationery,8,3600,1152
+ORD20592,Nadeesha,Central,Tea Packet,Groceries,6,3900,390
+ORD20593,Ruwan,Western,Smartphone,Electronics,10,900000,108000
+ORD20594,Amal,Eastern,Backpack,Stationery,1,5500,1430
+ORD20595,Sunil,Northern,Headphones,Electronics,1,12000,1800
+ORD20596,Dilani,Northern,Headphones,Electronics,5,60000,9000
+ORD20597,Kamal,Western,Tea Packet,Groceries,10,6500,650
+ORD20598,Chamari,Western,Coconut Oil,Groceries,5,4500,405
+ORD20599,Nadeesha,Eastern,Sarong,Clothing,8,25600,7168
+ORD20600,Sunil,Eastern,Jeans,Clothing,5,32500,7150
+ORD20601,Amal,Western,Coconut Oil,Groceries,3,2700,243
+ORD20602,Nadeesha,Southern,Backpack,Stationery,3,16500,4290
+ORD20603,Kamal,Southern,Tea Packet,Groceries,10,6500,650
+ORD20604,Amal,Central,Notebook,Stationery,7,2450,735
+ORD20605,Dilani,Eastern,Coconut Oil,Groceries,2,1800,162
+ORD20606,Dilani,Western,Headphones,Electronics,3,36000,5400
+ORD20607,Nadeesha,Southern,Rice 5kg,Groceries,1,1500,120
+ORD20608,Ruwan,Northern,Rice 5kg,Groceries,8,12000,960
+ORD20609,Ruwan,Southern,Tea Packet,Groceries,10,6500,650
+ORD20610,Chamari,Western,Tea Packet,Groceries,6,3900,390
+ORD20611,Amal,Western,Pen Box,Stationery,2,900,288
+ORD20612,Nadeesha,Southern,Headphones,Electronics,7,84000,12600
+ORD20613,Saman,Southern,Backpack,Stationery,2,11000,2860
+ORD20614,Ruwan,Southern,Notebook,Stationery,4,1400,420
+ORD20615,Amal,Central,Jeans,Clothing,3,19500,4290
+ORD20616,Nadeesha,Eastern,Coconut Oil,Groceries,7,6300,567
+ORD20617,Saman,Northern,Sarong,Clothing,4,12800,3584
+ORD20618,Amal,Eastern,Smartphone,Electronics,9,810000,97200
+ORD20619,Nadeesha,Eastern,Backpack,Stationery,6,33000,8580
+ORD20620,Nimal,Eastern,Smartphone,Electronics,1,90000,10800
+ORD20621,Saman,Eastern,Rice 5kg,Groceries,10,15000,1200
+ORD20622,Saman,Central,Headphones,Electronics,6,72000,10800
+ORD20623,Saman,Northern,Smartphone,Electronics,4,360000,43200
+ORD20624,Chamari,Northern,Smartphone,Electronics,9,810000,97200
+ORD20625,Nadeesha,Western,Jeans,Clothing,3,19500,4290
+ORD20626,Saman,Northern,Jeans,Clothing,10,65000,14300
+ORD20627,Kamal,Eastern,Jeans,Clothing,5,32500,7150
+ORD20628,Kamal,Northern,Tea Packet,Groceries,1,650,65
+ORD20629,Amal,Eastern,Smartphone,Electronics,1,90000,10800
+ORD20630,Dilani,Southern,Backpack,Stationery,2,11000,2860
+ORD20631,Saman,Western,Smartphone,Electronics,8,720000,86400
+ORD20632,Kamal,Southern,T-Shirt,Clothing,3,7500,1875
+ORD20633,Sunil,Northern,Coconut Oil,Groceries,7,6300,567
+ORD20634,Nadeesha,Northern,T-Shirt,Clothing,2,5000,1250
+ORD20635,Saman,Central,Pen Box,Stationery,6,2700,864
+ORD20636,Nimal,Central,Sarong,Clothing,7,22400,6272
+ORD20637,Saman,Central,Backpack,Stationery,4,22000,5720
+ORD20638,Kamal,Western,Tea Packet,Groceries,8,5200,520
+ORD20639,Saman,Northern,Sarong,Clothing,7,22400,6272
+ORD20640,Amal,Central,Jeans,Clothing,6,39000,8580
+ORD20641,Sunil,Southern,Rice 5kg,Groceries,2,3000,240
+ORD20642,Kamal,Northern,Notebook,Stationery,1,350,105
+ORD20643,Amal,Central,Smartphone,Electronics,2,180000,21600
+ORD20644,Chamari,Western,Jeans,Clothing,10,65000,14300
+ORD20645,Kamal,Central,Backpack,Stationery,1,5500,1430
+ORD20646,Dilani,Northern,Rice 5kg,Groceries,9,13500,1080
+ORD20647,Amal,Western,Headphones,Electronics,9,108000,16200
+ORD20648,Ruwan,Central,Backpack,Stationery,10,55000,14300
+ORD20649,Kasun,Eastern,Notebook,Stationery,6,2100,630
+ORD20650,Amal,Southern,Headphones,Electronics,9,108000,16200
+ORD20651,Amal,Northern,Tea Packet,Groceries,5,3250,325
+ORD20652,Kamal,Eastern,Notebook,Stationery,3,1050,315
+ORD20653,Dilani,Eastern,Jeans,Clothing,1,6500,1430
+ORD20654,Kasun,Northern,Sarong,Clothing,6,19200,5376
+ORD20655,Dilani,Northern,Headphones,Electronics,5,60000,9000
+ORD20656,Dilani,Central,Sarong,Clothing,8,25600,7168
+ORD20657,Amal,Central,Tea Packet,Groceries,3,1950,195
+ORD20658,Nadeesha,Western,Sarong,Clothing,7,22400,6272
+ORD20659,Dilani,Eastern,Sarong,Clothing,3,9600,2688
+ORD20660,Dilani,Central,Tea Packet,Groceries,4,2600,260
+ORD20661,Kasun,Western,Jeans,Clothing,6,39000,8580
+ORD20662,Nimal,Eastern,Backpack,Stationery,4,22000,5720
+ORD20663,Kamal,Southern,T-Shirt,Clothing,10,25000,6250
+ORD20664,Chamari,Western,Smartphone,Electronics,4,360000,43200
+ORD20665,Chamari,Eastern,Rice 5kg,Groceries,8,12000,960
+ORD20666,Amal,Southern,Tea Packet,Groceries,1,650,65
+ORD20667,Amal,Central,Backpack,Stationery,2,11000,2860
+ORD20668,Nadeesha,Central,Backpack,Stationery,10,55000,14300
+ORD20669,Amal,Northern,Rice 5kg,Groceries,9,13500,1080
+ORD20670,Kasun,Southern,T-Shirt,Clothing,8,20000,5000
+ORD20671,Saman,Southern,Tea Packet,Groceries,5,3250,325
+ORD20672,Kasun,Eastern,Jeans,Clothing,8,52000,11440
+ORD20673,Nimal,Northern,Coconut Oil,Groceries,4,3600,324
+ORD20674,Kasun,Southern,T-Shirt,Clothing,1,2500,625
+ORD20675,Chamari,Central,Backpack,Stationery,3,16500,4290
+ORD20676,Kamal,Southern,Sarong,Clothing,10,32000,8960
+ORD20677,Chamari,Northern,Tea Packet,Groceries,3,1950,195
+ORD20678,Amal,Southern,Rice 5kg,Groceries,7,10500,840
+ORD20679,Chamari,Central,Jeans,Clothing,9,58500,12870
+ORD20680,Kasun,Southern,Jeans,Clothing,8,52000,11440
+ORD20681,Nadeesha,Central,Backpack,Stationery,6,33000,8580
+ORD20682,Sunil,Central,Backpack,Stationery,9,49500,12870
+ORD20683,Nadeesha,Central,Sarong,Clothing,1,3200,896
+ORD20684,Saman,Western,Smartphone,Electronics,1,90000,10800
+ORD20685,Kamal,Northern,Headphones,Electronics,4,48000,7200
+ORD20686,Nimal,Central,Laptop,Electronics,4,600000,72000
+ORD20687,Saman,Northern,Coconut Oil,Groceries,1,900,81
+ORD20688,Chamari,Eastern,Jeans,Clothing,8,52000,11440
+ORD20689,Kamal,Western,Sarong,Clothing,9,28800,8064
+ORD20690,Dilani,Western,Laptop,Electronics,9,1350000,162000
+ORD20691,Ruwan,Eastern,Tea Packet,Groceries,1,650,65
+ORD20692,Saman,Northern,Headphones,Electronics,2,24000,3600
+ORD20693,Nimal,Eastern,Headphones,Electronics,4,48000,7200
+ORD20694,Amal,Eastern,Sarong,Clothing,5,16000,4480
+ORD20695,Kasun,Southern,T-Shirt,Clothing,2,5000,1250
+ORD20696,Kasun,Northern,Jeans,Clothing,10,65000,14300
+ORD20697,Amal,Central,Tea Packet,Groceries,2,1300,130
+ORD20698,Kamal,Western,T-Shirt,Clothing,7,17500,4375
+ORD20699,Dilani,Eastern,Jeans,Clothing,1,6500,1430
+ORD20700,Kamal,Central,Smartphone,Electronics,8,720000,86400
+ORD20701,Dilani,Southern,Notebook,Stationery,2,700,210
+ORD20702,Saman,Western,Rice 5kg,Groceries,4,6000,480
+ORD20703,Chamari,Northern,Tea Packet,Groceries,1,650,65
+ORD20704,Nimal,Southern,Sarong,Clothing,10,32000,8960
+ORD20705,Kamal,Central,Coconut Oil,Groceries,1,900,81
+ORD20706,Amal,Eastern,Headphones,Electronics,7,84000,12600
+ORD20707,Nimal,Southern,Headphones,Electronics,10,120000,18000
+ORD20708,Amal,Eastern,T-Shirt,Clothing,9,22500,5625
+ORD20709,Kasun,Northern,Backpack,Stationery,3,16500,4290
+ORD20710,Nimal,Eastern,Backpack,Stationery,6,33000,8580
+ORD20711,Kamal,Western,T-Shirt,Clothing,4,10000,2500
+ORD20712,Nimal,Southern,Notebook,Stationery,10,3500,1050
+ORD20713,Chamari,Northern,Coconut Oil,Groceries,1,900,81
+ORD20714,Ruwan,Northern,Jeans,Clothing,4,26000,5720
+ORD20715,Kasun,Eastern,T-Shirt,Clothing,7,17500,4375
+ORD20716,Sunil,Eastern,Pen Box,Stationery,7,3150,1008
+ORD20717,Nimal,Eastern,Tea Packet,Groceries,4,2600,260
+ORD20718,Nimal,Western,Tea Packet,Groceries,3,1950,195
+ORD20719,Dilani,Central,Backpack,Stationery,7,38500,10010
+ORD20720,Kasun,Southern,Smartphone,Electronics,2,180000,21600
+ORD20721,Kamal,Southern,Jeans,Clothing,6,39000,8580
+ORD20722,Ruwan,Western,Headphones,Electronics,2,24000,3600
+ORD20723,Sunil,Northern,Jeans,Clothing,9,58500,12870
+ORD20724,Saman,Eastern,T-Shirt,Clothing,2,5000,1250
+ORD20725,Kamal,Western,Coconut Oil,Groceries,9,8100,729
+ORD20726,Nimal,Eastern,Notebook,Stationery,6,2100,630
+ORD20727,Dilani,Western,Tea Packet,Groceries,7,4550,455
+ORD20728,Dilani,Western,Backpack,Stationery,9,49500,12870
+ORD20729,Amal,Eastern,Sarong,Clothing,3,9600,2688
+ORD20730,Dilani,Central,Headphones,Electronics,5,60000,9000
+ORD20731,Ruwan,Southern,Jeans,Clothing,3,19500,4290
+ORD20732,Nimal,Central,T-Shirt,Clothing,5,12500,3125
+ORD20733,Dilani,Southern,Jeans,Clothing,2,13000,2860
+ORD20734,Kasun,Southern,Rice 5kg,Groceries,8,12000,960
+ORD20735,Chamari,Eastern,Rice 5kg,Groceries,8,12000,960
+ORD20736,Nimal,Central,Tea Packet,Groceries,1,650,65
+ORD20737,Dilani,Southern,Notebook,Stationery,7,2450,735
+ORD20738,Kasun,Northern,Coconut Oil,Groceries,7,6300,567
+ORD20739,Chamari,Central,Tea Packet,Groceries,6,3900,390
+ORD20740,Chamari,Central,Jeans,Clothing,6,39000,8580
+ORD20741,Sunil,Northern,Coconut Oil,Groceries,5,4500,405
+ORD20742,Nadeesha,Eastern,Rice 5kg,Groceries,6,9000,720
+ORD20743,Dilani,Southern,T-Shirt,Clothing,6,15000,3750
+ORD20744,Nimal,Eastern,Rice 5kg,Groceries,10,15000,1200
+ORD20745,Saman,Central,Pen Box,Stationery,9,4050,1296
+ORD20746,Kamal,Northern,Backpack,Stationery,4,22000,5720
+ORD20747,Nadeesha,Southern,Backpack,Stationery,2,11000,2860
+ORD20748,Dilani,Northern,Headphones,Electronics,5,60000,9000
+ORD20749,Amal,Southern,Pen Box,Stationery,3,1350,432
+ORD20750,Dilani,Northern,Smartphone,Electronics,8,720000,86400
+ORD20751,Chamari,Northern,Notebook,Stationery,7,2450,735
+ORD20752,Saman,Eastern,Backpack,Stationery,7,38500,10010
+ORD20753,Saman,Western,Coconut Oil,Groceries,9,8100,729
+ORD20754,Chamari,Western,Smartphone,Electronics,4,360000,43200
+ORD20755,Kasun,Central,Pen Box,Stationery,10,4500,1440
+ORD20756,Kamal,Eastern,Pen Box,Stationery,7,3150,1008
+ORD20757,Kasun,Northern,Smartphone,Electronics,1,90000,10800
+ORD20758,Nimal,Southern,Rice 5kg,Groceries,9,13500,1080
+ORD20759,Saman,Eastern,Notebook,Stationery,10,3500,1050
+ORD20760,Amal,Northern,Coconut Oil,Groceries,7,6300,567
+ORD20761,Nadeesha,Eastern,Backpack,Stationery,9,49500,12870
+ORD20762,Sunil,Southern,Laptop,Electronics,8,1200000,144000
+ORD20763,Nimal,Southern,T-Shirt,Clothing,2,5000,1250
+ORD20764,Nimal,Central,Coconut Oil,Groceries,5,4500,405
+ORD20765,Kasun,Northern,Rice 5kg,Groceries,9,13500,1080
+ORD20766,Nadeesha,Southern,Jeans,Clothing,2,13000,2860
+ORD20767,Nadeesha,Northern,Coconut Oil,Groceries,2,1800,162
+ORD20768,Ruwan,Western,Backpack,Stationery,2,11000,2860
+ORD20769,Kamal,Southern,Pen Box,Stationery,2,900,288
+ORD20770,Sunil,Central,Sarong,Clothing,3,9600,2688
+ORD20771,Saman,Central,Coconut Oil,Groceries,9,8100,729
+ORD20772,Dilani,Northern,Rice 5kg,Groceries,7,10500,840
+ORD20773,Sunil,Central,Pen Box,Stationery,7,3150,1008
+ORD20774,Dilani,Western,Backpack,Stationery,10,55000,14300
+ORD20775,Amal,Northern,Notebook,Stationery,7,2450,735
+ORD20776,Dilani,Western,Backpack,Stationery,4,22000,5720
+ORD20777,Amal,Southern,Backpack,Stationery,2,11000,2860
+ORD20778,Chamari,Western,Sarong,Clothing,3,9600,2688
+ORD20779,Kasun,Southern,Rice 5kg,Groceries,8,12000,960
+ORD20780,Nimal,Southern,Pen Box,Stationery,8,3600,1152
+ORD20781,Saman,Southern,Notebook,Stationery,7,2450,735
+ORD20782,Chamari,Northern,Notebook,Stationery,2,700,210
+ORD20783,Kasun,Southern,Jeans,Clothing,10,65000,14300
+ORD20784,Sunil,Southern,Notebook,Stationery,10,3500,1050
+ORD20785,Nimal,Central,Coconut Oil,Groceries,2,1800,162
+ORD20786,Amal,Southern,Smartphone,Electronics,3,270000,32400
+ORD20787,Kasun,Central,Sarong,Clothing,7,22400,6272
+ORD20788,Dilani,Eastern,Headphones,Electronics,10,120000,18000
+ORD20789,Dilani,Northern,Headphones,Electronics,8,96000,14400
+ORD20790,Saman,Central,Sarong,Clothing,3,9600,2688
+ORD20791,Nadeesha,Southern,Headphones,Electronics,3,36000,5400
+ORD20792,Kasun,Northern,Notebook,Stationery,1,350,105
+ORD20793,Kasun,Western,Jeans,Clothing,3,19500,4290
+ORD20794,Amal,Northern,Sarong,Clothing,9,28800,8064
+ORD20795,Nadeesha,Northern,Pen Box,Stationery,8,3600,1152
+ORD20796,Dilani,Northern,Jeans,Clothing,3,19500,4290
+ORD20797,Nimal,Eastern,Laptop,Electronics,4,600000,72000
+ORD20798,Ruwan,Western,Tea Packet,Groceries,4,2600,260
+ORD20799,Saman,Southern,Headphones,Electronics,8,96000,14400
+ORD20800,Chamari,Northern,Sarong,Clothing,9,28800,8064
+ORD20801,Nimal,Eastern,Smartphone,Electronics,5,450000,54000
+ORD20802,Saman,Southern,Sarong,Clothing,1,3200,896
+ORD20803,Nadeesha,Eastern,Rice 5kg,Groceries,7,10500,840
+ORD20804,Nimal,Central,Tea Packet,Groceries,1,650,65
+ORD20805,Nadeesha,Southern,Coconut Oil,Groceries,2,1800,162
+ORD20806,Nadeesha,Western,Rice 5kg,Groceries,4,6000,480
+ORD20807,Chamari,Southern,Backpack,Stationery,10,55000,14300
+ORD20808,Dilani,Central,Notebook,Stationery,3,1050,315
+ORD20809,Amal,Central,Laptop,Electronics,10,1500000,180000
+ORD20810,Kasun,Eastern,Tea Packet,Groceries,10,6500,650
+ORD20811,Saman,Central,Coconut Oil,Groceries,5,4500,405
+ORD20812,Ruwan,Eastern,Tea Packet,Groceries,9,5850,585
+ORD20813,Nimal,Central,T-Shirt,Clothing,1,2500,625
+ORD20814,Ruwan,Central,Backpack,Stationery,3,16500,4290
+ORD20815,Amal,Central,Backpack,Stationery,6,33000,8580
+ORD20816,Amal,Northern,Jeans,Clothing,3,19500,4290
+ORD20817,Chamari,Southern,Pen Box,Stationery,7,3150,1008
+ORD20818,Dilani,Northern,Smartphone,Electronics,2,180000,21600
+ORD20819,Dilani,Eastern,Backpack,Stationery,5,27500,7150
+ORD20820,Kasun,Northern,Jeans,Clothing,6,39000,8580
+ORD20821,Chamari,Western,Backpack,Stationery,2,11000,2860
+ORD20822,Nadeesha,Southern,Smartphone,Electronics,9,810000,97200
+ORD20823,Dilani,Central,T-Shirt,Clothing,4,10000,2500
+ORD20824,Nadeesha,Southern,Coconut Oil,Groceries,5,4500,405
+ORD20825,Kasun,Eastern,Notebook,Stationery,3,1050,315
+ORD20826,Chamari,Northern,Coconut Oil,Groceries,1,900,81
+ORD20827,Kamal,Western,Pen Box,Stationery,8,3600,1152
+ORD20828,Kamal,Western,Headphones,Electronics,8,96000,14400
+ORD20829,Nadeesha,Western,T-Shirt,Clothing,4,10000,2500
+ORD20830,Sunil,Southern,Headphones,Electronics,5,60000,9000
+ORD20831,Nimal,Southern,Tea Packet,Groceries,2,1300,130
+ORD20832,Kasun,Central,Laptop,Electronics,7,1050000,126000
+ORD20833,Ruwan,Central,T-Shirt,Clothing,2,5000,1250
+ORD20834,Nimal,Western,Rice 5kg,Groceries,8,12000,960
+ORD20835,Nimal,Central,Notebook,Stationery,4,1400,420
+ORD20836,Saman,Northern,Laptop,Electronics,1,150000,18000
+ORD20837,Kasun,Western,T-Shirt,Clothing,3,7500,1875
+ORD20838,Nadeesha,Western,Rice 5kg,Groceries,7,10500,840
+ORD20839,Nimal,Western,Smartphone,Electronics,6,540000,64800
+ORD20840,Kasun,Southern,Headphones,Electronics,7,84000,12600
+ORD20841,Sunil,Central,Smartphone,Electronics,9,810000,97200
+ORD20842,Chamari,Western,Notebook,Stationery,3,1050,315
+ORD20843,Nadeesha,Southern,Backpack,Stationery,4,22000,5720
+ORD20844,Sunil,Northern,Notebook,Stationery,8,2800,840
+ORD20845,Amal,Western,Smartphone,Electronics,3,270000,32400
+ORD20846,Nimal,Eastern,Backpack,Stationery,7,38500,10010
+ORD20847,Kasun,Northern,Coconut Oil,Groceries,3,2700,243
+ORD20848,Amal,Southern,Pen Box,Stationery,2,900,288
+ORD20849,Amal,Eastern,Notebook,Stationery,10,3500,1050
+ORD20850,Chamari,Southern,Backpack,Stationery,1,5500,1430
+ORD20851,Ruwan,Central,Sarong,Clothing,10,32000,8960
+ORD20852,Saman,Central,Backpack,Stationery,7,38500,10010
+ORD20853,Ruwan,Western,Rice 5kg,Groceries,8,12000,960
+ORD20854,Dilani,Western,Rice 5kg,Groceries,8,12000,960
+ORD20855,Chamari,Western,Sarong,Clothing,1,3200,896
+ORD20856,Kasun,Southern,Headphones,Electronics,7,84000,12600
+ORD20857,Chamari,Northern,Coconut Oil,Groceries,9,8100,729
+ORD20858,Sunil,Northern,Smartphone,Electronics,1,90000,10800
+ORD20859,Chamari,Western,Laptop,Electronics,5,750000,90000
+ORD20860,Amal,Western,Laptop,Electronics,7,1050000,126000
+ORD20861,Saman,Southern,Pen Box,Stationery,9,4050,1296
+ORD20862,Dilani,Northern,Backpack,Stationery,7,38500,10010
+ORD20863,Nimal,Eastern,Sarong,Clothing,10,32000,8960
+ORD20864,Sunil,Southern,Smartphone,Electronics,5,450000,54000
+ORD20865,Nimal,Eastern,Rice 5kg,Groceries,3,4500,360
+ORD20866,Saman,Southern,T-Shirt,Clothing,10,25000,6250
+ORD20867,Nimal,Southern,Backpack,Stationery,7,38500,10010
+ORD20868,Amal,Western,Rice 5kg,Groceries,2,3000,240
+ORD20869,Dilani,Western,Jeans,Clothing,10,65000,14300
+ORD20870,Chamari,Western,Tea Packet,Groceries,3,1950,195
+ORD20871,Nimal,Western,Backpack,Stationery,3,16500,4290
+ORD20872,Kamal,Central,Jeans,Clothing,6,39000,8580
+ORD20873,Saman,Eastern,Backpack,Stationery,5,27500,7150
+ORD20874,Sunil,Southern,Headphones,Electronics,5,60000,9000
+ORD20875,Nimal,Western,Coconut Oil,Groceries,7,6300,567
+ORD20876,Ruwan,Eastern,Smartphone,Electronics,5,450000,54000
+ORD20877,Chamari,Western,Jeans,Clothing,8,52000,11440
+ORD20878,Saman,Southern,Laptop,Electronics,8,1200000,144000
+ORD20879,Chamari,Central,Coconut Oil,Groceries,3,2700,243
+ORD20880,Ruwan,Western,Notebook,Stationery,2,700,210
+ORD20881,Amal,Eastern,Laptop,Electronics,1,150000,18000
+ORD20882,Kamal,Central,Laptop,Electronics,8,1200000,144000
+ORD20883,Kasun,Northern,Headphones,Electronics,3,36000,5400
+ORD20884,Kamal,Eastern,Backpack,Stationery,7,38500,10010
+ORD20885,Amal,Southern,Rice 5kg,Groceries,7,10500,840
+ORD20886,Kasun,Southern,Smartphone,Electronics,10,900000,108000
+ORD20887,Kasun,Western,Sarong,Clothing,1,3200,896
+ORD20888,Sunil,Central,Sarong,Clothing,1,3200,896
+ORD20889,Dilani,Western,Jeans,Clothing,5,32500,7150
+ORD20890,Ruwan,Southern,Smartphone,Electronics,9,810000,97200
+ORD20891,Nadeesha,Western,Coconut Oil,Groceries,4,3600,324
+ORD20892,Ruwan,Eastern,Tea Packet,Groceries,10,6500,650
+ORD20893,Amal,Northern,Coconut Oil,Groceries,10,9000,810
+ORD20894,Nadeesha,Central,Backpack,Stationery,9,49500,12870
+ORD20895,Amal,Central,Laptop,Electronics,7,1050000,126000
+ORD20896,Kamal,Central,Sarong,Clothing,6,19200,5376
+ORD20897,Kamal,Southern,Laptop,Electronics,7,1050000,126000
+ORD20898,Ruwan,Western,Rice 5kg,Groceries,9,13500,1080
+ORD20899,Amal,Northern,Jeans,Clothing,1,6500,1430
+ORD20900,Sunil,Southern,Smartphone,Electronics,1,90000,10800
+ORD20901,Amal,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD20902,Nadeesha,Western,Notebook,Stationery,2,700,210
+ORD20903,Saman,Central,Pen Box,Stationery,7,3150,1008
+ORD20904,Nimal,Eastern,Notebook,Stationery,1,350,105
+ORD20905,Dilani,Central,Rice 5kg,Groceries,5,7500,600
+ORD20906,Ruwan,Southern,T-Shirt,Clothing,6,15000,3750
+ORD20907,Kasun,Northern,Tea Packet,Groceries,4,2600,260
+ORD20908,Nimal,Central,Headphones,Electronics,10,120000,18000
+ORD20909,Nimal,Central,Smartphone,Electronics,3,270000,32400
+ORD20910,Nadeesha,Northern,Coconut Oil,Groceries,7,6300,567
+ORD20911,Nimal,Eastern,Coconut Oil,Groceries,4,3600,324
+ORD20912,Nadeesha,Southern,Jeans,Clothing,5,32500,7150
+ORD20913,Nimal,Western,Headphones,Electronics,5,60000,9000
+ORD20914,Chamari,Western,Rice 5kg,Groceries,6,9000,720
+ORD20915,Sunil,Western,Backpack,Stationery,4,22000,5720
+ORD20916,Kasun,Northern,Sarong,Clothing,1,3200,896
+ORD20917,Ruwan,Southern,Headphones,Electronics,1,12000,1800
+ORD20918,Dilani,Northern,Sarong,Clothing,9,28800,8064
+ORD20919,Amal,Western,Jeans,Clothing,2,13000,2860
+ORD20920,Sunil,Western,Laptop,Electronics,1,150000,18000
+ORD20921,Amal,Central,Rice 5kg,Groceries,7,10500,840
+ORD20922,Kasun,Western,Notebook,Stationery,10,3500,1050
+ORD20923,Ruwan,Western,Laptop,Electronics,2,300000,36000
+ORD20924,Amal,Northern,Headphones,Electronics,2,24000,3600
+ORD20925,Kasun,Western,Laptop,Electronics,8,1200000,144000
+ORD20926,Kamal,Central,Notebook,Stationery,7,2450,735
+ORD20927,Dilani,Northern,Laptop,Electronics,7,1050000,126000
+ORD20928,Dilani,Central,Coconut Oil,Groceries,4,3600,324
+ORD20929,Sunil,Southern,Tea Packet,Groceries,8,5200,520
+ORD20930,Sunil,Western,Notebook,Stationery,10,3500,1050
+ORD20931,Chamari,Central,Pen Box,Stationery,5,2250,720
+ORD20932,Nadeesha,Northern,Sarong,Clothing,8,25600,7168
+ORD20933,Kamal,Western,Tea Packet,Groceries,7,4550,455
+ORD20934,Sunil,Northern,Rice 5kg,Groceries,9,13500,1080
+ORD20935,Amal,Eastern,Laptop,Electronics,7,1050000,126000
+ORD20936,Kasun,Northern,Sarong,Clothing,8,25600,7168
+ORD20937,Kasun,Eastern,Sarong,Clothing,6,19200,5376
+ORD20938,Dilani,Southern,Headphones,Electronics,1,12000,1800
+ORD20939,Kasun,Eastern,Rice 5kg,Groceries,1,1500,120
+ORD20940,Ruwan,Western,Jeans,Clothing,9,58500,12870
+ORD20941,Kasun,Eastern,Rice 5kg,Groceries,3,4500,360
+ORD20942,Nimal,Central,Pen Box,Stationery,4,1800,576
+ORD20943,Ruwan,Eastern,Backpack,Stationery,1,5500,1430
+ORD20944,Amal,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD20945,Sunil,Central,Rice 5kg,Groceries,10,15000,1200
+ORD20946,Kasun,Southern,Notebook,Stationery,1,350,105
+ORD20947,Kasun,Eastern,Notebook,Stationery,3,1050,315
+ORD20948,Chamari,Central,Jeans,Clothing,9,58500,12870
+ORD20949,Ruwan,Central,Jeans,Clothing,1,6500,1430
+ORD20950,Nimal,Western,Rice 5kg,Groceries,10,15000,1200
+ORD20951,Amal,Western,Sarong,Clothing,8,25600,7168
+ORD20952,Kamal,Southern,Notebook,Stationery,4,1400,420
+ORD20953,Sunil,Southern,Backpack,Stationery,3,16500,4290
+ORD20954,Kasun,Western,Laptop,Electronics,3,450000,54000
+ORD20955,Chamari,Central,Smartphone,Electronics,9,810000,97200
+ORD20956,Kasun,Western,Coconut Oil,Groceries,7,6300,567
+ORD20957,Chamari,Western,Coconut Oil,Groceries,5,4500,405
+ORD20958,Kasun,Central,Headphones,Electronics,7,84000,12600
+ORD20959,Nadeesha,Southern,Headphones,Electronics,9,108000,16200
+ORD20960,Chamari,Southern,Rice 5kg,Groceries,10,15000,1200
+ORD20961,Sunil,Northern,Tea Packet,Groceries,5,3250,325
+ORD20962,Sunil,Central,Backpack,Stationery,1,5500,1430
+ORD20963,Chamari,Northern,Notebook,Stationery,1,350,105
+ORD20964,Sunil,Eastern,Coconut Oil,Groceries,10,9000,810
+ORD20965,Amal,Eastern,Smartphone,Electronics,8,720000,86400
+ORD20966,Sunil,Southern,Backpack,Stationery,2,11000,2860
+ORD20967,Amal,Southern,Coconut Oil,Groceries,3,2700,243
+ORD20968,Nimal,Southern,Jeans,Clothing,1,6500,1430
+ORD20969,Ruwan,Central,Rice 5kg,Groceries,2,3000,240
+ORD20970,Kasun,Southern,Smartphone,Electronics,1,90000,10800
+ORD20971,Kamal,Northern,Jeans,Clothing,7,45500,10010
+ORD20972,Sunil,Northern,Jeans,Clothing,7,45500,10010
+ORD20973,Kasun,Eastern,T-Shirt,Clothing,2,5000,1250
+ORD20974,Nadeesha,Eastern,Pen Box,Stationery,4,1800,576
+ORD20975,Sunil,Northern,Smartphone,Electronics,1,90000,10800
+ORD20976,Ruwan,Western,Coconut Oil,Groceries,5,4500,405
+ORD20977,Nimal,Western,Coconut Oil,Groceries,3,2700,243
+ORD20978,Dilani,Central,Backpack,Stationery,2,11000,2860
+ORD20979,Saman,Western,Coconut Oil,Groceries,10,9000,810
+ORD20980,Chamari,Northern,Backpack,Stationery,1,5500,1430
+ORD20981,Dilani,Central,Notebook,Stationery,7,2450,735
+ORD20982,Sunil,Western,Smartphone,Electronics,6,540000,64800
+ORD20983,Amal,Central,T-Shirt,Clothing,9,22500,5625
+ORD20984,Saman,Southern,Pen Box,Stationery,5,2250,720
+ORD20985,Ruwan,Central,Smartphone,Electronics,1,90000,10800
+ORD20986,Dilani,Eastern,Sarong,Clothing,8,25600,7168
+ORD20987,Sunil,Western,Coconut Oil,Groceries,1,900,81
+ORD20988,Dilani,Western,Tea Packet,Groceries,10,6500,650
+ORD20989,Nadeesha,Central,Smartphone,Electronics,1,90000,10800
+ORD20990,Amal,Central,Pen Box,Stationery,5,2250,720
+ORD20991,Nimal,Northern,Smartphone,Electronics,5,450000,54000
+ORD20992,Dilani,Northern,Jeans,Clothing,5,32500,7150
+ORD20993,Nimal,Eastern,T-Shirt,Clothing,3,7500,1875
+ORD20994,Kasun,Northern,Coconut Oil,Groceries,3,2700,243
+ORD20995,Nadeesha,Western,Tea Packet,Groceries,8,5200,520
+ORD20996,Nadeesha,Southern,Rice 5kg,Groceries,5,7500,600
+ORD20997,Chamari,Western,Headphones,Electronics,2,24000,3600
+ORD20998,Nimal,Southern,Sarong,Clothing,7,22400,6272
+ORD20999,Chamari,Central,Sarong,Clothing,1,3200,896
+ORD21000,Dilani,Eastern,T-Shirt,Clothing,9,22500,5625
+ORD21001,Nadeesha,Eastern,Rice 5kg,Groceries,8,12000,960
+ORD21002,Ruwan,Western,T-Shirt,Clothing,1,2500,625
+ORD21003,Saman,Eastern,Sarong,Clothing,10,32000,8960
+ORD21004,Chamari,Central,Smartphone,Electronics,8,720000,86400
+ORD21005,Sunil,Central,Rice 5kg,Groceries,4,6000,480
+ORD21006,Sunil,Western,T-Shirt,Clothing,2,5000,1250
+ORD21007,Dilani,Central,Pen Box,Stationery,3,1350,432
+ORD21008,Chamari,Southern,Coconut Oil,Groceries,2,1800,162
+ORD21009,Nimal,Northern,Sarong,Clothing,7,22400,6272
+ORD21010,Saman,Southern,Tea Packet,Groceries,9,5850,585
+ORD21011,Nadeesha,Western,Backpack,Stationery,10,55000,14300
+ORD21012,Chamari,Eastern,T-Shirt,Clothing,2,5000,1250
+ORD21013,Dilani,Central,Headphones,Electronics,10,120000,18000
+ORD21014,Chamari,Eastern,Smartphone,Electronics,2,180000,21600
+ORD21015,Chamari,Western,Tea Packet,Groceries,9,5850,585
+ORD21016,Kasun,Northern,Tea Packet,Groceries,7,4550,455
+ORD21017,Nadeesha,Eastern,Notebook,Stationery,8,2800,840
+ORD21018,Kamal,Central,Tea Packet,Groceries,7,4550,455
+ORD21019,Sunil,Eastern,Notebook,Stationery,7,2450,735
+ORD21020,Kamal,Northern,Coconut Oil,Groceries,4,3600,324
+ORD21021,Kamal,Northern,Tea Packet,Groceries,6,3900,390
+ORD21022,Kamal,Southern,Tea Packet,Groceries,5,3250,325
+ORD21023,Ruwan,Northern,Backpack,Stationery,2,11000,2860
+ORD21024,Amal,Central,Tea Packet,Groceries,8,5200,520
+ORD21025,Kasun,Southern,Backpack,Stationery,7,38500,10010
+ORD21026,Chamari,Western,Rice 5kg,Groceries,8,12000,960
+ORD21027,Amal,Northern,Backpack,Stationery,8,44000,11440
+ORD21028,Saman,Southern,Laptop,Electronics,9,1350000,162000
+ORD21029,Sunil,Western,Tea Packet,Groceries,9,5850,585
+ORD21030,Dilani,Central,Sarong,Clothing,10,32000,8960
+ORD21031,Kamal,Central,Rice 5kg,Groceries,4,6000,480
+ORD21032,Kamal,Central,Laptop,Electronics,8,1200000,144000
+ORD21033,Kamal,Southern,Backpack,Stationery,4,22000,5720
+ORD21034,Ruwan,Southern,Jeans,Clothing,9,58500,12870
+ORD21035,Dilani,Western,Pen Box,Stationery,1,450,144
+ORD21036,Amal,Southern,Jeans,Clothing,10,65000,14300
+ORD21037,Nadeesha,Central,Jeans,Clothing,10,65000,14300
+ORD21038,Saman,Southern,Coconut Oil,Groceries,3,2700,243
+ORD21039,Ruwan,Western,Tea Packet,Groceries,1,650,65
+ORD21040,Dilani,Western,Headphones,Electronics,10,120000,18000
+ORD21041,Amal,Central,Pen Box,Stationery,4,1800,576
+ORD21042,Amal,Southern,Pen Box,Stationery,7,3150,1008
+ORD21043,Saman,Western,Pen Box,Stationery,1,450,144
+ORD21044,Nadeesha,Central,Pen Box,Stationery,3,1350,432
+ORD21045,Chamari,Western,Rice 5kg,Groceries,5,7500,600
+ORD21046,Chamari,Southern,Backpack,Stationery,5,27500,7150
+ORD21047,Dilani,Northern,Coconut Oil,Groceries,8,7200,648
+ORD21048,Ruwan,Central,Jeans,Clothing,5,32500,7150
+ORD21049,Saman,Eastern,T-Shirt,Clothing,10,25000,6250
+ORD21050,Nimal,Western,Sarong,Clothing,6,19200,5376
+ORD21051,Saman,Eastern,Notebook,Stationery,5,1750,525
+ORD21052,Ruwan,Western,Jeans,Clothing,2,13000,2860
+ORD21053,Kasun,Southern,Pen Box,Stationery,6,2700,864
+ORD21054,Ruwan,Southern,Pen Box,Stationery,5,2250,720
+ORD21055,Amal,Central,Sarong,Clothing,4,12800,3584
+ORD21056,Kamal,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD21057,Sunil,Western,Pen Box,Stationery,8,3600,1152
+ORD21058,Ruwan,Southern,T-Shirt,Clothing,7,17500,4375
+ORD21059,Dilani,Western,Notebook,Stationery,10,3500,1050
+ORD21060,Amal,Southern,Backpack,Stationery,4,22000,5720
+ORD21061,Saman,Northern,Pen Box,Stationery,6,2700,864
+ORD21062,Saman,Southern,Headphones,Electronics,9,108000,16200
+ORD21063,Sunil,Southern,Smartphone,Electronics,8,720000,86400
+ORD21064,Sunil,Southern,Backpack,Stationery,9,49500,12870
+ORD21065,Sunil,Southern,Pen Box,Stationery,2,900,288
+ORD21066,Amal,Southern,Rice 5kg,Groceries,5,7500,600
+ORD21067,Dilani,Southern,Coconut Oil,Groceries,5,4500,405
+ORD21068,Chamari,Southern,Jeans,Clothing,2,13000,2860
+ORD21069,Nadeesha,Western,Pen Box,Stationery,10,4500,1440
+ORD21070,Chamari,Eastern,Smartphone,Electronics,8,720000,86400
+ORD21071,Amal,Eastern,Smartphone,Electronics,7,630000,75600
+ORD21072,Saman,Southern,T-Shirt,Clothing,1,2500,625
+ORD21073,Sunil,Central,Rice 5kg,Groceries,6,9000,720
+ORD21074,Dilani,Eastern,Jeans,Clothing,3,19500,4290
+ORD21075,Kasun,Central,Smartphone,Electronics,8,720000,86400
+ORD21076,Kasun,Central,Coconut Oil,Groceries,1,900,81
+ORD21077,Kamal,Northern,Tea Packet,Groceries,4,2600,260
+ORD21078,Sunil,Eastern,Headphones,Electronics,8,96000,14400
+ORD21079,Nimal,Central,Notebook,Stationery,7,2450,735
+ORD21080,Dilani,Northern,T-Shirt,Clothing,8,20000,5000
+ORD21081,Dilani,Western,Laptop,Electronics,9,1350000,162000
+ORD21082,Amal,Southern,Laptop,Electronics,6,900000,108000
+ORD21083,Saman,Central,Laptop,Electronics,1,150000,18000
+ORD21084,Amal,Central,Backpack,Stationery,6,33000,8580
+ORD21085,Ruwan,Central,Smartphone,Electronics,7,630000,75600
+ORD21086,Saman,Eastern,Tea Packet,Groceries,3,1950,195
+ORD21087,Nimal,Western,Tea Packet,Groceries,5,3250,325
+ORD21088,Nadeesha,Eastern,Notebook,Stationery,9,3150,945
+ORD21089,Kasun,Northern,Pen Box,Stationery,3,1350,432
+ORD21090,Kasun,Northern,Coconut Oil,Groceries,4,3600,324
+ORD21091,Sunil,Northern,Laptop,Electronics,4,600000,72000
+ORD21092,Amal,Central,Rice 5kg,Groceries,1,1500,120
+ORD21093,Chamari,Eastern,Headphones,Electronics,2,24000,3600
+ORD21094,Kasun,Western,T-Shirt,Clothing,5,12500,3125
+ORD21095,Saman,Eastern,Laptop,Electronics,10,1500000,180000
+ORD21096,Kamal,Western,Pen Box,Stationery,1,450,144
+ORD21097,Kamal,Western,T-Shirt,Clothing,8,20000,5000
+ORD21098,Dilani,Western,Sarong,Clothing,5,16000,4480
+ORD21099,Nadeesha,Central,Rice 5kg,Groceries,1,1500,120
+ORD21100,Ruwan,Northern,Pen Box,Stationery,2,900,288
+ORD21101,Saman,Southern,Notebook,Stationery,10,3500,1050
+ORD21102,Sunil,Northern,Smartphone,Electronics,9,810000,97200
+ORD21103,Chamari,Western,Tea Packet,Groceries,2,1300,130
+ORD21104,Nimal,Northern,Rice 5kg,Groceries,10,15000,1200
+ORD21105,Amal,Southern,Sarong,Clothing,4,12800,3584
+ORD21106,Kasun,Northern,Tea Packet,Groceries,3,1950,195
+ORD21107,Kamal,Eastern,Jeans,Clothing,4,26000,5720
+ORD21108,Nadeesha,Southern,Rice 5kg,Groceries,1,1500,120
+ORD21109,Kamal,Western,Smartphone,Electronics,10,900000,108000
+ORD21110,Nadeesha,Central,Smartphone,Electronics,9,810000,97200
+ORD21111,Nimal,Western,Tea Packet,Groceries,4,2600,260
+ORD21112,Nadeesha,Southern,Tea Packet,Groceries,8,5200,520
+ORD21113,Kamal,Western,Headphones,Electronics,1,12000,1800
+ORD21114,Ruwan,Southern,Pen Box,Stationery,6,2700,864
+ORD21115,Dilani,Western,Smartphone,Electronics,1,90000,10800
+ORD21116,Kamal,Central,Pen Box,Stationery,3,1350,432
+ORD21117,Kasun,Southern,Jeans,Clothing,10,65000,14300
+ORD21118,Ruwan,Western,Coconut Oil,Groceries,6,5400,486
+ORD21119,Sunil,Western,T-Shirt,Clothing,7,17500,4375
+ORD21120,Nadeesha,Southern,T-Shirt,Clothing,8,20000,5000
+ORD21121,Dilani,Central,Smartphone,Electronics,3,270000,32400
+ORD21122,Kamal,Central,Smartphone,Electronics,7,630000,75600
+ORD21123,Chamari,Northern,Notebook,Stationery,8,2800,840
+ORD21124,Sunil,Eastern,T-Shirt,Clothing,6,15000,3750
+ORD21125,Chamari,Western,Pen Box,Stationery,3,1350,432
+ORD21126,Nadeesha,Northern,Smartphone,Electronics,7,630000,75600
+ORD21127,Nadeesha,Western,Smartphone,Electronics,5,450000,54000
+ORD21128,Kasun,Western,Backpack,Stationery,9,49500,12870
+ORD21129,Chamari,Eastern,Rice 5kg,Groceries,6,9000,720
+ORD21130,Saman,Eastern,Backpack,Stationery,10,55000,14300
+ORD21131,Nimal,Northern,Pen Box,Stationery,4,1800,576
+ORD21132,Nadeesha,Southern,Pen Box,Stationery,7,3150,1008
+ORD21133,Sunil,Eastern,Notebook,Stationery,1,350,105
+ORD21134,Kamal,Central,Sarong,Clothing,8,25600,7168
+ORD21135,Nadeesha,Central,Smartphone,Electronics,8,720000,86400
+ORD21136,Kasun,Central,Coconut Oil,Groceries,5,4500,405
+ORD21137,Kamal,Eastern,Rice 5kg,Groceries,9,13500,1080
+ORD21138,Dilani,Northern,Rice 5kg,Groceries,2,3000,240
+ORD21139,Nadeesha,Northern,Notebook,Stationery,8,2800,840
+ORD21140,Nimal,Northern,Jeans,Clothing,6,39000,8580
+ORD21141,Nimal,Northern,Backpack,Stationery,1,5500,1430
+ORD21142,Nimal,Northern,T-Shirt,Clothing,1,2500,625
+ORD21143,Saman,Eastern,Laptop,Electronics,2,300000,36000
+ORD21144,Chamari,Eastern,Pen Box,Stationery,5,2250,720
+ORD21145,Saman,Eastern,Rice 5kg,Groceries,8,12000,960
+ORD21146,Kasun,Southern,Laptop,Electronics,4,600000,72000
+ORD21147,Nadeesha,Southern,Sarong,Clothing,10,32000,8960
+ORD21148,Chamari,Northern,Backpack,Stationery,6,33000,8580
+ORD21149,Nadeesha,Western,Smartphone,Electronics,4,360000,43200
+ORD21150,Kamal,Southern,Coconut Oil,Groceries,5,4500,405
+ORD21151,Saman,Eastern,Coconut Oil,Groceries,2,1800,162
+ORD21152,Kamal,Central,Jeans,Clothing,3,19500,4290
+ORD21153,Dilani,Western,Tea Packet,Groceries,10,6500,650
+ORD21154,Amal,Central,Smartphone,Electronics,7,630000,75600
+ORD21155,Amal,Northern,Rice 5kg,Groceries,6,9000,720
+ORD21156,Nimal,Northern,Laptop,Electronics,10,1500000,180000
+ORD21157,Nimal,Northern,Jeans,Clothing,10,65000,14300
+ORD21158,Saman,Central,Jeans,Clothing,1,6500,1430
+ORD21159,Saman,Western,Sarong,Clothing,7,22400,6272
+ORD21160,Chamari,Northern,Sarong,Clothing,3,9600,2688
+ORD21161,Chamari,Central,Backpack,Stationery,3,16500,4290
+ORD21162,Nimal,Northern,Pen Box,Stationery,10,4500,1440
+ORD21163,Chamari,Southern,Sarong,Clothing,7,22400,6272
+ORD21164,Dilani,Eastern,Backpack,Stationery,4,22000,5720
+ORD21165,Ruwan,Northern,Coconut Oil,Groceries,5,4500,405
+ORD21166,Nadeesha,Central,Headphones,Electronics,7,84000,12600
+ORD21167,Chamari,Eastern,Tea Packet,Groceries,9,5850,585
+ORD21168,Kasun,Eastern,Pen Box,Stationery,4,1800,576
+ORD21169,Amal,Central,Notebook,Stationery,5,1750,525
+ORD21170,Kasun,Central,Backpack,Stationery,3,16500,4290
+ORD21171,Saman,Eastern,Backpack,Stationery,6,33000,8580
+ORD21172,Nimal,Southern,Sarong,Clothing,8,25600,7168
+ORD21173,Chamari,Eastern,Pen Box,Stationery,7,3150,1008
+ORD21174,Saman,Southern,T-Shirt,Clothing,1,2500,625
+ORD21175,Saman,Western,Laptop,Electronics,7,1050000,126000
+ORD21176,Sunil,Western,Pen Box,Stationery,1,450,144
+ORD21177,Amal,Southern,Headphones,Electronics,5,60000,9000
+ORD21178,Ruwan,Central,Laptop,Electronics,5,750000,90000
+ORD21179,Amal,Eastern,Laptop,Electronics,6,900000,108000
+ORD21180,Nadeesha,Western,Notebook,Stationery,9,3150,945
+ORD21181,Amal,Eastern,T-Shirt,Clothing,4,10000,2500
+ORD21182,Saman,Southern,Backpack,Stationery,1,5500,1430
+ORD21183,Dilani,Northern,T-Shirt,Clothing,6,15000,3750
+ORD21184,Saman,Western,Laptop,Electronics,5,750000,90000
+ORD21185,Amal,Eastern,Jeans,Clothing,4,26000,5720
+ORD21186,Kasun,Eastern,Sarong,Clothing,10,32000,8960
+ORD21187,Amal,Central,Tea Packet,Groceries,8,5200,520
+ORD21188,Sunil,Western,Headphones,Electronics,3,36000,5400
+ORD21189,Saman,Western,T-Shirt,Clothing,1,2500,625
+ORD21190,Dilani,Southern,Sarong,Clothing,5,16000,4480
+ORD21191,Sunil,Central,Notebook,Stationery,5,1750,525
+ORD21192,Kamal,Southern,Jeans,Clothing,3,19500,4290
+ORD21193,Kamal,Central,Coconut Oil,Groceries,10,9000,810
+ORD21194,Kamal,Eastern,Pen Box,Stationery,5,2250,720
+ORD21195,Nadeesha,Eastern,Sarong,Clothing,6,19200,5376
+ORD21196,Nimal,Southern,Sarong,Clothing,4,12800,3584
+ORD21197,Sunil,Eastern,Smartphone,Electronics,9,810000,97200
+ORD21198,Sunil,Northern,Sarong,Clothing,9,28800,8064
+ORD21199,Dilani,Western,Coconut Oil,Groceries,4,3600,324
+ORD21200,Amal,Southern,Coconut Oil,Groceries,6,5400,486
+ORD21201,Ruwan,Central,Notebook,Stationery,9,3150,945
+ORD21202,Nadeesha,Eastern,Pen Box,Stationery,1,450,144
+ORD21203,Nimal,Southern,Jeans,Clothing,4,26000,5720
+ORD21204,Chamari,Eastern,Rice 5kg,Groceries,1,1500,120
+ORD21205,Kasun,Northern,Smartphone,Electronics,7,630000,75600
+ORD21206,Ruwan,Eastern,Backpack,Stationery,5,27500,7150
+ORD21207,Kamal,Eastern,Coconut Oil,Groceries,9,8100,729
+ORD21208,Saman,Northern,Jeans,Clothing,1,6500,1430
+ORD21209,Ruwan,Central,Coconut Oil,Groceries,9,8100,729
+ORD21210,Nimal,Western,Headphones,Electronics,9,108000,16200
+ORD21211,Saman,Western,Pen Box,Stationery,2,900,288
+ORD21212,Amal,Central,Pen Box,Stationery,7,3150,1008
+ORD21213,Nimal,Central,Sarong,Clothing,7,22400,6272
+ORD21214,Nimal,Central,Laptop,Electronics,8,1200000,144000
+ORD21215,Kasun,Western,Smartphone,Electronics,2,180000,21600
+ORD21216,Kamal,Central,Tea Packet,Groceries,9,5850,585
+ORD21217,Nimal,Eastern,Rice 5kg,Groceries,5,7500,600
+ORD21218,Dilani,Northern,Jeans,Clothing,7,45500,10010
+ORD21219,Dilani,Southern,Laptop,Electronics,7,1050000,126000
+ORD21220,Nimal,Eastern,Laptop,Electronics,10,1500000,180000
+ORD21221,Nimal,Eastern,Laptop,Electronics,2,300000,36000
+ORD21222,Kasun,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21223,Ruwan,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21224,Nadeesha,Northern,T-Shirt,Clothing,1,2500,625
+ORD21225,Nadeesha,Central,Sarong,Clothing,4,12800,3584
+ORD21226,Sunil,Northern,Sarong,Clothing,5,16000,4480
+ORD21227,Sunil,Southern,Pen Box,Stationery,6,2700,864
+ORD21228,Kamal,Eastern,Sarong,Clothing,3,9600,2688
+ORD21229,Nimal,Western,Laptop,Electronics,10,1500000,180000
+ORD21230,Chamari,Northern,Sarong,Clothing,9,28800,8064
+ORD21231,Nimal,Southern,Rice 5kg,Groceries,6,9000,720
+ORD21232,Amal,Northern,Pen Box,Stationery,9,4050,1296
+ORD21233,Sunil,Central,Headphones,Electronics,4,48000,7200
+ORD21234,Chamari,Southern,Rice 5kg,Groceries,2,3000,240
+ORD21235,Sunil,Eastern,Laptop,Electronics,9,1350000,162000
+ORD21236,Nadeesha,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21237,Nimal,Southern,Smartphone,Electronics,4,360000,43200
+ORD21238,Chamari,Northern,Coconut Oil,Groceries,6,5400,486
+ORD21239,Sunil,Central,Smartphone,Electronics,5,450000,54000
+ORD21240,Chamari,Western,Rice 5kg,Groceries,6,9000,720
+ORD21241,Nadeesha,Northern,Coconut Oil,Groceries,10,9000,810
+ORD21242,Ruwan,Eastern,Headphones,Electronics,10,120000,18000
+ORD21243,Chamari,Southern,Coconut Oil,Groceries,7,6300,567
+ORD21244,Sunil,Western,Coconut Oil,Groceries,4,3600,324
+ORD21245,Amal,Northern,Tea Packet,Groceries,6,3900,390
+ORD21246,Sunil,Southern,Jeans,Clothing,8,52000,11440
+ORD21247,Nadeesha,Southern,Tea Packet,Groceries,8,5200,520
+ORD21248,Saman,Western,Headphones,Electronics,10,120000,18000
+ORD21249,Nimal,Southern,Headphones,Electronics,9,108000,16200
+ORD21250,Amal,Southern,Backpack,Stationery,2,11000,2860
+ORD21251,Nimal,Western,Sarong,Clothing,1,3200,896
+ORD21252,Chamari,Eastern,T-Shirt,Clothing,10,25000,6250
+ORD21253,Amal,Western,Sarong,Clothing,5,16000,4480
+ORD21254,Saman,Eastern,Jeans,Clothing,3,19500,4290
+ORD21255,Kasun,Northern,Rice 5kg,Groceries,10,15000,1200
+ORD21256,Ruwan,Central,Jeans,Clothing,9,58500,12870
+ORD21257,Saman,Western,T-Shirt,Clothing,6,15000,3750
+ORD21258,Saman,Western,Pen Box,Stationery,4,1800,576
+ORD21259,Chamari,Central,Sarong,Clothing,3,9600,2688
+ORD21260,Nadeesha,Central,Headphones,Electronics,10,120000,18000
+ORD21261,Chamari,Central,Backpack,Stationery,8,44000,11440
+ORD21262,Kasun,Western,Rice 5kg,Groceries,8,12000,960
+ORD21263,Amal,Western,Tea Packet,Groceries,6,3900,390
+ORD21264,Amal,Western,Pen Box,Stationery,4,1800,576
+ORD21265,Saman,Southern,T-Shirt,Clothing,8,20000,5000
+ORD21266,Nadeesha,Western,Laptop,Electronics,6,900000,108000
+ORD21267,Nimal,Eastern,Pen Box,Stationery,5,2250,720
+ORD21268,Ruwan,Eastern,Sarong,Clothing,10,32000,8960
+ORD21269,Sunil,Northern,Pen Box,Stationery,7,3150,1008
+ORD21270,Kasun,Eastern,Pen Box,Stationery,2,900,288
+ORD21271,Saman,Southern,T-Shirt,Clothing,4,10000,2500
+ORD21272,Saman,Northern,Coconut Oil,Groceries,6,5400,486
+ORD21273,Nadeesha,Northern,Notebook,Stationery,1,350,105
+ORD21274,Saman,Central,Jeans,Clothing,3,19500,4290
+ORD21275,Amal,Western,Sarong,Clothing,5,16000,4480
+ORD21276,Amal,Central,Headphones,Electronics,3,36000,5400
+ORD21277,Kasun,Eastern,Backpack,Stationery,2,11000,2860
+ORD21278,Amal,Northern,Coconut Oil,Groceries,2,1800,162
+ORD21279,Nadeesha,Northern,Jeans,Clothing,4,26000,5720
+ORD21280,Chamari,Central,Pen Box,Stationery,7,3150,1008
+ORD21281,Kamal,Central,Laptop,Electronics,3,450000,54000
+ORD21282,Chamari,Eastern,Headphones,Electronics,3,36000,5400
+ORD21283,Saman,Western,Notebook,Stationery,3,1050,315
+ORD21284,Kamal,Central,Tea Packet,Groceries,3,1950,195
+ORD21285,Saman,Northern,Notebook,Stationery,10,3500,1050
+ORD21286,Kamal,Southern,Smartphone,Electronics,4,360000,43200
+ORD21287,Nadeesha,Eastern,Jeans,Clothing,8,52000,11440
+ORD21288,Sunil,Central,T-Shirt,Clothing,10,25000,6250
+ORD21289,Sunil,Eastern,Headphones,Electronics,10,120000,18000
+ORD21290,Saman,Southern,Headphones,Electronics,6,72000,10800
+ORD21291,Nadeesha,Eastern,Notebook,Stationery,2,700,210
+ORD21292,Amal,Northern,T-Shirt,Clothing,3,7500,1875
+ORD21293,Nimal,Western,Rice 5kg,Groceries,9,13500,1080
+ORD21294,Saman,Northern,Headphones,Electronics,10,120000,18000
+ORD21295,Nimal,Central,Jeans,Clothing,10,65000,14300
+ORD21296,Chamari,Western,Sarong,Clothing,9,28800,8064
+ORD21297,Nimal,Western,Jeans,Clothing,3,19500,4290
+ORD21298,Chamari,Eastern,Laptop,Electronics,7,1050000,126000
+ORD21299,Saman,Northern,Coconut Oil,Groceries,1,900,81
+ORD21300,Saman,Northern,Rice 5kg,Groceries,8,12000,960
+ORD21301,Dilani,Southern,Notebook,Stationery,10,3500,1050
+ORD21302,Nimal,Northern,Headphones,Electronics,5,60000,9000
+ORD21303,Nadeesha,Central,Smartphone,Electronics,5,450000,54000
+ORD21304,Chamari,Eastern,T-Shirt,Clothing,5,12500,3125
+ORD21305,Amal,Western,Backpack,Stationery,1,5500,1430
+ORD21306,Chamari,Eastern,Smartphone,Electronics,9,810000,97200
+ORD21307,Kamal,Northern,Pen Box,Stationery,4,1800,576
+ORD21308,Kasun,Northern,Coconut Oil,Groceries,2,1800,162
+ORD21309,Sunil,Northern,Pen Box,Stationery,10,4500,1440
+ORD21310,Ruwan,Southern,Sarong,Clothing,7,22400,6272
+ORD21311,Chamari,Southern,Notebook,Stationery,5,1750,525
+ORD21312,Dilani,Central,T-Shirt,Clothing,9,22500,5625
+ORD21313,Saman,Northern,Headphones,Electronics,6,72000,10800
+ORD21314,Saman,Eastern,Jeans,Clothing,5,32500,7150
+ORD21315,Ruwan,Eastern,Coconut Oil,Groceries,7,6300,567
+ORD21316,Sunil,Western,Backpack,Stationery,4,22000,5720
+ORD21317,Nadeesha,Central,Smartphone,Electronics,4,360000,43200
+ORD21318,Saman,Northern,Coconut Oil,Groceries,9,8100,729
+ORD21319,Chamari,Western,Headphones,Electronics,7,84000,12600
+ORD21320,Kamal,Western,Headphones,Electronics,8,96000,14400
+ORD21321,Chamari,Northern,Smartphone,Electronics,2,180000,21600
+ORD21322,Ruwan,Central,Coconut Oil,Groceries,2,1800,162
+ORD21323,Chamari,Western,Backpack,Stationery,7,38500,10010
+ORD21324,Dilani,Eastern,Pen Box,Stationery,9,4050,1296
+ORD21325,Ruwan,Eastern,Laptop,Electronics,3,450000,54000
+ORD21326,Nadeesha,Northern,Laptop,Electronics,4,600000,72000
+ORD21327,Saman,Southern,Rice 5kg,Groceries,1,1500,120
+ORD21328,Chamari,Eastern,Sarong,Clothing,4,12800,3584
+ORD21329,Chamari,Central,Pen Box,Stationery,1,450,144
+ORD21330,Kasun,Central,Pen Box,Stationery,1,450,144
+ORD21331,Sunil,Western,Tea Packet,Groceries,7,4550,455
+ORD21332,Kasun,Northern,T-Shirt,Clothing,10,25000,6250
+ORD21333,Amal,Eastern,Laptop,Electronics,2,300000,36000
+ORD21334,Nimal,Eastern,Tea Packet,Groceries,9,5850,585
+ORD21335,Chamari,Southern,Coconut Oil,Groceries,5,4500,405
+ORD21336,Amal,Eastern,Rice 5kg,Groceries,8,12000,960
+ORD21337,Dilani,Eastern,Laptop,Electronics,5,750000,90000
+ORD21338,Sunil,Northern,Sarong,Clothing,2,6400,1792
+ORD21339,Saman,Western,Sarong,Clothing,5,16000,4480
+ORD21340,Kasun,Western,Sarong,Clothing,5,16000,4480
+ORD21341,Saman,Eastern,Tea Packet,Groceries,8,5200,520
+ORD21342,Dilani,Eastern,Jeans,Clothing,4,26000,5720
+ORD21343,Kasun,Northern,Pen Box,Stationery,8,3600,1152
+ORD21344,Chamari,Western,Jeans,Clothing,2,13000,2860
+ORD21345,Ruwan,Western,T-Shirt,Clothing,4,10000,2500
+ORD21346,Amal,Southern,T-Shirt,Clothing,6,15000,3750
+ORD21347,Saman,Eastern,Laptop,Electronics,5,750000,90000
+ORD21348,Amal,Southern,Smartphone,Electronics,7,630000,75600
+ORD21349,Kasun,Western,Sarong,Clothing,3,9600,2688
+ORD21350,Nadeesha,Southern,Coconut Oil,Groceries,4,3600,324
+ORD21351,Chamari,Southern,Headphones,Electronics,4,48000,7200
+ORD21352,Nadeesha,Central,Rice 5kg,Groceries,4,6000,480
+ORD21353,Ruwan,Central,Rice 5kg,Groceries,4,6000,480
+ORD21354,Amal,Eastern,Coconut Oil,Groceries,3,2700,243
+ORD21355,Nimal,Western,Smartphone,Electronics,8,720000,86400
+ORD21356,Chamari,Western,Sarong,Clothing,1,3200,896
+ORD21357,Nadeesha,Southern,Notebook,Stationery,6,2100,630
+ORD21358,Nadeesha,Eastern,Tea Packet,Groceries,8,5200,520
+ORD21359,Sunil,Eastern,Tea Packet,Groceries,7,4550,455
+ORD21360,Amal,Eastern,Headphones,Electronics,1,12000,1800
+ORD21361,Saman,Northern,Jeans,Clothing,9,58500,12870
+ORD21362,Kamal,Eastern,Coconut Oil,Groceries,7,6300,567
+ORD21363,Sunil,Northern,Smartphone,Electronics,9,810000,97200
+ORD21364,Nadeesha,Southern,Backpack,Stationery,1,5500,1430
+ORD21365,Kamal,Central,T-Shirt,Clothing,10,25000,6250
+ORD21366,Nimal,Southern,Coconut Oil,Groceries,10,9000,810
+ORD21367,Ruwan,Central,Sarong,Clothing,5,16000,4480
+ORD21368,Amal,Southern,Jeans,Clothing,10,65000,14300
+ORD21369,Kasun,Southern,Headphones,Electronics,8,96000,14400
+ORD21370,Dilani,Central,T-Shirt,Clothing,6,15000,3750
+ORD21371,Kasun,Northern,Tea Packet,Groceries,8,5200,520
+ORD21372,Sunil,Eastern,Headphones,Electronics,10,120000,18000
+ORD21373,Amal,Western,Backpack,Stationery,5,27500,7150
+ORD21374,Amal,Eastern,T-Shirt,Clothing,7,17500,4375
+ORD21375,Amal,Central,Backpack,Stationery,3,16500,4290
+ORD21376,Nadeesha,Western,Headphones,Electronics,7,84000,12600
+ORD21377,Nadeesha,Central,Pen Box,Stationery,9,4050,1296
+ORD21378,Saman,Southern,Jeans,Clothing,5,32500,7150
+ORD21379,Ruwan,Eastern,Notebook,Stationery,1,350,105
+ORD21380,Dilani,Western,Backpack,Stationery,3,16500,4290
+ORD21381,Kamal,Central,Tea Packet,Groceries,8,5200,520
+ORD21382,Nimal,Northern,Backpack,Stationery,6,33000,8580
+ORD21383,Ruwan,Southern,Coconut Oil,Groceries,9,8100,729
+ORD21384,Saman,Southern,Coconut Oil,Groceries,1,900,81
+ORD21385,Dilani,Western,Coconut Oil,Groceries,10,9000,810
+ORD21386,Amal,Eastern,Notebook,Stationery,9,3150,945
+ORD21387,Sunil,Southern,Coconut Oil,Groceries,6,5400,486
+ORD21388,Saman,Northern,Backpack,Stationery,8,44000,11440
+ORD21389,Nimal,Northern,Notebook,Stationery,5,1750,525
+ORD21390,Nadeesha,Central,Headphones,Electronics,6,72000,10800
+ORD21391,Dilani,Eastern,Notebook,Stationery,7,2450,735
+ORD21392,Nimal,Western,Headphones,Electronics,6,72000,10800
+ORD21393,Amal,Southern,Coconut Oil,Groceries,5,4500,405
+ORD21394,Ruwan,Eastern,Pen Box,Stationery,7,3150,1008
+ORD21395,Ruwan,Northern,Coconut Oil,Groceries,10,9000,810
+ORD21396,Saman,Northern,T-Shirt,Clothing,3,7500,1875
+ORD21397,Sunil,Western,Headphones,Electronics,4,48000,7200
+ORD21398,Ruwan,Western,Rice 5kg,Groceries,3,4500,360
+ORD21399,Dilani,Western,Smartphone,Electronics,2,180000,21600
+ORD21400,Nadeesha,Eastern,Laptop,Electronics,1,150000,18000
+ORD21401,Dilani,Eastern,Smartphone,Electronics,2,180000,21600
+ORD21402,Ruwan,Eastern,Headphones,Electronics,2,24000,3600
+ORD21403,Dilani,Southern,Rice 5kg,Groceries,4,6000,480
+ORD21404,Ruwan,Northern,Pen Box,Stationery,3,1350,432
+ORD21405,Sunil,Eastern,Headphones,Electronics,1,12000,1800
+ORD21406,Kamal,Southern,Coconut Oil,Groceries,8,7200,648
+ORD21407,Nadeesha,Eastern,Tea Packet,Groceries,9,5850,585
+ORD21408,Nadeesha,Central,Backpack,Stationery,9,49500,12870
+ORD21409,Sunil,Eastern,Notebook,Stationery,8,2800,840
+ORD21410,Chamari,Northern,Sarong,Clothing,9,28800,8064
+ORD21411,Ruwan,Southern,Jeans,Clothing,9,58500,12870
+ORD21412,Amal,Western,Jeans,Clothing,5,32500,7150
+ORD21413,Kasun,Northern,Tea Packet,Groceries,3,1950,195
+ORD21414,Ruwan,Western,Laptop,Electronics,9,1350000,162000
+ORD21415,Sunil,Southern,Tea Packet,Groceries,8,5200,520
+ORD21416,Saman,Western,Backpack,Stationery,8,44000,11440
+ORD21417,Nadeesha,Southern,Laptop,Electronics,7,1050000,126000
+ORD21418,Ruwan,Eastern,Rice 5kg,Groceries,1,1500,120
+ORD21419,Saman,Southern,Rice 5kg,Groceries,7,10500,840
+ORD21420,Saman,Northern,T-Shirt,Clothing,4,10000,2500
+ORD21421,Sunil,Northern,T-Shirt,Clothing,4,10000,2500
+ORD21422,Ruwan,Western,T-Shirt,Clothing,4,10000,2500
+ORD21423,Saman,Eastern,Backpack,Stationery,5,27500,7150
+ORD21424,Ruwan,Eastern,Tea Packet,Groceries,7,4550,455
+ORD21425,Amal,Western,Headphones,Electronics,3,36000,5400
+ORD21426,Ruwan,Western,Pen Box,Stationery,8,3600,1152
+ORD21427,Chamari,Northern,Tea Packet,Groceries,10,6500,650
+ORD21428,Nadeesha,Central,Coconut Oil,Groceries,1,900,81
+ORD21429,Sunil,Western,Sarong,Clothing,1,3200,896
+ORD21430,Sunil,Western,Tea Packet,Groceries,5,3250,325
+ORD21431,Sunil,Northern,Backpack,Stationery,1,5500,1430
+ORD21432,Amal,Western,Headphones,Electronics,1,12000,1800
+ORD21433,Nadeesha,Central,Coconut Oil,Groceries,7,6300,567
+ORD21434,Ruwan,Northern,Coconut Oil,Groceries,8,7200,648
+ORD21435,Kamal,Southern,Smartphone,Electronics,3,270000,32400
+ORD21436,Kamal,Southern,T-Shirt,Clothing,2,5000,1250
+ORD21437,Saman,Northern,Headphones,Electronics,4,48000,7200
+ORD21438,Ruwan,Northern,Laptop,Electronics,2,300000,36000
+ORD21439,Amal,Northern,Jeans,Clothing,4,26000,5720
+ORD21440,Kamal,Central,Jeans,Clothing,2,13000,2860
+ORD21441,Saman,Central,Jeans,Clothing,7,45500,10010
+ORD21442,Ruwan,Southern,Headphones,Electronics,1,12000,1800
+ORD21443,Saman,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21444,Nadeesha,Southern,Rice 5kg,Groceries,6,9000,720
+ORD21445,Kamal,Central,Smartphone,Electronics,4,360000,43200
+ORD21446,Dilani,Southern,Laptop,Electronics,3,450000,54000
+ORD21447,Ruwan,Eastern,Smartphone,Electronics,7,630000,75600
+ORD21448,Amal,Western,Laptop,Electronics,10,1500000,180000
+ORD21449,Nadeesha,Eastern,Headphones,Electronics,6,72000,10800
+ORD21450,Nimal,Central,Headphones,Electronics,8,96000,14400
+ORD21451,Nimal,Eastern,Coconut Oil,Groceries,1,900,81
+ORD21452,Kamal,Southern,Pen Box,Stationery,3,1350,432
+ORD21453,Saman,Western,Headphones,Electronics,8,96000,14400
+ORD21454,Amal,Southern,Sarong,Clothing,6,19200,5376
+ORD21455,Nadeesha,Central,Laptop,Electronics,7,1050000,126000
+ORD21456,Kasun,Central,Tea Packet,Groceries,1,650,65
+ORD21457,Nadeesha,Northern,Sarong,Clothing,5,16000,4480
+ORD21458,Saman,Northern,Rice 5kg,Groceries,10,15000,1200
+ORD21459,Sunil,Eastern,Coconut Oil,Groceries,6,5400,486
+ORD21460,Nadeesha,Southern,Notebook,Stationery,9,3150,945
+ORD21461,Sunil,Western,Sarong,Clothing,3,9600,2688
+ORD21462,Nadeesha,Southern,Tea Packet,Groceries,9,5850,585
+ORD21463,Kasun,Northern,Laptop,Electronics,9,1350000,162000
+ORD21464,Dilani,Central,Laptop,Electronics,10,1500000,180000
+ORD21465,Kasun,Eastern,Rice 5kg,Groceries,6,9000,720
+ORD21466,Nimal,Eastern,T-Shirt,Clothing,4,10000,2500
+ORD21467,Saman,Northern,Sarong,Clothing,3,9600,2688
+ORD21468,Chamari,Southern,Coconut Oil,Groceries,7,6300,567
+ORD21469,Kasun,Western,Smartphone,Electronics,9,810000,97200
+ORD21470,Nimal,Western,Headphones,Electronics,3,36000,5400
+ORD21471,Kamal,Central,Smartphone,Electronics,8,720000,86400
+ORD21472,Amal,Western,Laptop,Electronics,10,1500000,180000
+ORD21473,Dilani,Northern,Sarong,Clothing,10,32000,8960
+ORD21474,Chamari,Southern,Laptop,Electronics,6,900000,108000
+ORD21475,Amal,Eastern,Backpack,Stationery,2,11000,2860
+ORD21476,Kamal,Central,Pen Box,Stationery,8,3600,1152
+ORD21477,Nimal,Northern,Pen Box,Stationery,1,450,144
+ORD21478,Kasun,Eastern,Backpack,Stationery,7,38500,10010
+ORD21479,Kasun,Western,Notebook,Stationery,5,1750,525
+ORD21480,Saman,Western,Backpack,Stationery,2,11000,2860
+ORD21481,Ruwan,Western,Rice 5kg,Groceries,9,13500,1080
+ORD21482,Nimal,Western,Backpack,Stationery,4,22000,5720
+ORD21483,Saman,Northern,Rice 5kg,Groceries,4,6000,480
+ORD21484,Saman,Central,Notebook,Stationery,3,1050,315
+ORD21485,Saman,Eastern,T-Shirt,Clothing,2,5000,1250
+ORD21486,Chamari,Southern,Pen Box,Stationery,8,3600,1152
+ORD21487,Dilani,Western,Headphones,Electronics,3,36000,5400
+ORD21488,Saman,Northern,Sarong,Clothing,6,19200,5376
+ORD21489,Sunil,Eastern,Notebook,Stationery,8,2800,840
+ORD21490,Kasun,Southern,Sarong,Clothing,6,19200,5376
+ORD21491,Kasun,Northern,Pen Box,Stationery,7,3150,1008
+ORD21492,Kasun,Eastern,Rice 5kg,Groceries,10,15000,1200
+ORD21493,Saman,Central,T-Shirt,Clothing,9,22500,5625
+ORD21494,Ruwan,Southern,Jeans,Clothing,8,52000,11440
+ORD21495,Dilani,Western,Backpack,Stationery,1,5500,1430
+ORD21496,Ruwan,Eastern,Laptop,Electronics,9,1350000,162000
+ORD21497,Sunil,Southern,Laptop,Electronics,5,750000,90000
+ORD21498,Amal,Central,Coconut Oil,Groceries,1,900,81
+ORD21499,Ruwan,Eastern,Sarong,Clothing,9,28800,8064
+ORD21500,Chamari,Eastern,Headphones,Electronics,2,24000,3600
+ORD21501,Kamal,Northern,Coconut Oil,Groceries,3,2700,243
+ORD21502,Sunil,Southern,Coconut Oil,Groceries,10,9000,810
+ORD21503,Amal,Central,Tea Packet,Groceries,5,3250,325
+ORD21504,Nimal,Eastern,T-Shirt,Clothing,10,25000,6250
+ORD21505,Amal,Western,Backpack,Stationery,6,33000,8580
+ORD21506,Nadeesha,Central,Jeans,Clothing,10,65000,14300
+ORD21507,Nimal,Eastern,Pen Box,Stationery,5,2250,720
+ORD21508,Kamal,Eastern,T-Shirt,Clothing,2,5000,1250
+ORD21509,Kamal,Southern,Coconut Oil,Groceries,7,6300,567
+ORD21510,Dilani,Western,Rice 5kg,Groceries,10,15000,1200
+ORD21511,Kamal,Northern,Laptop,Electronics,5,750000,90000
+ORD21512,Saman,Western,Coconut Oil,Groceries,9,8100,729
+ORD21513,Chamari,Central,Coconut Oil,Groceries,9,8100,729
+ORD21514,Amal,Central,Laptop,Electronics,7,1050000,126000
+ORD21515,Nadeesha,Eastern,Notebook,Stationery,9,3150,945
+ORD21516,Nimal,Central,T-Shirt,Clothing,5,12500,3125
+ORD21517,Dilani,Central,Headphones,Electronics,6,72000,10800
+ORD21518,Nimal,Northern,Notebook,Stationery,1,350,105
+ORD21519,Saman,Northern,Tea Packet,Groceries,2,1300,130
+ORD21520,Dilani,Eastern,T-Shirt,Clothing,3,7500,1875
+ORD21521,Sunil,Northern,Sarong,Clothing,4,12800,3584
+ORD21522,Nadeesha,Northern,Pen Box,Stationery,10,4500,1440
+ORD21523,Amal,Eastern,Notebook,Stationery,9,3150,945
+ORD21524,Amal,Central,Smartphone,Electronics,5,450000,54000
+ORD21525,Dilani,Southern,Pen Box,Stationery,10,4500,1440
+ORD21526,Nimal,Western,Pen Box,Stationery,7,3150,1008
+ORD21527,Dilani,Southern,Coconut Oil,Groceries,4,3600,324
+ORD21528,Kasun,Southern,Notebook,Stationery,1,350,105
+ORD21529,Ruwan,Central,Coconut Oil,Groceries,10,9000,810
+ORD21530,Nadeesha,Eastern,Headphones,Electronics,8,96000,14400
+ORD21531,Kamal,Central,Rice 5kg,Groceries,6,9000,720
+ORD21532,Sunil,Western,Smartphone,Electronics,1,90000,10800
+ORD21533,Amal,Eastern,Headphones,Electronics,5,60000,9000
+ORD21534,Kamal,Southern,Backpack,Stationery,2,11000,2860
+ORD21535,Ruwan,Northern,Jeans,Clothing,1,6500,1430
+ORD21536,Kasun,Central,Backpack,Stationery,9,49500,12870
+ORD21537,Amal,Central,Sarong,Clothing,9,28800,8064
+ORD21538,Ruwan,Eastern,Jeans,Clothing,10,65000,14300
+ORD21539,Sunil,Western,T-Shirt,Clothing,10,25000,6250
+ORD21540,Saman,Western,Tea Packet,Groceries,3,1950,195
+ORD21541,Kamal,Southern,Rice 5kg,Groceries,10,15000,1200
+ORD21542,Ruwan,Western,Jeans,Clothing,1,6500,1430
+ORD21543,Nimal,Northern,Pen Box,Stationery,5,2250,720
+ORD21544,Kasun,Western,Laptop,Electronics,5,750000,90000
+ORD21545,Dilani,Central,T-Shirt,Clothing,9,22500,5625
+ORD21546,Nimal,Southern,Jeans,Clothing,10,65000,14300
+ORD21547,Saman,Western,Headphones,Electronics,4,48000,7200
+ORD21548,Saman,Northern,Sarong,Clothing,1,3200,896
+ORD21549,Kamal,Central,Sarong,Clothing,5,16000,4480
+ORD21550,Kasun,Northern,T-Shirt,Clothing,3,7500,1875
+ORD21551,Kamal,Southern,Pen Box,Stationery,6,2700,864
+ORD21552,Kasun,Southern,Rice 5kg,Groceries,9,13500,1080
+ORD21553,Ruwan,Western,Pen Box,Stationery,5,2250,720
+ORD21554,Dilani,Western,Sarong,Clothing,5,16000,4480
+ORD21555,Amal,Central,Coconut Oil,Groceries,7,6300,567
+ORD21556,Sunil,Western,Backpack,Stationery,7,38500,10010
+ORD21557,Saman,Eastern,Pen Box,Stationery,4,1800,576
+ORD21558,Dilani,Central,Notebook,Stationery,3,1050,315
+ORD21559,Dilani,Southern,Notebook,Stationery,6,2100,630
+ORD21560,Nadeesha,Eastern,Headphones,Electronics,4,48000,7200
+ORD21561,Sunil,Eastern,Sarong,Clothing,4,12800,3584
+ORD21562,Sunil,Southern,Backpack,Stationery,9,49500,12870
+ORD21563,Sunil,Northern,Headphones,Electronics,10,120000,18000
+ORD21564,Sunil,Southern,Smartphone,Electronics,9,810000,97200
+ORD21565,Saman,Western,Headphones,Electronics,6,72000,10800
+ORD21566,Sunil,Western,Coconut Oil,Groceries,7,6300,567
+ORD21567,Dilani,Southern,Jeans,Clothing,5,32500,7150
+ORD21568,Sunil,Central,Smartphone,Electronics,3,270000,32400
+ORD21569,Sunil,Western,Notebook,Stationery,10,3500,1050
+ORD21570,Ruwan,Eastern,Notebook,Stationery,10,3500,1050
+ORD21571,Amal,Eastern,Rice 5kg,Groceries,4,6000,480
+ORD21572,Kamal,Southern,Smartphone,Electronics,8,720000,86400
+ORD21573,Sunil,Eastern,Notebook,Stationery,8,2800,840
+ORD21574,Kasun,Central,T-Shirt,Clothing,8,20000,5000
+ORD21575,Nadeesha,Central,Headphones,Electronics,4,48000,7200
+ORD21576,Amal,Western,T-Shirt,Clothing,1,2500,625
+ORD21577,Ruwan,Northern,Rice 5kg,Groceries,4,6000,480
+ORD21578,Amal,Western,Headphones,Electronics,8,96000,14400
+ORD21579,Chamari,Northern,Backpack,Stationery,6,33000,8580
+ORD21580,Nadeesha,Central,T-Shirt,Clothing,7,17500,4375
+ORD21581,Kamal,Eastern,Backpack,Stationery,7,38500,10010
+ORD21582,Kasun,Northern,Notebook,Stationery,10,3500,1050
+ORD21583,Chamari,Eastern,Sarong,Clothing,1,3200,896
+ORD21584,Saman,Western,Jeans,Clothing,8,52000,11440
+ORD21585,Kamal,Central,Sarong,Clothing,9,28800,8064
+ORD21586,Dilani,Western,Sarong,Clothing,7,22400,6272
+ORD21587,Saman,Western,Rice 5kg,Groceries,5,7500,600
+ORD21588,Nadeesha,Northern,Tea Packet,Groceries,5,3250,325
+ORD21589,Nadeesha,Central,T-Shirt,Clothing,5,12500,3125
+ORD21590,Chamari,Western,Backpack,Stationery,9,49500,12870
+ORD21591,Sunil,Northern,Pen Box,Stationery,8,3600,1152
+ORD21592,Nimal,Eastern,Smartphone,Electronics,3,270000,32400
+ORD21593,Chamari,Eastern,Headphones,Electronics,7,84000,12600
+ORD21594,Dilani,Southern,Jeans,Clothing,1,6500,1430
+ORD21595,Sunil,Northern,Notebook,Stationery,4,1400,420
+ORD21596,Nadeesha,Western,Tea Packet,Groceries,6,3900,390
+ORD21597,Sunil,Western,Smartphone,Electronics,2,180000,21600
+ORD21598,Nadeesha,Southern,Smartphone,Electronics,9,810000,97200
+ORD21599,Dilani,Eastern,Notebook,Stationery,3,1050,315
+ORD21600,Dilani,Eastern,T-Shirt,Clothing,1,2500,625
+ORD21601,Sunil,Southern,Notebook,Stationery,3,1050,315
+ORD21602,Sunil,Central,Headphones,Electronics,1,12000,1800
+ORD21603,Dilani,Southern,Tea Packet,Groceries,8,5200,520
+ORD21604,Ruwan,Central,Smartphone,Electronics,3,270000,32400
+ORD21605,Amal,Western,Notebook,Stationery,5,1750,525
+ORD21606,Kamal,Northern,Jeans,Clothing,8,52000,11440
+ORD21607,Saman,Western,Notebook,Stationery,8,2800,840
+ORD21608,Amal,Central,Notebook,Stationery,8,2800,840
+ORD21609,Nadeesha,Northern,Jeans,Clothing,2,13000,2860
+ORD21610,Chamari,Eastern,Laptop,Electronics,4,600000,72000
+ORD21611,Saman,Southern,Notebook,Stationery,9,3150,945
+ORD21612,Amal,Western,Headphones,Electronics,3,36000,5400
+ORD21613,Kamal,Southern,Laptop,Electronics,3,450000,54000
+ORD21614,Kamal,Eastern,Notebook,Stationery,5,1750,525
+ORD21615,Kasun,Western,Laptop,Electronics,2,300000,36000
+ORD21616,Dilani,Central,Headphones,Electronics,5,60000,9000
+ORD21617,Chamari,Eastern,Notebook,Stationery,9,3150,945
+ORD21618,Sunil,Northern,Backpack,Stationery,10,55000,14300
+ORD21619,Kasun,Western,Smartphone,Electronics,5,450000,54000
+ORD21620,Kasun,Southern,T-Shirt,Clothing,2,5000,1250
+ORD21621,Dilani,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21622,Nadeesha,Central,Smartphone,Electronics,5,450000,54000
+ORD21623,Kasun,Eastern,T-Shirt,Clothing,9,22500,5625
+ORD21624,Amal,Central,Notebook,Stationery,1,350,105
+ORD21625,Nimal,Eastern,Backpack,Stationery,9,49500,12870
+ORD21626,Nimal,Northern,Backpack,Stationery,10,55000,14300
+ORD21627,Ruwan,Northern,Notebook,Stationery,6,2100,630
+ORD21628,Ruwan,Eastern,Notebook,Stationery,10,3500,1050
+ORD21629,Kasun,Central,Notebook,Stationery,10,3500,1050
+ORD21630,Nadeesha,Eastern,Backpack,Stationery,8,44000,11440
+ORD21631,Nadeesha,Central,Notebook,Stationery,4,1400,420
+ORD21632,Ruwan,Central,Laptop,Electronics,2,300000,36000
+ORD21633,Kamal,Northern,Pen Box,Stationery,2,900,288
+ORD21634,Amal,Eastern,T-Shirt,Clothing,7,17500,4375
+ORD21635,Kamal,Southern,Coconut Oil,Groceries,9,8100,729
+ORD21636,Amal,Western,Pen Box,Stationery,4,1800,576
+ORD21637,Ruwan,Southern,Smartphone,Electronics,5,450000,54000
+ORD21638,Ruwan,Eastern,Sarong,Clothing,6,19200,5376
+ORD21639,Kamal,Western,Pen Box,Stationery,6,2700,864
+ORD21640,Kasun,Northern,Backpack,Stationery,10,55000,14300
+ORD21641,Chamari,Western,Headphones,Electronics,4,48000,7200
+ORD21642,Kasun,Southern,Pen Box,Stationery,8,3600,1152
+ORD21643,Nadeesha,Western,Pen Box,Stationery,3,1350,432
+ORD21644,Nadeesha,Central,Pen Box,Stationery,8,3600,1152
+ORD21645,Saman,Southern,Jeans,Clothing,7,45500,10010
+ORD21646,Kamal,Eastern,Tea Packet,Groceries,10,6500,650
+ORD21647,Kasun,Eastern,Sarong,Clothing,1,3200,896
+ORD21648,Amal,Eastern,Pen Box,Stationery,6,2700,864
+ORD21649,Kasun,Western,Headphones,Electronics,5,60000,9000
+ORD21650,Kamal,Southern,T-Shirt,Clothing,9,22500,5625
+ORD21651,Sunil,Eastern,Notebook,Stationery,7,2450,735
+ORD21652,Sunil,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21653,Kasun,Western,Tea Packet,Groceries,7,4550,455
+ORD21654,Nimal,Northern,Rice 5kg,Groceries,6,9000,720
+ORD21655,Nadeesha,Southern,Rice 5kg,Groceries,9,13500,1080
+ORD21656,Ruwan,Central,Smartphone,Electronics,6,540000,64800
+ORD21657,Kamal,Central,Smartphone,Electronics,8,720000,86400
+ORD21658,Saman,Western,Jeans,Clothing,9,58500,12870
+ORD21659,Sunil,Central,Coconut Oil,Groceries,8,7200,648
+ORD21660,Saman,Southern,Coconut Oil,Groceries,3,2700,243
+ORD21661,Nimal,Eastern,Pen Box,Stationery,3,1350,432
+ORD21662,Amal,Western,Jeans,Clothing,7,45500,10010
+ORD21663,Saman,Western,Laptop,Electronics,5,750000,90000
+ORD21664,Kamal,Eastern,Smartphone,Electronics,6,540000,64800
+ORD21665,Nadeesha,Western,Smartphone,Electronics,9,810000,97200
+ORD21666,Ruwan,Western,Notebook,Stationery,5,1750,525
+ORD21667,Amal,Southern,Rice 5kg,Groceries,4,6000,480
+ORD21668,Ruwan,Southern,Sarong,Clothing,6,19200,5376
+ORD21669,Nadeesha,Western,Tea Packet,Groceries,3,1950,195
+ORD21670,Sunil,Southern,Smartphone,Electronics,1,90000,10800
+ORD21671,Chamari,Eastern,Sarong,Clothing,2,6400,1792
+ORD21672,Amal,Eastern,Coconut Oil,Groceries,9,8100,729
+ORD21673,Kasun,Southern,Headphones,Electronics,5,60000,9000
+ORD21674,Chamari,Central,Headphones,Electronics,2,24000,3600
+ORD21675,Ruwan,Eastern,Coconut Oil,Groceries,9,8100,729
+ORD21676,Nadeesha,Western,Headphones,Electronics,1,12000,1800
+ORD21677,Nadeesha,Western,Smartphone,Electronics,7,630000,75600
+ORD21678,Kamal,Western,T-Shirt,Clothing,7,17500,4375
+ORD21679,Sunil,Eastern,Notebook,Stationery,8,2800,840
+ORD21680,Chamari,Southern,Tea Packet,Groceries,6,3900,390
+ORD21681,Amal,Eastern,Smartphone,Electronics,8,720000,86400
+ORD21682,Chamari,Central,Smartphone,Electronics,8,720000,86400
+ORD21683,Nimal,Northern,Tea Packet,Groceries,8,5200,520
+ORD21684,Nadeesha,Central,Rice 5kg,Groceries,3,4500,360
+ORD21685,Chamari,Southern,Coconut Oil,Groceries,7,6300,567
+ORD21686,Sunil,Southern,Coconut Oil,Groceries,8,7200,648
+ORD21687,Nadeesha,Western,Smartphone,Electronics,8,720000,86400
+ORD21688,Nimal,Southern,Jeans,Clothing,8,52000,11440
+ORD21689,Sunil,Southern,Coconut Oil,Groceries,10,9000,810
+ORD21690,Chamari,Central,Sarong,Clothing,2,6400,1792
+ORD21691,Dilani,Western,Coconut Oil,Groceries,9,8100,729
+ORD21692,Nimal,Southern,Sarong,Clothing,8,25600,7168
+ORD21693,Dilani,Eastern,T-Shirt,Clothing,4,10000,2500
+ORD21694,Chamari,Central,Sarong,Clothing,3,9600,2688
+ORD21695,Nadeesha,Northern,Smartphone,Electronics,6,540000,64800
+ORD21696,Amal,Eastern,T-Shirt,Clothing,7,17500,4375
+ORD21697,Chamari,Southern,Sarong,Clothing,4,12800,3584
+ORD21698,Sunil,Western,Backpack,Stationery,10,55000,14300
+ORD21699,Nadeesha,Western,Notebook,Stationery,10,3500,1050
+ORD21700,Nadeesha,Southern,Sarong,Clothing,2,6400,1792
+ORD21701,Nadeesha,Central,Tea Packet,Groceries,7,4550,455
+ORD21702,Nimal,Eastern,Smartphone,Electronics,10,900000,108000
+ORD21703,Dilani,Southern,Jeans,Clothing,1,6500,1430
+ORD21704,Nimal,Central,Headphones,Electronics,10,120000,18000
+ORD21705,Kamal,Central,Pen Box,Stationery,3,1350,432
+ORD21706,Nadeesha,Eastern,Tea Packet,Groceries,7,4550,455
+ORD21707,Chamari,Eastern,Jeans,Clothing,4,26000,5720
+ORD21708,Amal,Southern,Tea Packet,Groceries,10,6500,650
+ORD21709,Ruwan,Northern,Backpack,Stationery,6,33000,8580
+ORD21710,Nimal,Eastern,Laptop,Electronics,10,1500000,180000
+ORD21711,Saman,Northern,Headphones,Electronics,5,60000,9000
+ORD21712,Kamal,Southern,Sarong,Clothing,1,3200,896
+ORD21713,Kamal,Eastern,Coconut Oil,Groceries,2,1800,162
+ORD21714,Ruwan,Western,Rice 5kg,Groceries,7,10500,840
+ORD21715,Chamari,Northern,Pen Box,Stationery,6,2700,864
+ORD21716,Dilani,Northern,T-Shirt,Clothing,7,17500,4375
+ORD21717,Saman,Central,Pen Box,Stationery,3,1350,432
+ORD21718,Nadeesha,Central,Rice 5kg,Groceries,9,13500,1080
+ORD21719,Dilani,Southern,T-Shirt,Clothing,3,7500,1875
+ORD21720,Ruwan,Central,Headphones,Electronics,1,12000,1800
+ORD21721,Nimal,Western,Headphones,Electronics,8,96000,14400
+ORD21722,Dilani,Central,Smartphone,Electronics,3,270000,32400
+ORD21723,Dilani,Northern,Backpack,Stationery,10,55000,14300
+ORD21724,Dilani,Eastern,Headphones,Electronics,8,96000,14400
+ORD21725,Saman,Northern,Sarong,Clothing,8,25600,7168
+ORD21726,Dilani,Southern,Rice 5kg,Groceries,3,4500,360
+ORD21727,Dilani,Eastern,Laptop,Electronics,10,1500000,180000
+ORD21728,Nadeesha,Central,Backpack,Stationery,9,49500,12870
+ORD21729,Ruwan,Northern,Sarong,Clothing,10,32000,8960
+ORD21730,Kasun,Western,Laptop,Electronics,10,1500000,180000
+ORD21731,Nadeesha,Southern,Smartphone,Electronics,10,900000,108000
+ORD21732,Nadeesha,Western,Headphones,Electronics,9,108000,16200
+ORD21733,Ruwan,Northern,Sarong,Clothing,2,6400,1792
+ORD21734,Saman,Eastern,Smartphone,Electronics,4,360000,43200
+ORD21735,Nadeesha,Western,Pen Box,Stationery,9,4050,1296
+ORD21736,Chamari,Southern,Notebook,Stationery,1,350,105
+ORD21737,Kasun,Eastern,Laptop,Electronics,8,1200000,144000
+ORD21738,Nadeesha,Eastern,Jeans,Clothing,10,65000,14300
+ORD21739,Kasun,Northern,Coconut Oil,Groceries,5,4500,405
+ORD21740,Ruwan,Central,Laptop,Electronics,10,1500000,180000
+ORD21741,Ruwan,Eastern,Tea Packet,Groceries,1,650,65
+ORD21742,Nadeesha,Eastern,Headphones,Electronics,10,120000,18000
+ORD21743,Kamal,Southern,Backpack,Stationery,10,55000,14300
+ORD21744,Kamal,Southern,Jeans,Clothing,2,13000,2860
+ORD21745,Sunil,Eastern,Smartphone,Electronics,5,450000,54000
+ORD21746,Ruwan,Central,Notebook,Stationery,5,1750,525
+ORD21747,Ruwan,Southern,Laptop,Electronics,2,300000,36000
+ORD21748,Chamari,Central,Notebook,Stationery,3,1050,315
+ORD21749,Nadeesha,Southern,Headphones,Electronics,5,60000,9000
+ORD21750,Amal,Northern,Headphones,Electronics,9,108000,16200
+ORD21751,Kamal,Southern,Smartphone,Electronics,3,270000,32400
+ORD21752,Chamari,Central,Jeans,Clothing,7,45500,10010
+ORD21753,Dilani,Central,Pen Box,Stationery,8,3600,1152
+ORD21754,Sunil,Central,Notebook,Stationery,6,2100,630
+ORD21755,Kamal,Southern,Smartphone,Electronics,1,90000,10800
+ORD21756,Sunil,Northern,T-Shirt,Clothing,8,20000,5000
+ORD21757,Ruwan,Northern,Backpack,Stationery,9,49500,12870
+ORD21758,Amal,Northern,Pen Box,Stationery,7,3150,1008
+ORD21759,Nadeesha,Southern,Headphones,Electronics,9,108000,16200
+ORD21760,Dilani,Western,Tea Packet,Groceries,8,5200,520
+ORD21761,Dilani,Southern,Sarong,Clothing,1,3200,896
+ORD21762,Nimal,Eastern,Pen Box,Stationery,6,2700,864
+ORD21763,Dilani,Eastern,Pen Box,Stationery,5,2250,720
+ORD21764,Kasun,Southern,Tea Packet,Groceries,2,1300,130
+ORD21765,Ruwan,Eastern,T-Shirt,Clothing,8,20000,5000
+ORD21766,Amal,Eastern,Rice 5kg,Groceries,9,13500,1080
+ORD21767,Kasun,Central,Coconut Oil,Groceries,9,8100,729
+ORD21768,Kamal,Western,Smartphone,Electronics,1,90000,10800
+ORD21769,Dilani,Western,Sarong,Clothing,2,6400,1792
+ORD21770,Nadeesha,Southern,Rice 5kg,Groceries,5,7500,600
+ORD21771,Ruwan,Central,Laptop,Electronics,1,150000,18000
+ORD21772,Chamari,Western,Laptop,Electronics,10,1500000,180000
+ORD21773,Amal,Eastern,Pen Box,Stationery,2,900,288
+ORD21774,Nimal,Western,Notebook,Stationery,3,1050,315
+ORD21775,Dilani,Eastern,Headphones,Electronics,2,24000,3600
+ORD21776,Sunil,Southern,Tea Packet,Groceries,8,5200,520
+ORD21777,Nimal,Northern,Tea Packet,Groceries,7,4550,455
+ORD21778,Kasun,Southern,Headphones,Electronics,2,24000,3600
+ORD21779,Ruwan,Western,T-Shirt,Clothing,7,17500,4375
+ORD21780,Kasun,Western,Tea Packet,Groceries,5,3250,325
+ORD21781,Sunil,Northern,Smartphone,Electronics,8,720000,86400
+ORD21782,Amal,Eastern,T-Shirt,Clothing,3,7500,1875
+ORD21783,Nadeesha,Western,Headphones,Electronics,9,108000,16200
+ORD21784,Dilani,Central,Notebook,Stationery,2,700,210
+ORD21785,Nadeesha,Southern,Smartphone,Electronics,1,90000,10800
+ORD21786,Nimal,Western,Notebook,Stationery,5,1750,525
+ORD21787,Nadeesha,Western,Jeans,Clothing,3,19500,4290
+ORD21788,Kamal,Western,Pen Box,Stationery,7,3150,1008
+ORD21789,Ruwan,Central,Backpack,Stationery,6,33000,8580
+ORD21790,Dilani,Eastern,Laptop,Electronics,9,1350000,162000
+ORD21791,Nadeesha,Northern,T-Shirt,Clothing,7,17500,4375
+ORD21792,Nimal,Eastern,Rice 5kg,Groceries,1,1500,120
+ORD21793,Dilani,Northern,Smartphone,Electronics,10,900000,108000
+ORD21794,Saman,Southern,Coconut Oil,Groceries,5,4500,405
+ORD21795,Dilani,Western,Pen Box,Stationery,2,900,288
+ORD21796,Kasun,Eastern,Coconut Oil,Groceries,2,1800,162
+ORD21797,Nadeesha,Southern,Pen Box,Stationery,4,1800,576
+ORD21798,Sunil,Eastern,Laptop,Electronics,7,1050000,126000
+ORD21799,Amal,Southern,Backpack,Stationery,7,38500,10010
+ORD21800,Nimal,Southern,Jeans,Clothing,2,13000,2860
+ORD21801,Nadeesha,Central,Headphones,Electronics,1,12000,1800
+ORD21802,Amal,Western,Backpack,Stationery,10,55000,14300
+ORD21803,Amal,Northern,T-Shirt,Clothing,2,5000,1250
+ORD21804,Saman,Southern,Jeans,Clothing,9,58500,12870
+ORD21805,Nadeesha,Western,Laptop,Electronics,6,900000,108000
+ORD21806,Kamal,Southern,Backpack,Stationery,1,5500,1430
+ORD21807,Dilani,Western,Rice 5kg,Groceries,9,13500,1080
+ORD21808,Nadeesha,Eastern,Headphones,Electronics,10,120000,18000
+ORD21809,Amal,Western,Laptop,Electronics,3,450000,54000
+ORD21810,Nadeesha,Western,Jeans,Clothing,10,65000,14300
+ORD21811,Kamal,Central,Backpack,Stationery,3,16500,4290
+ORD21812,Kamal,Central,Pen Box,Stationery,1,450,144
+ORD21813,Ruwan,Western,Jeans,Clothing,10,65000,14300
+ORD21814,Sunil,Eastern,Smartphone,Electronics,2,180000,21600
+ORD21815,Nimal,Northern,Notebook,Stationery,10,3500,1050
+ORD21816,Amal,Western,Rice 5kg,Groceries,7,10500,840
+ORD21817,Kasun,Northern,Coconut Oil,Groceries,2,1800,162
+ORD21818,Chamari,Eastern,Headphones,Electronics,6,72000,10800
+ORD21819,Amal,Western,Notebook,Stationery,3,1050,315
+ORD21820,Kasun,Western,Smartphone,Electronics,5,450000,54000
+ORD21821,Sunil,Northern,Headphones,Electronics,6,72000,10800
+ORD21822,Saman,Central,Jeans,Clothing,4,26000,5720
+ORD21823,Chamari,Western,Headphones,Electronics,2,24000,3600
+ORD21824,Chamari,Northern,Headphones,Electronics,1,12000,1800
+ORD21825,Nadeesha,Western,Laptop,Electronics,1,150000,18000
+ORD21826,Sunil,Western,Backpack,Stationery,10,55000,14300
+ORD21827,Ruwan,Northern,Backpack,Stationery,8,44000,11440
+ORD21828,Sunil,Central,Headphones,Electronics,5,60000,9000
+ORD21829,Saman,Northern,T-Shirt,Clothing,4,10000,2500
+ORD21830,Sunil,Eastern,Backpack,Stationery,1,5500,1430
+ORD21831,Chamari,Central,Backpack,Stationery,8,44000,11440
+ORD21832,Chamari,Western,Pen Box,Stationery,5,2250,720
+ORD21833,Kasun,Northern,Laptop,Electronics,9,1350000,162000
+ORD21834,Amal,Central,Smartphone,Electronics,9,810000,97200
+ORD21835,Nimal,Eastern,Coconut Oil,Groceries,9,8100,729
+ORD21836,Saman,Central,Jeans,Clothing,4,26000,5720
+ORD21837,Ruwan,Western,Rice 5kg,Groceries,2,3000,240
+ORD21838,Sunil,Northern,Jeans,Clothing,3,19500,4290
+ORD21839,Sunil,Western,Laptop,Electronics,6,900000,108000
+ORD21840,Ruwan,Central,T-Shirt,Clothing,5,12500,3125
+ORD21841,Kasun,Eastern,Jeans,Clothing,1,6500,1430
+ORD21842,Nimal,Western,Sarong,Clothing,3,9600,2688
+ORD21843,Sunil,Western,Jeans,Clothing,9,58500,12870
+ORD21844,Nimal,Western,Rice 5kg,Groceries,8,12000,960
+ORD21845,Chamari,Eastern,Coconut Oil,Groceries,7,6300,567
+ORD21846,Amal,Southern,Rice 5kg,Groceries,2,3000,240
+ORD21847,Kasun,Central,Smartphone,Electronics,4,360000,43200
+ORD21848,Dilani,Central,T-Shirt,Clothing,4,10000,2500
+ORD21849,Nimal,Northern,Notebook,Stationery,8,2800,840
+ORD21850,Kamal,Northern,Headphones,Electronics,4,48000,7200
+ORD21851,Chamari,Northern,Headphones,Electronics,7,84000,12600
+ORD21852,Kasun,Central,Jeans,Clothing,4,26000,5720
+ORD21853,Kasun,Southern,Rice 5kg,Groceries,6,9000,720
+ORD21854,Sunil,Western,Backpack,Stationery,10,55000,14300
+ORD21855,Kamal,Southern,Headphones,Electronics,2,24000,3600
+ORD21856,Nadeesha,Northern,T-Shirt,Clothing,3,7500,1875
+ORD21857,Kasun,Central,Tea Packet,Groceries,10,6500,650
+ORD21858,Sunil,Eastern,Headphones,Electronics,10,120000,18000
+ORD21859,Saman,Central,Smartphone,Electronics,7,630000,75600
+ORD21860,Saman,Northern,Rice 5kg,Groceries,10,15000,1200
+ORD21861,Nadeesha,Northern,Tea Packet,Groceries,1,650,65
+ORD21862,Dilani,Central,Rice 5kg,Groceries,6,9000,720
+ORD21863,Dilani,Eastern,Rice 5kg,Groceries,10,15000,1200
+ORD21864,Sunil,Eastern,Laptop,Electronics,7,1050000,126000
+ORD21865,Kamal,Western,Jeans,Clothing,9,58500,12870
+ORD21866,Kamal,Northern,Sarong,Clothing,7,22400,6272
+ORD21867,Nadeesha,Western,Jeans,Clothing,8,52000,11440
+ORD21868,Amal,Western,Sarong,Clothing,1,3200,896
+ORD21869,Dilani,Central,Headphones,Electronics,6,72000,10800
+ORD21870,Ruwan,Central,Pen Box,Stationery,2,900,288
+ORD21871,Kamal,Northern,Pen Box,Stationery,5,2250,720
+ORD21872,Sunil,Northern,Notebook,Stationery,10,3500,1050
+ORD21873,Kamal,Northern,Jeans,Clothing,3,19500,4290
+ORD21874,Dilani,Central,Coconut Oil,Groceries,8,7200,648
+ORD21875,Kamal,Western,T-Shirt,Clothing,6,15000,3750
+ORD21876,Saman,Western,Tea Packet,Groceries,7,4550,455
+ORD21877,Ruwan,Eastern,Sarong,Clothing,10,32000,8960
+ORD21878,Amal,Western,Notebook,Stationery,6,2100,630
+ORD21879,Kamal,Eastern,Pen Box,Stationery,6,2700,864
+ORD21880,Kamal,Western,T-Shirt,Clothing,6,15000,3750
+ORD21881,Nadeesha,Eastern,Laptop,Electronics,6,900000,108000
+ORD21882,Kasun,Central,Pen Box,Stationery,9,4050,1296
+ORD21883,Nimal,Eastern,Backpack,Stationery,4,22000,5720
+ORD21884,Sunil,Southern,Rice 5kg,Groceries,9,13500,1080
+ORD21885,Nimal,Northern,Backpack,Stationery,10,55000,14300
+ORD21886,Amal,Central,Coconut Oil,Groceries,6,5400,486
+ORD21887,Ruwan,Eastern,Pen Box,Stationery,7,3150,1008
+ORD21888,Ruwan,Western,Smartphone,Electronics,6,540000,64800
+ORD21889,Kasun,Northern,Jeans,Clothing,9,58500,12870
+ORD21890,Saman,Western,Jeans,Clothing,9,58500,12870
+ORD21891,Saman,Southern,Jeans,Clothing,10,65000,14300
+ORD21892,Kasun,Western,Rice 5kg,Groceries,8,12000,960
+ORD21893,Nimal,Western,T-Shirt,Clothing,3,7500,1875
+ORD21894,Ruwan,Western,Smartphone,Electronics,3,270000,32400
+ORD21895,Ruwan,Western,Backpack,Stationery,3,16500,4290
+ORD21896,Nadeesha,Central,Rice 5kg,Groceries,9,13500,1080
+ORD21897,Kamal,Southern,T-Shirt,Clothing,9,22500,5625
+ORD21898,Sunil,Northern,Coconut Oil,Groceries,7,6300,567
+ORD21899,Nadeesha,Western,Tea Packet,Groceries,4,2600,260
+ORD21900,Nimal,Western,Rice 5kg,Groceries,9,13500,1080
+ORD21901,Kasun,Northern,Notebook,Stationery,6,2100,630
+ORD21902,Kasun,Northern,Notebook,Stationery,9,3150,945
+ORD21903,Saman,Northern,Jeans,Clothing,5,32500,7150
+ORD21904,Chamari,Central,Tea Packet,Groceries,3,1950,195
+ORD21905,Ruwan,Central,Jeans,Clothing,6,39000,8580
+ORD21906,Ruwan,Western,Headphones,Electronics,6,72000,10800
+ORD21907,Ruwan,Northern,Headphones,Electronics,10,120000,18000
+ORD21908,Sunil,Eastern,Tea Packet,Groceries,3,1950,195
+ORD21909,Sunil,Central,Headphones,Electronics,4,48000,7200
+ORD21910,Nimal,Western,Coconut Oil,Groceries,10,9000,810
+ORD21911,Sunil,Northern,Tea Packet,Groceries,6,3900,390
+ORD21912,Sunil,Central,Sarong,Clothing,1,3200,896
+ORD21913,Kasun,Southern,Headphones,Electronics,6,72000,10800
+ORD21914,Nadeesha,Eastern,Headphones,Electronics,9,108000,16200
+ORD21915,Ruwan,Western,Laptop,Electronics,7,1050000,126000
+ORD21916,Nadeesha,Central,Jeans,Clothing,6,39000,8580
+ORD21917,Sunil,Western,Backpack,Stationery,9,49500,12870
+ORD21918,Saman,Southern,Pen Box,Stationery,5,2250,720
+ORD21919,Nadeesha,Southern,Notebook,Stationery,3,1050,315
+ORD21920,Chamari,Northern,Coconut Oil,Groceries,2,1800,162
+ORD21921,Nadeesha,Western,Headphones,Electronics,9,108000,16200
+ORD21922,Nimal,Southern,Laptop,Electronics,7,1050000,126000
+ORD21923,Chamari,Central,Jeans,Clothing,6,39000,8580
+ORD21924,Nimal,Southern,Laptop,Electronics,10,1500000,180000
+ORD21925,Amal,Eastern,Sarong,Clothing,4,12800,3584
+ORD21926,Ruwan,Central,Laptop,Electronics,2,300000,36000
+ORD21927,Saman,Northern,Pen Box,Stationery,2,900,288
+ORD21928,Saman,Northern,Rice 5kg,Groceries,8,12000,960
+ORD21929,Kasun,Eastern,Notebook,Stationery,9,3150,945
+ORD21930,Kamal,Southern,T-Shirt,Clothing,3,7500,1875
+ORD21931,Dilani,Southern,T-Shirt,Clothing,6,15000,3750
+ORD21932,Kamal,Southern,Coconut Oil,Groceries,6,5400,486
+ORD21933,Ruwan,Northern,Sarong,Clothing,2,6400,1792
+ORD21934,Amal,Northern,Backpack,Stationery,7,38500,10010
+ORD21935,Nadeesha,Southern,Headphones,Electronics,7,84000,12600
+ORD21936,Dilani,Central,Notebook,Stationery,10,3500,1050
+ORD21937,Nimal,Central,Rice 5kg,Groceries,5,7500,600
+ORD21938,Nadeesha,Eastern,Coconut Oil,Groceries,2,1800,162
+ORD21939,Chamari,Northern,Smartphone,Electronics,1,90000,10800
+ORD21940,Dilani,Southern,T-Shirt,Clothing,3,7500,1875
+ORD21941,Saman,Northern,Backpack,Stationery,10,55000,14300
+ORD21942,Sunil,Central,Headphones,Electronics,7,84000,12600
+ORD21943,Ruwan,Eastern,Jeans,Clothing,1,6500,1430
+ORD21944,Ruwan,Eastern,Tea Packet,Groceries,8,5200,520
+ORD21945,Saman,Northern,Rice 5kg,Groceries,1,1500,120
+ORD21946,Kamal,Central,Tea Packet,Groceries,5,3250,325
+ORD21947,Nadeesha,Western,Pen Box,Stationery,5,2250,720
+ORD21948,Dilani,Central,Jeans,Clothing,4,26000,5720
+ORD21949,Kamal,Western,Tea Packet,Groceries,8,5200,520
+ORD21950,Nimal,Eastern,Backpack,Stationery,6,33000,8580
+ORD21951,Chamari,Northern,Notebook,Stationery,7,2450,735
+ORD21952,Ruwan,Northern,Backpack,Stationery,2,11000,2860
+ORD21953,Kasun,Eastern,Backpack,Stationery,10,55000,14300
+ORD21954,Kamal,Southern,Headphones,Electronics,10,120000,18000
+ORD21955,Kamal,Central,Coconut Oil,Groceries,8,7200,648
+ORD21956,Sunil,Southern,Headphones,Electronics,1,12000,1800
+ORD21957,Ruwan,Southern,T-Shirt,Clothing,6,15000,3750
+ORD21958,Kamal,Southern,Tea Packet,Groceries,9,5850,585
+ORD21959,Nimal,Eastern,Rice 5kg,Groceries,3,4500,360
+ORD21960,Nimal,Eastern,Headphones,Electronics,9,108000,16200
+ORD21961,Kasun,Southern,Pen Box,Stationery,5,2250,720
+ORD21962,Ruwan,Southern,Smartphone,Electronics,9,810000,97200
+ORD21963,Chamari,Southern,Headphones,Electronics,1,12000,1800
+ORD21964,Sunil,Eastern,Tea Packet,Groceries,6,3900,390
+ORD21965,Nadeesha,Northern,Coconut Oil,Groceries,3,2700,243
+ORD21966,Nimal,Central,Headphones,Electronics,9,108000,16200
+ORD21967,Amal,Central,Sarong,Clothing,10,32000,8960
+ORD21968,Saman,Eastern,Backpack,Stationery,9,49500,12870
+ORD21969,Nimal,Northern,Jeans,Clothing,2,13000,2860
+ORD21970,Nimal,Central,Laptop,Electronics,8,1200000,144000
+ORD21971,Kasun,Southern,Backpack,Stationery,6,33000,8580
+ORD21972,Sunil,Northern,Notebook,Stationery,9,3150,945
+ORD21973,Kasun,Central,Backpack,Stationery,5,27500,7150
+ORD21974,Kamal,Western,Rice 5kg,Groceries,3,4500,360
+ORD21975,Sunil,Central,Tea Packet,Groceries,3,1950,195
+ORD21976,Amal,Central,Smartphone,Electronics,7,630000,75600
+ORD21977,Nimal,Western,Laptop,Electronics,8,1200000,144000
+ORD21978,Dilani,Western,Rice 5kg,Groceries,2,3000,240
+ORD21979,Kamal,Eastern,Notebook,Stationery,1,350,105
+ORD21980,Nadeesha,Western,Tea Packet,Groceries,1,650,65
+ORD21981,Nimal,Southern,Pen Box,Stationery,1,450,144
+ORD21982,Nimal,Western,Notebook,Stationery,4,1400,420
+ORD21983,Chamari,Central,Headphones,Electronics,6,72000,10800
+ORD21984,Kamal,Western,Headphones,Electronics,5,60000,9000
+ORD21985,Chamari,Southern,Coconut Oil,Groceries,3,2700,243
+ORD21986,Saman,Eastern,Rice 5kg,Groceries,9,13500,1080
+ORD21987,Chamari,Western,Smartphone,Electronics,10,900000,108000
+ORD21988,Kamal,Eastern,Rice 5kg,Groceries,4,6000,480
+ORD21989,Ruwan,Central,Sarong,Clothing,1,3200,896
+ORD21990,Nimal,Central,Sarong,Clothing,8,25600,7168
+ORD21991,Kasun,Eastern,Headphones,Electronics,8,96000,14400
+ORD21992,Nimal,Central,Coconut Oil,Groceries,7,6300,567
+ORD21993,Dilani,Central,Sarong,Clothing,4,12800,3584
+ORD21994,Dilani,Western,Coconut Oil,Groceries,2,1800,162
+ORD21995,Nadeesha,Western,Sarong,Clothing,3,9600,2688
+ORD21996,Nadeesha,Southern,Backpack,Stationery,5,27500,7150
+ORD21997,Saman,Western,Smartphone,Electronics,6,540000,64800
+ORD21998,Nadeesha,Western,T-Shirt,Clothing,5,12500,3125
+ORD21999,Nadeesha,Eastern,Backpack,Stationery,5,27500,7150
+ORD22000,Nadeesha,Central,Sarong,Clothing,7,22400,6272
