@@ -10,7 +10,7 @@ OUTPUT_FILE = "sales_records.csv"
 SALESPEOPLE = ["Kamal", "Nimal", "Sunil", "Amal", "Ruwan", "Kasun", "Dilani", "Nadeesha", "Saman", "Chamari"]
 REGIONS = ["Western", "Central", "Southern", "Northern", "Eastern"]
 
-# [product, category, unit price, profit percentage]
+
 PRODUCTS = [
     ["Laptop", "Electronics", 150000, 12],
     ["Smartphone", "Electronics", 90000, 12],
