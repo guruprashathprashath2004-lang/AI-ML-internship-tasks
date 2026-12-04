@@ -45,6 +45,18 @@ def show_profit_by_salesperson(df):
     print_group_table("PROFIT BY SALESPERSON", "Salesperson", profit)
 
 
+def show_top_salesperson(df):
+    revenue = df.groupby("Salesperson")["Revenue"].sum()
+    profit = df.groupby("Salesperson")["Profit"].sum()
+
+    top_revenue = revenue.idxmax()
+    top_profit = profit.idxmax()
+
+    print("\n|==== TOP SALESPERSON ====|\n")
+    print(f"By revenue : {top_revenue}  (Revenue {revenue[top_revenue]:,}, Profit {profit[top_revenue]:,})")
+    print(f"By profit  : {top_profit}  (Revenue {revenue[top_profit]:,}, Profit {profit[top_profit]:,})")
+
+
 def main():
     df = load_data(DATA_FILE)
     if df is None:
@@ -53,6 +65,7 @@ def main():
     show_revenue_by_region(df)
     show_revenue_by_category(df)
     show_profit_by_salesperson(df)
+    show_top_salesperson(df)
 
 
 main()
