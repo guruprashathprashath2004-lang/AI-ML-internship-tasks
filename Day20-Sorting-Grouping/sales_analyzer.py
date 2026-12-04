@@ -84,6 +84,20 @@ def show_best_category(df):
     print(f"\nHighest revenue category: {best_revenue}  ({revenue[best_revenue]:,})")
 
 
+def rank_regions_by_profit(df):
+    profit = df.groupby("Region")["Profit"].sum()
+    profit = profit.sort_values(ascending=False)
+
+    print("\n|==== REGIONS RANKED BY TOTAL PROFIT ====|\n")
+    print(f"{'Rank':<6}{'Region':<14}{'Total Profit':>16}")
+    print("-" * 36)
+
+    rank = 1
+    for region in profit.index:
+        print(f"{rank:<6}{region:<14}{profit[region]:>16,}")
+        rank = rank + 1
+
+
 def main():
     df = load_data(DATA_FILE)
     if df is None:
@@ -95,6 +109,7 @@ def main():
     show_top_salesperson(df)
     show_best_region(df)
     show_best_category(df)
+    rank_regions_by_profit(df)
 
 
 main()
