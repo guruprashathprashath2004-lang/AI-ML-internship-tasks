@@ -63,6 +63,13 @@ def final_summary(df, region_rep, product_rep):
     print(f"Average Order Value : {df['Revenue'].mean():,.2f}")
 
 
+def export_reports(region_rep, product_rep, category_rep):
+    region_rep.to_csv("regional_report.csv")
+    product_rep.to_csv("product_report.csv")
+    category_rep.to_csv("category_report.csv")
+    print("\nReports saved: regional_report.csv, product_report.csv, category_report.csv")
+
+
 def main():
     df = load_csv_file(DATA_FILE)
     if df is None:
@@ -71,6 +78,7 @@ def main():
     product_rep = product_report(df)
     category_rep = category_report(df)
     final_summary(df, region_rep, product_rep)
+    export_reports(region_rep, product_rep, category_rep)
     
 
 main()
