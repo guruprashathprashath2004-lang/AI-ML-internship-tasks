@@ -26,11 +26,37 @@ def regional_report(df):
     return report
 
 
+def product_report(df):
+    report = df.groupby("Product").agg(
+        Total_Quantity=("Quantity", "sum"),
+        Revenue=("Revenue", "sum"),
+        Average_Order_Value=("Revenue", "mean"),
+    ).round(2)
+
+    print("\n|==== PRODUCT REPORT ====|\n")
+    print(report)
+    return report
+
+
+def category_report(df):
+    report = df.groupby("Category").agg(
+        Number_of_Orders=("Order_ID", "count"),
+        Revenue=("Revenue", "sum"),
+        Average_Order_Value=("Revenue", "mean"),
+    ).round(2)
+
+    print("\n|==== CATEGORY REPORT ====|\n")
+    print(report)
+    return report
+
+
 def main():
     df = load_csv_file(DATA_FILE)
     if df is None:
         return
     region_rep = regional_report(df)
+    product_rep = product_report(df)
+    category_rep = category_report(df)
 
 
 main()
