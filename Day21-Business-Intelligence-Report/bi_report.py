@@ -50,6 +50,19 @@ def category_report(df):
     return report
 
 
+def final_summary(df, region_rep, product_rep):
+    top_region = region_rep["Total_Revenue"].idxmax()
+    top_product = product_rep["Revenue"].idxmax()
+
+    print("\n" + "=" * 40)
+    print("   BUSINESS INTELLIGENCE REPORT")
+    print("=" * 40)
+    print(f"Top Region          : {top_region}")
+    print(f"Top Product         : {top_product}")
+    print(f"Total Revenue       : {df['Revenue'].sum():,}")
+    print(f"Average Order Value : {df['Revenue'].mean():,.2f}")
+
+
 def main():
     df = load_csv_file(DATA_FILE)
     if df is None:
@@ -57,6 +70,7 @@ def main():
     region_rep = regional_report(df)
     product_rep = product_report(df)
     category_rep = category_report(df)
-
+    final_summary(df, region_rep, product_rep)
+    
 
 main()
