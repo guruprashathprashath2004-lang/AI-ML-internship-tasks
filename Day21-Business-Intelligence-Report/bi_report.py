@@ -14,11 +14,23 @@ def load_csv_file(filename):
     return df
 
 
+def regional_report(df):
+    report = df.groupby("City").agg(
+        Total_Revenue=("Revenue", "sum"),
+        Average_Revenue=("Revenue", "mean"),
+        Orders=("Order_ID", "count"),
+    ).round(2)
+
+    print("\n|==== REGIONAL REPORT (BY CITY) ====|\n")
+    print(report)
+    return report
+
+
 def main():
     df = load_csv_file(DATA_FILE)
     if df is None:
         return
-    print(df.head())
+    region_rep = regional_report(df)
 
 
 main()
