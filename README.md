@@ -200,3 +200,13 @@ Sales Performance Analyzer using Pandas groupby and sort_values (2000 sales reco
 **Features:** Revenue by region, revenue by category, profit by salesperson,
 top salesperson, best-performing region, best-selling category,
 bonus: regions ranked by total profit
+
+## Day 21: GroupBy and Aggregation
+Business Intelligence Report Generator using Pandas groupby and agg on sales_data.csv (100 orders).
+
+**Run:** `python Day21-Business-Intelligence-Report/bi_report.py`
+**Requires:** `pip install pandas`
+
+**Features:** Regional (city), product and category reports with multiple aggregations,
+final summary, bonus: every report exported as CSV
+**Note:** Dataset has no Salesperson or Profit columns, so those reports are not included.
