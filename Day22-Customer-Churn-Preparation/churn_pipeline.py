@@ -82,6 +82,22 @@ def convert_churn(df):
     return df
 
 
+def show_filters(df):
+    print("\n|==== FILTER ANALYSIS ====|\n")
+
+    high_value = df[df["Total_Charges"] > HIGH_VALUE_TOTAL]
+    many_calls = df[df["Support_Calls"] > MANY_CALLS]
+    high_monthly = df[df["Monthly_Charges"] > HIGH_CHARGE]
+    churned = df[df["Churn"] == 1]
+    stayed = df[df["Churn"] == 0]
+
+    print(f"High-value customers (total > {HIGH_VALUE_TOTAL}) : {len(high_value)}")
+    print(f"Many support calls (> {MANY_CALLS})            : {len(many_calls)}")
+    print(f"High monthly charges (> {HIGH_CHARGE})         : {len(high_monthly)}")
+    print(f"Churned customers                        : {len(churned)}")
+    print(f"Stayed customers                         : {len(stayed)}")
+
+
 def main():
     raw = load_data(RAW_FILE)
     if raw is None:
@@ -98,6 +114,8 @@ def main():
     df.to_csv(CLEAN_FILE, index=False)
     print(f"\nSaved {CLEAN_FILE}: {df.shape}")
     print("Missing values after cleaning:", df.isna().sum().sum())
+
+    show_filters(df)
 
 
 main()
