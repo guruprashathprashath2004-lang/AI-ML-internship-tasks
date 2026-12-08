@@ -19,77 +19,77 @@ def load_data(filename):
     if not os.path.exists(filename):
         print(f"File '{filename}' not found. Run create_raw_data.py first.")
         return None
-    df = pd.read_csv(filename)
-    print(f"Loaded '{filename}': {len(df)} rows, {len(df.columns)} columns")
-    return df
+    dataset = pd.read_csv(filename)
+    print(f"Loaded '{filename}': {len(dataset)} rows, {len(dataset.columns)} columns")
+    return dataset
 
 
-def inspect_data(df):
+def inspect_data(dataset):
     print("\n|==== DATA INSPECTION ====|\n")
-    print("Shape   :", df.shape)
-    print("Columns :", df.columns.tolist())
+    print("Shape   :", dataset.shape)
+    print("Columns :", dataset.columns.tolist())
     print("\nData types:")
-    print(df.dtypes)
+    print(dataset.dtypes)
 
-    missing = df.isna().sum()
+    missing = dataset.isna().sum()
     print("\nMissing values:")
     print(missing)
     print("Total missing:", missing.sum())
 
-    print("\nDuplicate customers:", df.duplicated(subset=["Customer_ID"]).sum())
+    print("\nDuplicate customers:", dataset.duplicated(subset=["Customer_ID"]).sum())
     print("\nStatistical summary:")
-    print(df.describe().round(2).to_string())
+    print(dataset.describe().round(2).to_string())
 
     return int(missing.sum())
 
 
-def remove_duplicates(df):
-    return df.drop_duplicates(subset=["Customer_ID"]).copy()
+def remove_duplicates(dataset):
+    return dataset.drop_duplicates(subset=["Customer_ID"]).copy()
 
 
-def clean_text(df):
-    df = df.copy()
+def clean_text(dataset):
+    dataset = dataset.copy()
     for column in TEXT_COLUMNS + ["Churn"]:
-        df[column] = df[column].str.strip().str.title()   
-    return df
+        dataset[column] = dataset[column].str.strip().str.title()   
+    return dataset
 
 
-def fix_invalid_values(df):
-    df = df.copy()
-    df["Total_Charges"] = pd.to_numeric(df["Total_Charges"], errors="coerce")
+def fix_invalid_values(dataset):
+    dataset = dataset.copy()
+    dataset["Total_Charges"] = pd.to_numeric(dataset["Total_Charges"], errors="coerce")
 
-    df.loc[(df["Age"] < 18) | (df["Age"] > 100), "Age"] = np.nan
-    df.loc[df["Monthly_Charges"] <= 0, "Monthly_Charges"] = np.nan
-    df.loc[df["Total_Charges"] <= 0, "Total_Charges"] = np.nan
-    return df
+    dataset.loc[(dataset["Age"] < 18) | (dataset["Age"] > 100), "Age"] = np.nan
+    dataset.loc[dataset["Monthly_Charges"] <= 0, "Monthly_Charges"] = np.nan
+    dataset.loc[dataset["Total_Charges"] <= 0, "Total_Charges"] = np.nan
+    return dataset
 
 
-def fill_missing_values(df):
-    df = df.copy()
-    df = df.dropna(subset=["Churn"])                
+def fill_missing_values(dataset):
+    dataset = dataset.copy()
+    dataset = dataset.dropna(subset=["Churn"])                
 
     for column in NUMBER_COLUMNS:
-        df[column] = df[column].fillna(df[column].median())
+        dataset[column] = dataset[column].fillna(dataset[column].median())
 
     for column in TEXT_COLUMNS:
-        df[column] = df[column].fillna(df[column].mode()[0])
-    return df
+        dataset[column] = dataset[column].fillna(dataset[column].mode()[0])
+    return dataset
 
 
-def convert_churn(df):
-    df = df.copy()
-    df["Churn"] = df["Churn"].map({"Yes": 1, "No": 0})
-    return df
+def convert_churn(dataset):
+    dataset = dataset.copy()
+    dataset["Churn"] = dataset["Churn"].map({"Yes": 1, "No": 0})
+    return dataset
 
 
-def show_filters(df):
+def show_filters(dataset):
     print("\n|==== FILTER ANALYSIS ====|\n")
 
-    high_value = df[df["Total_Charges"] > HIGH_VALUE_TOTAL]
-    many_calls = df[df["Support_Calls"] > MANY_CALLS]
-    high_monthly = df[df["Monthly_Charges"] > HIGH_CHARGE]
-    churned = df[df["Churn"] == 1]
-    stayed = df[df["Churn"] == 0]
+    high_value = dataset[dataset["Total_Charges"] > HIGH_VALUE_TOTAL]
+    many_calls = dataset[dataset["Support_Calls"] > MANY_CALLS]
+    high_monthly = dataset[dataset["Monthly_Charges"] > HIGH_CHARGE]
+    churned = dataset[dataset["Churn"] == 1]
+    stayed = dataset[dataset["Churn"] == 0]
 
     print(f"High-value customers (total > {HIGH_VALUE_TOTAL}) : {len(high_value)}")
     print(f"Many support calls (> {MANY_CALLS})            : {len(many_calls)}")
@@ -98,26 +98,60 @@ def show_filters(df):
     print(f"Stayed customers                         : {len(stayed)}")
 
 
-def show_groups(df):
+def show_groups(dataset):
     print("\n|==== GROUP ANALYSIS ====|\n")
 
-    by_contract = (df.groupby("Contract_Type")["Churn"].mean() * 100).round(1)
+    by_contract = (dataset.groupby("Contract_Type")["Churn"].mean() * 100).round(1)
     print("Churn rate % by contract type:")
     print(by_contract)
 
-    by_city = (df.groupby("City")["Churn"].mean() * 100).round(1)
+    by_city = (dataset.groupby("City")["Churn"].mean() * 100).round(1)
     print("\nChurn rate % by city:")
     print(by_city)
 
     # Customer type: Tenure vechu New / Loyal (un assumption)
-    customer_type = np.where(df["Tenure"] < 12, "New", "Loyal")
+    customer_type = np.where(dataset["Tenure"] < 12, "New", "Loyal")
     print("\nAverage monthly charges by customer type:")
-    print(df.groupby(customer_type)["Monthly_Charges"].mean().round(2))
+    print(dataset.groupby(customer_type)["Monthly_Charges"].mean().round(2))
 
     print("\nAverage support calls by churn status (0 = stayed, 1 = churned):")
-    print(df.groupby("Churn")["Support_Calls"].mean().round(2))
+    print(dataset.groupby("Churn")["Support_Calls"].mean().round(2))
 
     return by_contract
+
+
+def prepare_ml_dataset(dataset):
+    X = dataset.drop(columns=["Customer_ID", "Churn"])    
+    y = dataset["Churn"]                               
+
+    X = pd.get_dummies(X, drop_first=True, dtype=int) 
+
+    ml_ready = X.copy()
+    ml_ready["Churn"] = y
+    ml_ready.to_csv(ML_FILE, index=False)
+
+    print("\n|==== ML DATASET ====|\n")
+    print("X (features) shape :", X.shape)
+    print("y (target) shape   :", y.shape)
+    print("Saved", ML_FILE)
+    return X, y
+
+
+def prepare_ml_dataset(dataset):
+    X = dataset.drop(columns=["Customer_ID", "Churn"])    
+    y = dataset["Churn"]                                  
+
+    X = pd.get_dummies(X, drop_first=True, dtype=int) 
+
+    ml_ready = X.copy()
+    ml_ready["Churn"] = y
+    ml_ready.to_csv(ML_FILE, index=False)
+
+    print("\n|==== ML DATASET ====|\n")
+    print("X (features) shape :", X.shape)
+    print("y (target) shape   :", y.shape)
+    print("Saved", ML_FILE)
+    return X, y
 
 
 def main():
@@ -127,18 +161,19 @@ def main():
 
     inspect_data(raw)
 
-    df = remove_duplicates(raw)
-    df = clean_text(df)
-    df = fix_invalid_values(df)
-    df = fill_missing_values(df)
-    df = convert_churn(df)
+    dataset = remove_duplicates(raw)
+    dataset = clean_text(dataset)
+    dataset = fix_invalid_values(dataset)
+    dataset = fill_missing_values(dataset)
+    dataset = convert_churn(dataset)
 
-    df.to_csv(CLEAN_FILE, index=False)
-    print(f"\nSaved {CLEAN_FILE}: {df.shape}")
-    print("Missing values after cleaning:", df.isna().sum().sum())
+    dataset.to_csv(CLEAN_FILE, index=False)
+    print(f"\nSaved {CLEAN_FILE}: {dataset.shape}")
+    print("Missing values after cleaning:", dataset.isna().sum().sum())
 
-    show_filters(df)
-    by_contract = show_groups(df)
-    
+    show_filters(dataset)
+    by_contract = show_groups(dataset)
+    X, y = prepare_ml_dataset(dataset)
+
 
 main()
