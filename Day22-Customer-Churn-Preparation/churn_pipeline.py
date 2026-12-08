@@ -43,6 +43,17 @@ def inspect_data(df):
     return int(missing.sum())
 
 
+def remove_duplicates(df):
+    return df.drop_duplicates(subset=["Customer_ID"]).copy()
+
+
+def clean_text(df):
+    df = df.copy()
+    for column in TEXT_COLUMNS + ["Churn"]:
+        df[column] = df[column].str.strip().str.title()   
+    return df
+
+
 def main():
     raw = load_data(RAW_FILE)
     if raw is None:
