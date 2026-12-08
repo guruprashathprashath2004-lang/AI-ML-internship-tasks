@@ -82,5 +82,4 @@ def main():
     export_reports(region_rep, product_rep, category_rep)
 
 
-if __name__ == "__main__":
-    main()
+main()

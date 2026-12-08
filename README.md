@@ -210,3 +210,13 @@ Business Intelligence Report Generator using Pandas groupby and agg on sales_dat
 **Features:** Regional (city), product and category reports with multiple aggregations,
 final summary, bonus: every report exported as CSV
 **Note:** Dataset has no Salesperson or Profit columns, so those reports are not included.
+
+## Day 22: Complete Pandas AI/ML Project
+Customer Churn Dataset Preparation System using Pandas (5,000+ customers).
+
+**Run:** `python create_raw_data.py` then `python churn_pipeline.py` (inside Day22-Customer-Churn-Preparation)
+**Requires:** `pip install pandas numpy`
+
+**Pipeline:** raw_customer_data.csv -> load, inspect, clean (duplicates, missing values,
+invalid ages and charges, inconsistent text) -> filter -> group -> X and y ->
+clean_customer_data.csv -> ml_ready_customer_data.csv -> final report
