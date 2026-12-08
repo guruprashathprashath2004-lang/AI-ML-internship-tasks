@@ -153,27 +153,40 @@ def prepare_ml_dataset(dataset):
     print("Saved", ML_FILE)
     return X, y
 
+def final_report(raw, df, removed, missing_before, by_contract):
+    print("\n" + "=" * 45)
+    print("   CUSTOMER CHURN DATA PREPARATION REPORT")
+    print("=" * 45)
+    print(f"Total Customers         : {len(raw)}")
+    print(f"Clean Customers         : {len(df)}")
+    print(f"Removed Duplicates      : {removed}")
+    print(f"Missing Values Before   : {missing_before}")
+    print(f"Missing Values After    : {df.isna().sum().sum()}")
+    print(f"Churned Customers       : {df['Churn'].sum()}")
+    print(f"Churn Rate              : {df['Churn'].mean() * 100:.2f}%")
+    print(f"Average Monthly Charges : {df['Monthly_Charges'].mean():.2f}")
+    print(f"Highest Churn Segment   : {by_contract.idxmax()} ({by_contract.max()}%)")
+
 
 def main():
     raw = load_data(RAW_FILE)
     if raw is None:
         return
 
-    inspect_data(raw)
+    missing_before = inspect_data(raw)
 
-    dataset = remove_duplicates(raw)
-    dataset = clean_text(dataset)
-    dataset = fix_invalid_values(dataset)
-    dataset = fill_missing_values(dataset)
-    dataset = convert_churn(dataset)
+    df = remove_duplicates(raw)
+    removed = len(raw) - len(df)
+    df = clean_text(df)
+    df = fix_invalid_values(df)
+    df = fill_missing_values(df)
+    df = convert_churn(df)
+    df.to_csv(CLEAN_FILE, index=False)
 
-    dataset.to_csv(CLEAN_FILE, index=False)
-    print(f"\nSaved {CLEAN_FILE}: {dataset.shape}")
-    print("Missing values after cleaning:", dataset.isna().sum().sum())
-
-    show_filters(dataset)
-    by_contract = show_groups(dataset)
-    X, y = prepare_ml_dataset(dataset)
+    show_filters(df)
+    by_contract = show_groups(df)
+    prepare_ml_dataset(df)
+    final_report(raw, df, removed, missing_before, by_contract)
 
 
 main()
