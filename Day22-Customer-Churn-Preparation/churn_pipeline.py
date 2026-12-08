@@ -98,6 +98,28 @@ def show_filters(df):
     print(f"Stayed customers                         : {len(stayed)}")
 
 
+def show_groups(df):
+    print("\n|==== GROUP ANALYSIS ====|\n")
+
+    by_contract = (df.groupby("Contract_Type")["Churn"].mean() * 100).round(1)
+    print("Churn rate % by contract type:")
+    print(by_contract)
+
+    by_city = (df.groupby("City")["Churn"].mean() * 100).round(1)
+    print("\nChurn rate % by city:")
+    print(by_city)
+
+    # Customer type: Tenure vechu New / Loyal (un assumption)
+    customer_type = np.where(df["Tenure"] < 12, "New", "Loyal")
+    print("\nAverage monthly charges by customer type:")
+    print(df.groupby(customer_type)["Monthly_Charges"].mean().round(2))
+
+    print("\nAverage support calls by churn status (0 = stayed, 1 = churned):")
+    print(df.groupby("Churn")["Support_Calls"].mean().round(2))
+
+    return by_contract
+
+
 def main():
     raw = load_data(RAW_FILE)
     if raw is None:
@@ -116,6 +138,7 @@ def main():
     print("Missing values after cleaning:", df.isna().sum().sum())
 
     show_filters(df)
-
+    by_contract = show_groups(df)
+    
 
 main()
