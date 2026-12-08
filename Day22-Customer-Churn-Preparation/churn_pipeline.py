@@ -1,0 +1,53 @@
+import os
+import numpy as np
+import pandas as pd
+
+RAW_FILE = "raw_customer_file.csv"
+CLEAN_FILE = "clean_customer_data.csv"
+ML_FILE = "ml_ready_customer_data.csv"
+
+TEXT_COLUMNS = ["Gender", "City", "Contract_Type", "Payment_Method"]
+NUMBER_COLUMNS = ["Age", "Tenure", "Monthly_Charges", "Total_Charges",
+                  "Support_Calls", "Internet_Usage"]
+
+HIGH_CHARGE = 100       # high monthly charges
+MANY_CALLS = 5          # many support calls
+HIGH_VALUE_TOTAL = 5000 # high-value customer (total charges)
+
+
+def load_data(filename):
+    if not os.path.exists(filename):
+        print(f"File '{filename}' not found. Run create_raw_data.py first.")
+        return None
+    df = pd.read_csv(filename)
+    print(f"Loaded '{filename}': {len(df)} rows, {len(df.columns)} columns")
+    return df
+
+
+def inspect_data(df):
+    print("\n|==== DATA INSPECTION ====|\n")
+    print("Shape   :", df.shape)
+    print("Columns :", df.columns.tolist())
+    print("\nData types:")
+    print(df.dtypes)
+
+    missing = df.isna().sum()
+    print("\nMissing values:")
+    print(missing)
+    print("Total missing:", missing.sum())
+
+    print("\nDuplicate customers:", df.duplicated(subset=["Customer_ID"]).sum())
+    print("\nStatistical summary:")
+    print(df.describe().round(2).to_string())
+
+    return int(missing.sum())
+
+
+def main():
+    raw = load_data(RAW_FILE)
+    if raw is None:
+        return
+    inspect_data(raw)
+
+
+main()
