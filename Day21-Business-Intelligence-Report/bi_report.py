@@ -74,11 +74,13 @@ def main():
     df = load_csv_file(DATA_FILE)
     if df is None:
         return
+
     region_rep = regional_report(df)
     product_rep = product_report(df)
     category_rep = category_report(df)
     final_summary(df, region_rep, product_rep)
     export_reports(region_rep, product_rep, category_rep)
-    
 
-main()
+
+if __name__ == "__main__":
+    main()
