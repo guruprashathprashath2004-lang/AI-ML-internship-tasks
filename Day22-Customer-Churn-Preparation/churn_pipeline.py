@@ -7,18 +7,18 @@ CLEAN_FILE = "clean_customer_data.csv"
 ML_FILE = "ml_ready_customer_data.csv"
 
 TEXT_COLUMNS = ["Gender", "City", "Contract_Type", "Payment_Method"]
-NUMBER_COLUMNS = ["Age", "Tenure", "Monthly_Charges", "Total_Charges",
-                  "Support_Calls", "Internet_Usage"]
+NUMBER_COLUMNS = ["Age", "Tenure", "Monthly_Charges", "Total_Charges", "Support_Calls", "Internet_Usage"]
 
-HIGH_CHARGE = 100       # high monthly charges
-MANY_CALLS = 5          # many support calls
-HIGH_VALUE_TOTAL = 5000 # high-value customer (total charges)
+HIGH_CHARGE = 100
+MANY_CALLS = 5
+HIGH_VALUE_TOTAL = 5000
 
 
 def load_data(filename):
     if not os.path.exists(filename):
         print(f"File '{filename}' not found. Run create_raw_data.py first.")
         return None
+
     dataset = pd.read_csv(filename)
     print(f"Loaded '{filename}': {len(dataset)} rows, {len(dataset.columns)} columns")
     return dataset
@@ -26,59 +26,98 @@ def load_data(filename):
 
 def inspect_data(dataset):
     print("\n|==== DATA INSPECTION ====|\n")
-    print("Shape   :", dataset.shape)
-    print("Columns :", dataset.columns.tolist())
+    print("Shape:", dataset.shape)
+    print("Columns:", dataset.columns.tolist())
+
     print("\nData types:")
     print(dataset.dtypes)
 
     missing = dataset.isna().sum()
     print("\nMissing values:")
     print(missing)
-    print("Total missing:", missing.sum())
+    print("Total missing:", int(missing.sum()))
 
-    print("\nDuplicate customers:", dataset.duplicated(subset=["Customer_ID"]).sum())
+    if "Customer_ID" in dataset.columns:
+        duplicates = dataset.duplicated(subset=["Customer_ID"]).sum()
+    else:
+        duplicates = dataset.duplicated().sum()
+
+    print("\nDuplicate records:", int(duplicates))
     print("\nStatistical summary:")
-    print(dataset.describe().round(2).to_string())
+    print(dataset.describe(include="all").transpose())
 
     return int(missing.sum())
 
 
 def remove_duplicates(dataset):
-    return dataset.drop_duplicates(subset=["Customer_ID"]).copy()
+    if "Customer_ID" in dataset.columns:
+        return dataset.drop_duplicates(subset=["Customer_ID"]).copy()
+
+    return dataset.drop_duplicates().copy()
 
 
 def clean_text(dataset):
     dataset = dataset.copy()
+
     for column in TEXT_COLUMNS + ["Churn"]:
-        dataset[column] = dataset[column].str.strip().str.title()   
+        if column in dataset.columns:
+            dataset[column] = dataset[column].astype("string").str.strip().str.title()
+
     return dataset
 
 
 def fix_invalid_values(dataset):
     dataset = dataset.copy()
-    dataset["Total_Charges"] = pd.to_numeric(dataset["Total_Charges"], errors="coerce")
+
+    for column in NUMBER_COLUMNS:
+        if column in dataset.columns:
+            dataset[column] = pd.to_numeric(dataset[column], errors="coerce")
 
     dataset.loc[(dataset["Age"] < 18) | (dataset["Age"] > 100), "Age"] = np.nan
     dataset.loc[dataset["Monthly_Charges"] <= 0, "Monthly_Charges"] = np.nan
-    dataset.loc[dataset["Total_Charges"] <= 0, "Total_Charges"] = np.nan
+    dataset.loc[dataset["Total_Charges"] < 0, "Total_Charges"] = np.nan
+    dataset.loc[dataset["Tenure"] < 0, "Tenure"] = np.nan
+    dataset.loc[dataset["Support_Calls"] < 0, "Support_Calls"] = np.nan
+    dataset.loc[dataset["Internet_Usage"] < 0, "Internet_Usage"] = np.nan
+
     return dataset
 
 
 def fill_missing_values(dataset):
     dataset = dataset.copy()
-    dataset = dataset.dropna(subset=["Churn"])                
+    dataset = dataset.dropna(subset=["Churn"]).copy()
 
     for column in NUMBER_COLUMNS:
-        dataset[column] = dataset[column].fillna(dataset[column].median())
+        if column in dataset.columns:
+            median_value = dataset[column].median()
+
+            if pd.isna(median_value):
+                median_value = 0
+
+            dataset[column] = dataset[column].fillna(median_value)
 
     for column in TEXT_COLUMNS:
-        dataset[column] = dataset[column].fillna(dataset[column].mode()[0])
+        if column in dataset.columns:
+            modes = dataset[column].mode()
+
+            if modes.empty:
+                fill_value = "Unknown"
+            else:
+                fill_value = modes.iloc[0]
+
+            dataset[column] = dataset[column].fillna(fill_value)
+
     return dataset
 
 
 def convert_churn(dataset):
     dataset = dataset.copy()
+    dataset["Churn"] = dataset["Churn"].astype("string").str.strip().str.title()
+    dataset["Churn"] = dataset["Churn"].replace({"Y": "Yes", "N": "No", "True": "Yes", "False": "No"})
     dataset["Churn"] = dataset["Churn"].map({"Yes": 1, "No": 0})
+    dataset = dataset.dropna(subset=["Churn"]).copy()
+    dataset["Churn"] = dataset["Churn"].astype(int)
+
     return dataset
 
 
@@ -91,102 +130,103 @@ def show_filters(dataset):
     churned = dataset[dataset["Churn"] == 1]
     stayed = dataset[dataset["Churn"] == 0]
 
-    print(f"High-value customers (total > {HIGH_VALUE_TOTAL}) : {len(high_value)}")
-    print(f"Many support calls (> {MANY_CALLS})            : {len(many_calls)}")
-    print(f"High monthly charges (> {HIGH_CHARGE})         : {len(high_monthly)}")
-    print(f"Churned customers                        : {len(churned)}")
-    print(f"Stayed customers                         : {len(stayed)}")
+    print(f"High-value customers (total charges > {HIGH_VALUE_TOTAL}): {len(high_value)}")
+    print(f"Many support calls (> {MANY_CALLS}): {len(many_calls)}")
+    print(f"High monthly charges (> {HIGH_CHARGE}): {len(high_monthly)}")
+    print(f"Churned customers: {len(churned)}")
+    print(f"Stayed customers: {len(stayed)}")
 
 
 def show_groups(dataset):
     print("\n|==== GROUP ANALYSIS ====|\n")
 
-    by_contract = (dataset.groupby("Contract_Type")["Churn"].mean() * 100).round(1)
+    by_contract = (dataset.groupby("Contract_Type")["Churn"].mean() * 100).round(2).sort_values(ascending=False)
     print("Churn rate % by contract type:")
     print(by_contract)
 
-    by_city = (dataset.groupby("City")["Churn"].mean() * 100).round(1)
+    by_city = (dataset.groupby("City")["Churn"].mean() * 100).round(2).sort_values(ascending=False)
     print("\nChurn rate % by city:")
     print(by_city)
 
-    # Customer type: Tenure vechu New / Loyal (un assumption)
     customer_type = np.where(dataset["Tenure"] < 12, "New", "Loyal")
+    average_charges = dataset.groupby(customer_type)["Monthly_Charges"].mean().round(2)
     print("\nAverage monthly charges by customer type:")
-    print(dataset.groupby(customer_type)["Monthly_Charges"].mean().round(2))
+    print(average_charges)
 
-    print("\nAverage support calls by churn status (0 = stayed, 1 = churned):")
-    print(dataset.groupby("Churn")["Support_Calls"].mean().round(2))
+    average_calls = dataset.groupby("Churn")["Support_Calls"].mean().round(2)
+    print("\nAverage support calls by churn status (0=stayed, 1=churned):")
+    print(average_calls)
 
     return by_contract
 
 
 def prepare_ml_dataset(dataset):
-    X = dataset.drop(columns=["Customer_ID", "Churn"])    
-    y = dataset["Churn"]                               
+    columns_to_remove = ["Churn"]
 
-    X = pd.get_dummies(X, drop_first=True, dtype=int) 
+    if "Customer_ID" in dataset.columns:
+        columns_to_remove.append("Customer_ID")
+
+    X = dataset.drop(columns=columns_to_remove).copy()
+    y = dataset["Churn"].copy()
+
+    X = pd.get_dummies(X, drop_first=True, dtype=int)
 
     ml_ready = X.copy()
-    ml_ready["Churn"] = y
+    ml_ready["Churn"] = y.to_numpy()
     ml_ready.to_csv(ML_FILE, index=False)
 
     print("\n|==== ML DATASET ====|\n")
-    print("X (features) shape :", X.shape)
-    print("y (target) shape   :", y.shape)
+    print("X (features) shape:", X.shape)
+    print("y (target) shape:", y.shape)
     print("Saved", ML_FILE)
+
     return X, y
 
 
-def prepare_ml_dataset(dataset):
-    X = dataset.drop(columns=["Customer_ID", "Churn"])    
-    y = dataset["Churn"]                                  
+def final_report(raw_dataset, clean_dataset, removed, missing_before, by_contract):
+    churned_count = int(clean_dataset["Churn"].sum())
+    churn_rate = clean_dataset["Churn"].mean() * 100
 
-    X = pd.get_dummies(X, drop_first=True, dtype=int) 
-
-    ml_ready = X.copy()
-    ml_ready["Churn"] = y
-    ml_ready.to_csv(ML_FILE, index=False)
-
-    print("\n|==== ML DATASET ====|\n")
-    print("X (features) shape :", X.shape)
-    print("y (target) shape   :", y.shape)
-    print("Saved", ML_FILE)
-    return X, y
-
-def final_report(raw, dataset, removed, missing_before, by_contract):
     print("\n" + "=" * 45)
     print("   CUSTOMER CHURN DATA PREPARATION REPORT")
     print("=" * 45)
-    print(f"Total Customers         : {len(raw)}")
-    print(f"Clean Customers         : {len(dataset)}")
-    print(f"Removed Duplicates      : {removed}")
-    print(f"Missing Values Before   : {missing_before}")
-    print(f"Missing Values After    : {dataset.isna().sum().sum()}")
-    print(f"Churned Customers       : {dataset['Churn'].sum()}")
-    print(f"Churn Rate              : {dataset['Churn'].mean() * 100:.2f}%")
-    print(f"Average Monthly Charges : {dataset['Monthly_Charges'].mean():.2f}")
-    print(f"Highest Churn Segment   : {by_contract.idxmax()} ({by_contract.max()}%)")
+    print(f"Total Customers: {len(raw_dataset)}")
+    print(f"Clean Customers: {len(clean_dataset)}")
+    print(f"Removed Duplicates: {removed}")
+    print(f"Missing Values Before: {missing_before}")
+    print(f"Missing Values After: {int(clean_dataset.isna().sum().sum())}")
+    print(f"Churned Customers: {churned_count}")
+    print(f"Churn Rate: {churn_rate:.2f}%")
+    print(f"Average Monthly Charges: {clean_dataset['Monthly_Charges'].mean():.2f}")
+
+    if not by_contract.empty:
+        print(f"Highest Churn Segment: {by_contract.idxmax()} ({by_contract.max():.2f}%)")
 
 
 def main():
-    raw = load_data(RAW_FILE)
-    if raw is None:
+    raw_dataset = load_data(RAW_FILE)
+
+    if raw_dataset is None:
         return
 
-    missing_before = inspect_data(raw)
+    missing_before = inspect_data(raw_dataset)
 
-    dataset = remove_duplicates(raw)
-    removed = len(raw) - len(dataset)
+    dataset = remove_duplicates(raw_dataset)
+    removed = len(raw_dataset) - len(dataset)
+
     dataset = clean_text(dataset)
     dataset = fix_invalid_values(dataset)
     dataset = fill_missing_values(dataset)
     dataset = convert_churn(dataset)
+
     dataset.to_csv(CLEAN_FILE, index=False)
+    print(f"\nClean dataset saved to {CLEAN_FILE}")
 
     show_filters(dataset)
     by_contract = show_groups(dataset)
     prepare_ml_dataset(dataset)
-    final_report(raw, dataset, removed, missing_before, by_contract)
+    final_report(raw_dataset, dataset, removed, missing_before, by_contract)
 
 
-main()
+if __name__ == "__main__":
+    main()
