@@ -54,11 +54,50 @@ def clean_text(df):
     return df
 
 
+def fix_invalid_values(df):
+    df = df.copy()
+    df["Total_Charges"] = pd.to_numeric(df["Total_Charges"], errors="coerce")
+
+    df.loc[(df["Age"] < 18) | (df["Age"] > 100), "Age"] = np.nan
+    df.loc[df["Monthly_Charges"] <= 0, "Monthly_Charges"] = np.nan
+    df.loc[df["Total_Charges"] <= 0, "Total_Charges"] = np.nan
+    return df
+
+
+def fill_missing_values(df):
+    df = df.copy()
+    df = df.dropna(subset=["Churn"])                
+
+    for column in NUMBER_COLUMNS:
+        df[column] = df[column].fillna(df[column].median())
+
+    for column in TEXT_COLUMNS:
+        df[column] = df[column].fillna(df[column].mode()[0])
+    return df
+
+
+def convert_churn(df):
+    df = df.copy()
+    df["Churn"] = df["Churn"].map({"Yes": 1, "No": 0})
+    return df
+
+
 def main():
     raw = load_data(RAW_FILE)
     if raw is None:
         return
+
     inspect_data(raw)
+
+    df = remove_duplicates(raw)
+    df = clean_text(df)
+    df = fix_invalid_values(df)
+    df = fill_missing_values(df)
+    df = convert_churn(df)
+
+    df.to_csv(CLEAN_FILE, index=False)
+    print(f"\nSaved {CLEAN_FILE}: {df.shape}")
+    print("Missing values after cleaning:", df.isna().sum().sum())
 
 
 main()
