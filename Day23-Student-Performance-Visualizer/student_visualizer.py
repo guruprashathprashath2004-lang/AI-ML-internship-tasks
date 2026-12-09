@@ -66,6 +66,17 @@ def plot_bar_chart(dataset):
     return fig
 
 
+def plot_pie_chart(dataset):
+    counts = dataset["Grade"].value_counts()
+    counts = counts[counts > 0]                     
+
+    fig, ax = plt.subplots(figsize=(6, 6))
+    ax.pie(counts.values, labels=counts.index, autopct="%1.1f%%", startangle=90)
+    ax.set_title("Grade Distribution")
+    ax.legend(counts.index, title="Grades", loc="upper right")
+    fig.tight_layout()
+    return fig
+
 def main():
     dataset = create_dataset()
     dataset = add_total_avg_grade(dataset)
@@ -73,6 +84,7 @@ def main():
 
     plot_line_chart(dataset)
     plot_bar_chart(dataset)
+    plot_pie_chart(dataset)
     plt.show()
 
 main()
