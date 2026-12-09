@@ -11,7 +11,7 @@ np.random.seed(42)
 def create_dataset():
     Datas = []
 
-    Datas = {"Names": NAMES}
+    Datas = {"Student": NAMES}
 
     for subject in SUBJECTS:
         Datas[subject] = np.random.randint(35, 101, len(NAMES))
@@ -39,9 +39,25 @@ def add_total_avg_grade(dataset):
     return dataset
 
 
+def plot_line_chart(dataset):
+    fig, ax = plt.subplots(figsize=(11, 5))
+    ax.plot(dataset["Student"], dataset["Total"], marker="o", color="red", label="Total Marks")
+    ax.set_title("Student vs Total  Marks")
+    ax.set_xlabel("Student")
+    ax.set_ylabel("Total Marks (out of 400)")
+    ax.tick_params(axis="x", rotation=45)
+    ax.grid(True)
+    ax.legend()
+    fig.tight_layout()
+    return fig
+
+
 def main():
     dataset = create_dataset()
     dataset = add_total_avg_grade(dataset)
     print(dataset)
+
+    plot_line_chart(dataset)
+    plt.show()
 
 main()
