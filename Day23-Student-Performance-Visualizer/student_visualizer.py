@@ -96,14 +96,22 @@ def plot_top5(dataset):
 
 
 def main():
-    dataset = create_dataset()
-    dataset = add_total_avg_grade(dataset)
-    print(dataset)
+    df = create_dataset()
+    df = add_total_avg_grade(df)
+    print(df[["Student", "Total", "Average", "Grade"]].to_string(index=False))
 
-    plot_line_chart(dataset)
-    plot_bar_chart(dataset)
-    plot_pie_chart(dataset)
-    plot_top5(dataset)
-    plt.show()
+    line_fig = plot_line_chart(df)
+    bar_fig = plot_bar_chart(df)
+    pie_fig = plot_pie_chart(df)
+    top_fig = plot_top5(df)
+
+    line_fig.savefig("line_chart.png", dpi=150)
+    bar_fig.savefig("bar_chart.png", dpi=150)
+    pie_fig.savefig("pie_chart.png", dpi=150)
+    top_fig.savefig("top5_chart.png", dpi=150)
+    print("\nCharts saved as PNG files.")
+
+    plt.show()         
+
 
 main()

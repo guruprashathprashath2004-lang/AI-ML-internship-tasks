@@ -220,3 +220,12 @@ Customer Churn Dataset Preparation System using Pandas (5,000+ customers).
 **Pipeline:** raw_customer_data.csv -> load, inspect, clean (duplicates, missing values,
 invalid ages and charges, inconsistent text) -> filter -> group -> X and y ->
 clean_customer_data.csv -> ml_ready_customer_data.csv -> final report
+
+## Day 23: Matplotlib Fundamentals
+Student Performance Visualizer using Matplotlib and Pandas (20 students).
+
+**Run:** `python Day23-Student-Performance-Visualizer/student_visualizer.py`
+**Requires:** `pip install matplotlib pandas numpy`
+
+**Charts:** Line (student vs total), bar (student vs average), pie (grade distribution),
+bonus: top 5 students. Each chart has title, labels and legend.
