@@ -52,12 +52,27 @@ def plot_line_chart(dataset):
     return fig
 
 
+def plot_bar_chart(dataset):
+    fig, ax = plt.subplots(figsize=(11, 5))
+    bars = ax.bar(dataset["Student"], dataset["Average"], color="steelblue", label="Average Marks")
+    ax.bar_label(bars, fmt="%.0f", fontsize=8)
+    ax.set_title("Student vs Average Marks")
+    ax.set_xlabel("Student")
+    ax.set_ylabel("Average Marks")
+    ax.set_ylim(0, 100)
+    ax.tick_params(axis="x", rotation=45)
+    ax.legend()
+    fig.tight_layout()
+    return fig
+
+
 def main():
     dataset = create_dataset()
     dataset = add_total_avg_grade(dataset)
     print(dataset)
 
     plot_line_chart(dataset)
+    plot_bar_chart(dataset)
     plt.show()
 
 main()
