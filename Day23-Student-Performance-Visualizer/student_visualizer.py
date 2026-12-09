@@ -77,6 +77,24 @@ def plot_pie_chart(dataset):
     fig.tight_layout()
     return fig
 
+
+def plot_top5(dataset):
+    top5 = dataset.sort_values("Total", ascending=False).head(5)
+
+    print("\n|==== TOP 5 STUDENTS ====|\n")
+    print(top5[["Student", "Total", "Average", "Grade"]].to_string(index=False))
+
+    fig, ax = plt.subplots(figsize=(7, 5))
+    bars = ax.bar(top5["Student"], top5["Total"], color="gold", label="Total Marks")
+    ax.bar_label(bars)
+    ax.set_title("Top 5 Students")
+    ax.set_xlabel("Student")
+    ax.set_ylabel("Total Marks")
+    ax.legend()
+    fig.tight_layout()
+    return fig
+
+
 def main():
     dataset = create_dataset()
     dataset = add_total_avg_grade(dataset)
@@ -85,6 +103,7 @@ def main():
     plot_line_chart(dataset)
     plot_bar_chart(dataset)
     plot_pie_chart(dataset)
+    plot_top5(dataset)
     plt.show()
 
 main()
