@@ -65,7 +65,7 @@ def plot_revenue_by_category(dataset):
 
 
 def plot_orders_by_category(dataset):
-
+    
     orders = dataset.groupby("PRODUCT_CATEGORY")["ORDERS"].sum().sort_values(ascending=False)
 
     fig, ax = plt.subplots(figsize=(6, 6))
@@ -76,12 +76,31 @@ def plot_orders_by_category(dataset):
 
     return fig
 
+
+def dataset_analysis(dataset):
+
+    monthly = monthly_total(dataset)
+
+    high_rev_month = monthly["REVENUE"].idxmax()
+    low_rev_month = monthly["REVENUE"].idxmin()
+    most_prof_category = dataset.groupby("PRODUCT_CATEGORY")["PROFIT"].sum()
+    category_with_high_order = dataset.groupby("PRODUCT_CATEGORY")["ORDERS"].sum()
+
+    print("|==== ANALYSIS ====|\n".center(60))
+    print(f"Highest Revenue Month    : {high_rev_month}")
+    print(f"Lowest Revenue Month     : {low_rev_month}")
+    print(f"Most Profitable Category : {most_prof_category.idxmax()} ({most_prof_category.max():,.2f})")
+    print(f"Highest order category   : {category_with_high_order.idxmax()} ({category_with_high_order.max():,} orders)")
+
+
 def main():
-    
+
     dataset = create_dataset()
     plot_revenue_trend(dataset)
     plot_revenue_by_category(dataset)
     plot_orders_by_category(dataset)
     plt.show()
+
+    dataset_analysis(dataset)
 
 main()
