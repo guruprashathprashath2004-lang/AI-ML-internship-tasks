@@ -9,6 +9,7 @@ HEADER = ["MONTH", "REVENUE", "ORDERS", "PROFIT", "PRODUCT_CATEGORY"]
 
 
 def create_dataset():
+
     datas = []
 
     np.random.seed(42)
@@ -32,6 +33,7 @@ def monthly_total(dataset):
 
 
 def plot_revenue_trend(dataset):
+
     monthly = monthly_total(dataset)
 
     fig, ax = plt.subplots(figsize=(10, 5))
@@ -44,9 +46,27 @@ def plot_revenue_trend(dataset):
     fig.tight_layout()
     return fig
 
+
+def plot_revenue_by_category(dataset):
+
+    by_category = dataset.groupby("PRODUCT_CATEGORY")["REVENUE"].sum().sort_values(ascending=False)
+
+    fig, ax = plt.subplots(figsize=(8, 5))
+    bars = ax.bar(by_category.index, by_category.values, color="steelblue", label="Revenue")
+    ax.bar_label(bars, fmt="%.0f")
+    ax.set_title("Revenue by Category")
+    ax.set_xlabel("Product Category")
+    ax.set_ylabel("Revenue")
+    ax.legend()
+    fig.tight_layout()
+    return fig
+
+
 def main():
+    
     dataset = create_dataset()
     plot_revenue_trend(dataset)
+    plot_revenue_by_category(dataset)
     plt.show()
 
 main()
