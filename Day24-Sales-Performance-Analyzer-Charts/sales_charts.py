@@ -112,12 +112,20 @@ def comparison(dataset):
 def main():
 
     dataset = create_dataset()
-    plot_revenue_trend(dataset)
-    plot_revenue_by_category(dataset)
-    plot_orders_by_category(dataset)
-    comparison(dataset)
+    dataset_analysis(dataset)
+
+    figures = {
+        "revenue_trend.png" : plot_revenue_trend(dataset),
+        "revenue_by_category.png" : plot_revenue_by_category(dataset),
+        "order_by_category.png" : plot_orders_by_category(dataset),
+        "revenue_vs_profit.png" : comparison(dataset)
+    }
+
+    for filename, fig in figures.items():
+        fig.savefig(filename, dpi=150)
+    print("\nCharts saved as PNG files.")
+
     plt.show()
 
-    dataset_analysis(dataset)
 
 main()
