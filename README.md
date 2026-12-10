@@ -228,4 +228,14 @@ Student Performance Visualizer using Matplotlib and Pandas (20 students).
 **Requires:** `pip install matplotlib pandas numpy`
 
 **Charts:** Line (student vs total), bar (student vs average), pie (grade distribution),
-bonus: top 5 students. Each chart has title, labels and legend.
+bonus: top 5 students. Each chart has title, labels and legend. 
+
+## Day 24: Line, Bar and Pie Charts
+Sales Performance Analyzer with Matplotlib and Pandas (12 months, 4 categories).
+
+**Run:** `python Day24-Sales-Performance-Analyzer-Charts/sales_charts.py`
+**Requires:** `pip install matplotlib pandas numpy`
+
+**Charts:** Monthly revenue line chart, revenue by category bar chart, orders by category pie chart,
+bonus: revenue vs profit comparison. Analysis: highest/lowest month, most profitable category,
+highest order category.
