@@ -12,7 +12,7 @@ def create_dataset():
     datas = []
 
     np.random.seed(42)
-    
+
     for month in MONTHS:
         for category in CATEGORIES:
             revenue = int(np.random.randint(50000, 300001))
@@ -23,9 +23,30 @@ def create_dataset():
 
     return pd.DataFrame(datas, columns=HEADER)
 
+
+def monthly_total(dataset):
+
+    total = dataset.groupby("MONTH")[["REVENUE", "ORDERS", "PROFIT"]].sum().reindex(MONTHS)
+
+    return total
+
+
+def plot_revenue_trend(dataset):
+    monthly = monthly_total(dataset)
+
+    fig, ax = plt.subplots(figsize=(10, 5))
+    ax.plot(monthly.index, monthly["REVENUE"], marker="o", color="red", label="Revenue")
+    ax.set_title("Monthly Revenue Trend")
+    ax.set_xlabel("Month")
+    ax.set_ylabel("Revenue")
+    ax.grid(True)
+    ax.legend()
+    fig.tight_layout()
+    return fig
+
 def main():
     dataset = create_dataset()
-    print(dataset.shape)
-    print(dataset.head(10))
+    plot_revenue_trend(dataset)
+    plt.show()
 
 main()
