@@ -44,6 +44,7 @@ def plot_revenue_trend(dataset):
     ax.grid(True)
     ax.legend()
     fig.tight_layout()
+
     return fig
 
 
@@ -59,14 +60,28 @@ def plot_revenue_by_category(dataset):
     ax.set_ylabel("Revenue")
     ax.legend()
     fig.tight_layout()
+
     return fig
 
+
+def plot_orders_by_category(dataset):
+
+    orders = dataset.groupby("PRODUCT_CATEGORY")["ORDERS"].sum().sort_values(ascending=False)
+
+    fig, ax = plt.subplots(figsize=(6, 6))
+    ax.pie(orders.values, labels=orders.index, autopct="%1.1f%%", startangle=90)
+    ax.set_title("Orders by Category")
+    ax.legend(orders.index, title="Category", loc="upper right")
+    fig.tight_layout()
+
+    return fig
 
 def main():
     
     dataset = create_dataset()
     plot_revenue_trend(dataset)
     plot_revenue_by_category(dataset)
+    plot_orders_by_category(dataset)
     plt.show()
 
 main()
