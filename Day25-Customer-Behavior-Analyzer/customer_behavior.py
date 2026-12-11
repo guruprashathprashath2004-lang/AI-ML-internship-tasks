@@ -108,6 +108,27 @@ def highest_spending_group(dataset):
     print(by_income.round(2))
     print(f"-> Highest: {by_income.idxmax()}")
 
+
+def show_correlation(dataset):
+    corr = dataset.corr()
+
+    print("\n|==== CORRELATION ====|\n")
+    print(corr.round(2))
+
+    fig, ax = plt.subplots(figsize=(7, 6))
+    image = ax.imshow(corr, cmap="coolwarm", vmin=-1, vmax=1)
+    ax.set_xticks(range(len(corr.columns)))
+    ax.set_xticklabels(corr.columns, rotation=45, ha="right")
+    ax.set_yticks(range(len(corr.columns)))
+    ax.set_yticklabels(corr.columns)
+    for i in range(len(corr.columns)):
+        for j in range(len(corr.columns)):
+            ax.text(j, i, f"{corr.iloc[i, j]:.2f}", ha="center", va="center", fontsize=8)
+    ax.set_title("Correlation Heatmap")
+    fig.colorbar(image)
+    fig.tight_layout()
+    return fig
+
 def main():
 
     dataset = create_dataset()
@@ -119,7 +140,8 @@ def main():
         "income_vs_purchase.png" : plot_scatter(dataset, "INCOME", "PURCHASE_AMOUNT", "Income vs Purchase Amount"),
         "age_histogram.png"      : plot_histogram(dataset, "AGE", 15, "Customer Age Distribution"),
         "purchase_histogram.png" : plot_histogram(dataset, "PURCHASE_AMOUNT", 15, "Purchase Amount Distribution"),
-        "visits_vs_purchase"     : plot_scatter(dataset, "WEBSITE_VISIT", "PURCHASE_AMOUNT", "Website Visits vs Purchase Amount")
+        "visits_vs_purchase"     : plot_scatter(dataset, "WEBSITE_VISIT", "PURCHASE_AMOUNT", "Website Visits vs Purchase Amount"),
+        "correlation_heatmap.png": show_correlation(dataset),
     }
 
     for filename, fig in figures.items():
