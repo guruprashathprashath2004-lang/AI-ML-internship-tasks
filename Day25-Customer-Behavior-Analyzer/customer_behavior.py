@@ -73,10 +73,47 @@ def find_outliers(dataset, column):
     print(outliers.sort_values(column, ascending=False).head(10).to_string())
     return outliers
 
+
+def show_distribution(dataset):
+    print("\n|==== DATA DISTRIBUTION ====|\n")
+    for column in dataset.columns:
+        mean = dataset[column].mean()
+        median = dataset[column].median()
+
+        if mean > median * 1.05:
+            shape = "right skewed"
+        elif mean < median * 0.95:
+            shape = "left skewed"
+        else:
+            shape = "roughly symmetric"
+
+        print(f"{column:<16} mean {mean:>10,.2f}  median {median:>10,.2f}  -> {shape}")
+
+
+def highest_spending_group(dataset):
+    data = dataset.copy()
+    data["Age_Group"] = pd.cut(data["AGE"], bins=[17, 30, 45, 60, 100],
+                               labels=["18-30", "31-45", "46-60", "60+"])
+    data["Income_Group"] = pd.cut(data["INCOME"], bins=[0, 60000, 120000, 200000],
+                                  labels=["Low", "Medium", "High"])
+
+    by_age = data.groupby("Age_Group", observed=True)["PURCHASE_AMOUNT"].mean()
+    by_income = data.groupby("Income_Group", observed=True)["PURCHASE_AMOUNT"].mean()
+
+    print("\n|==== HIGHEST-SPENDING GROUP ====|\n")
+    print("Average purchase by age group:")
+    print(by_age.round(2))
+    print(f"-> Highest: {by_age.idxmax()}")
+    print("\nAverage purchase by income group:")
+    print(by_income.round(2))
+    print(f"-> Highest: {by_income.idxmax()}")
+
 def main():
 
     dataset = create_dataset()
     find_outliers(dataset, "PURCHASE_AMOUNT")
+    show_distribution(dataset)
+    highest_spending_group(dataset)
 
     figures = {
         "income_vs_purchase.png" : plot_scatter(dataset, "INCOME", "PURCHASE_AMOUNT", "Income vs Purchase Amount"),
