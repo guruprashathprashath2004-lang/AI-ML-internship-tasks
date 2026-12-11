@@ -28,9 +28,40 @@ def create_dataset():
     return dataset
 
 
+def plot_scatter(dataset, x_lab, y_lab, title):
+
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.scatter(dataset[x_lab], dataset[y_lab], s=10, alpha=0.5, color="red", label="Customers")
+    ax.set_title(title)
+    ax.set_xlabel(x_lab)
+    ax.set_ylabel(y_lab)
+    ax.grid(True)
+    ax.legend()
+    fig.tight_layout()
+
+    return fig
+
+
+def plot_histogram(dataset, column, bins, title):
+
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.hist(dataset[column], bins=bins, color="steelblue", label=column)
+    ax.axvline(dataset[column].mean(), color="red", linestyle="--", label="Mean")
+    ax.axvline(dataset[column].median(), color="green", linestyle="--", label="Median")
+    ax.set_title(title)
+    ax.set_xlabel(column)
+    ax.set_ylabel("Number of Customers")
+    ax.grid(True)
+    ax.legend()
+    fig.tight_layout()
+
+    return fig
+
 def main():
 
     dataset = create_dataset()
-    print(dataset.head(10).to_string())
+    plot_scatter(dataset, "INCOME", "PURCHASE_AMOUNT", "Income vs Purchase Amount")
+    plot_histogram(dataset, "AGE", 15, "Customer Age Distribution")
+    plt.show()
 
 main()
