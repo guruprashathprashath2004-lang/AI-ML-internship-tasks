@@ -57,9 +57,26 @@ def plot_histogram(dataset, column, bins, title):
 
     return fig
 
+
+def find_outliers(dataset, column):
+    q1 = dataset[column].quantile(0.25)
+    q3 = dataset[column].quantile(0.75)
+    iqr = q3 - q1
+    lower = q1 - 1.5 * iqr
+    upper = q3 + 1.5 * iqr
+
+    outliers = dataset[(dataset[column] < lower) | (dataset[column] > upper)]
+
+    print(f"\n|==== OUTLIERS: {column} ====|\n")
+    print(f"Normal range : {lower:,.2f} to {upper:,.2f}")
+    print(f"Outliers found: {len(outliers)}")
+    print(outliers.sort_values(column, ascending=False).head(10).to_string())
+    return outliers
+
 def main():
 
     dataset = create_dataset()
+    find_outliers(dataset, "PURCHASE_AMOUNT")
 
     figures = {
         "income_vs_purchase.png" : plot_scatter(dataset, "INCOME", "PURCHASE_AMOUNT", "Income vs Purchase Amount"),
@@ -74,10 +91,5 @@ def main():
 
     plt.show()
 
-    
-    
-    
-    
-    plt.show()
 
 main()
