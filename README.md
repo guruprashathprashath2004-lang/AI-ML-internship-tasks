@@ -239,3 +239,44 @@ Sales Performance Analyzer with Matplotlib and Pandas (12 months, 4 categories).
 **Charts:** Monthly revenue line chart, revenue by category bar chart, orders by category pie chart,
 bonus: revenue vs profit comparison. Analysis: highest/lowest month, most profitable category,
 highest order category.
+
+# Day 25: Customer Behavior Analyzer
+
+Scatter plots, histograms and distribution analysis of 1,000 customer records using Matplotlib and Pandas.
+
+## Dataset
+1,000 customers: Age, Income, Purchase_Amount, Website_Visits, Time_Spent, Customer_Rating.
+Purchase amount is designed to depend on income and website visits, and 8 outliers are added on purpose.
+
+## Run
+pip install matplotlib pandas numpy
+python customer_behavior.py
+
+## Charts
+- Scatter: Income vs Purchase Amount
+- Histogram: Customer Age
+- Histogram: Purchase Amount
+- Scatter: Website Visits vs Purchase Amount
+- Bonus: Correlation heatmap
+
+## Analysis
+- Possible relationships: correlation between feature pairs, with strength and direction
+- Highest-spending group: average purchase by age group and income group
+- Outliers: IQR method on Purchase_Amount
+- Data distribution: mean vs median to find skew
+
+## Findings
+(Un real output paathu numbers maathu)
+- Income and purchase amount show a strong positive relationship (correlation __).
+- Website visits and time spent are strongly related (__).
+- Age and customer rating show no clear relationship with purchase amount.
+- Highest-spending age group: __, income group: __.
+- Outliers found in Purchase_Amount: __.
+- Purchase_Amount is right skewed (mean > median).
+
+## Screenshots
+![Income vs Purchase](income_vs_purchase.png)
+![Age Histogram](age_histogram.png)
+![Purchase Histogram](purchase_histogram.png)
+![Visits vs Purchase](visits_vs_purchase.png)
+![Correlation Heatmap](correlation_heatmap.png)
