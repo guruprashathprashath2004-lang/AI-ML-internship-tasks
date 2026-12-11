@@ -60,8 +60,24 @@ def plot_histogram(dataset, column, bins, title):
 def main():
 
     dataset = create_dataset()
-    plot_scatter(dataset, "INCOME", "PURCHASE_AMOUNT", "Income vs Purchase Amount")
-    plot_histogram(dataset, "AGE", 15, "Customer Age Distribution")
+
+    figures = {
+        "income_vs_purchase.png" : plot_scatter(dataset, "INCOME", "PURCHASE_AMOUNT", "Income vs Purchase Amount"),
+        "age_histogram.png"      : plot_histogram(dataset, "AGE", 15, "Customer Age Distribution"),
+        "purchase_histogram.png" : plot_histogram(dataset, "PURCHASE_AMOUNT", 15, "Purchase Amount Distribution"),
+        "visits_vs_purchase"     : plot_scatter(dataset, "WEBSITE_VISIT", "PURCHASE_AMOUNT", "Website Visits vs Purchase Amount")
+    }
+
+    for filename, fig in figures.items():
+        fig.savefig(filename, dpi=150)
+    print("Charts saved as PNG files.")
+
+    plt.show()
+
+    
+    
+    
+    
     plt.show()
 
 main()
