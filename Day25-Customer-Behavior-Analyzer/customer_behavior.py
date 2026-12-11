@@ -129,11 +129,49 @@ def show_correlation(dataset):
     fig.tight_layout()
     return fig
 
+
+def describe_strength(value):
+    strength = abs(value)
+    if strength >= 0.7:
+        level = "Strong"
+    elif strength >= 0.3:
+        level = "Moderate"
+    else:
+        level = "Weak / no relationship"
+
+    if value > 0:
+        direction = "positive"
+    elif value < 0:
+        direction = "negative"
+    else:
+        direction = "none"
+
+    return level, direction
+
+
+def identify_relationships(dataset):
+    print("\n|==== POSSIBLE RELATIONSHIPS ====|\n")
+
+    pairs = [
+        ("INCOME", "PURCHASE_AMOUNT"),
+        ("WEBSITE_VISIT", "PURCHASE_AMOUNT"),
+        ("AGE", "PURCHASE_AMOUNT"),
+        ("WEBSITE_VISIT", "TIME_SPENT"),
+        ("CUNSTOMER_RATING", "PURCHASE_AMOUNT"),
+    ]
+
+    for first, second in pairs:
+        value = dataset[first].corr(dataset[second])
+        level, direction = describe_strength(value)
+        print(f"{first:<16} vs {second:<16}: {value:>6.2f}  -> {level} ({direction})")
+
+
 def main():
 
     dataset = create_dataset()
     find_outliers(dataset, "PURCHASE_AMOUNT")
     show_distribution(dataset)
+    identify_relationships(dataset)
     highest_spending_group(dataset)
 
     figures = {
