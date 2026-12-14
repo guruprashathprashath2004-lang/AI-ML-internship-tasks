@@ -25,6 +25,14 @@ def create_dataset():
     })
 
 
+def style_axes(ax, title, xlabel, ylabel):
+    ax.set_title(title, fontsize=12, fontweight="bold")
+    ax.set_xlabel(xlabel)
+    ax.set_ylabel(ylabel)
+    ax.grid(True, alpha=0.3)
+    ax.legend()
+    
+
 def main():
     dataset = create_dataset()
     print(dataset)
