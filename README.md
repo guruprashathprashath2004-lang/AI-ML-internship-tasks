@@ -280,3 +280,12 @@ python customer_behavior.py
 ![Purchase Histogram](purchase_histogram.png)
 ![Visits vs Purchase](visits_vs_purchase.png)
 ![Correlation Heatmap](correlation_heatmap.png)
+
+## Day 26: Subplots, Labels, Legends and Styling
+Business KPI Dashboard with Matplotlib subplots (12 months of company data).
+
+**Run:** `python Day26-Business-KPI-Dashboard/kpi_dashboard.py`
+**Requires:** `pip install matplotlib pandas numpy`
+
+**Dashboard:** Revenue trend, profit trend, monthly orders, customer growth in a 2x2 figure
+with titles, labels and legends. Bonus: best-performing month highlighted.
