@@ -55,15 +55,15 @@ def plot_customers(ax, dataset):
     style_axes(ax, "Customer Growth", "Month", "Total Customers")    
 
 
-def build_dashboard(df):
-    best_month = df.loc[df["Profit"].idxmax(), "Month"]
+def build_dashboard(dataset):
+    best_month = dataset.loc[dataset["Profit"].idxmax(), "Month"]
 
     fig, axes = plt.subplots(2, 2, figsize=(14, 9))
 
-    plot_revenue(axes[0][0], df)
-    plot_profit(axes[0][1], df, best_month)
-    plot_orders(axes[1][0], df)
-    plot_customers(axes[1][1], df)
+    plot_revenue(axes[0][0], dataset)
+    plot_profit(axes[0][1], dataset, best_month)
+    plot_orders(axes[1][0], dataset)
+    plot_customers(axes[1][1], dataset)
 
     for ax in axes.flatten():
         ax.tick_params(axis="x", rotation=45)
@@ -73,9 +73,20 @@ def build_dashboard(df):
     return fig
 
 
+def plot_profit(ax, dataset, best_month):
+    ax.plot(dataset["Month"], dataset["Profit"], marker="s", color="blue", linewidth=2, label="Profit")
+
+    best_value = dataset.loc[dataset["Month"] == best_month, "Profit"].iloc[0]
+    ax.scatter([best_month], [best_value], color="red", s=140, zorder=5, label="Best Month")
+    ax.annotate(f"Best: {best_month}", xy=(best_month, best_value),
+                xytext=(0, 12), textcoords="offset points", ha="center", fontweight="bold")
+
+    style_axes(ax, "Profit Trend", "Month", "Profit")
+
+    
 def main():
-    df = create_dataset()
-    build_dashboard(df)
+    dataset = create_dataset()
+    build_dashboard(dataset)
     plt.show()
 
 
