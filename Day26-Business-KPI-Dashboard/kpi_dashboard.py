@@ -41,7 +41,16 @@ def plot_revenue(ax, dataset):
 def plot_profit(ax, dataset, best_month):
     ax.plot(dataset["Month"], dataset["Profit"], marker="s", color="blue", linewidth=2, label="Profit")
     style_axes(ax, "Profit Trend", "Month", "Profit")
-      
+
+
+def plot_orders(ax, dataset):
+    ax.bar(dataset["Month"], dataset["Orders"], color="steelblue", label="Orders")
+    style_axes(ax, "Monthly Orders", "Month", "Number of Orders")
+
+
+def plot_customers(ax, dataset):
+    ax.plot(dataset["Month"], dataset["Customers"], marker="^", color="purple", linewidth=2, label="Customers")
+    style_axes(ax, "Customer Growth", "Month", "Total Customers")    
 
 def main():
     dataset = create_dataset()
