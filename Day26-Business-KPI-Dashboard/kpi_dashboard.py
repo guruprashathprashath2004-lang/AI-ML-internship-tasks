@@ -33,9 +33,11 @@ def style_axes(ax, title, xlabel, ylabel):
     ax.legend()
 
 
+
 def plot_revenue(ax, dataset):
     ax.plot(dataset["Month"], dataset["Revenue"], marker="o", color="green", linewidth=2, label="Revenue")
     style_axes(ax, "Revenue Trend", "Month", "Revenue")
+
 
 
 def plot_profit(ax, dataset, best_month):
@@ -52,9 +54,29 @@ def plot_customers(ax, dataset):
     ax.plot(dataset["Month"], dataset["Customers"], marker="^", color="purple", linewidth=2, label="Customers")
     style_axes(ax, "Customer Growth", "Month", "Total Customers")    
 
+
+def build_dashboard(df):
+    best_month = df.loc[df["Profit"].idxmax(), "Month"]
+
+    fig, axes = plt.subplots(2, 2, figsize=(14, 9))
+
+    plot_revenue(axes[0][0], df)
+    plot_profit(axes[0][1], df, best_month)
+    plot_orders(axes[1][0], df)
+    plot_customers(axes[1][1], df)
+
+    for ax in axes.flatten():
+        ax.tick_params(axis="x", rotation=45)
+
+    fig.suptitle("Business KPI Dashboard", fontsize=16, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    return fig
+
+
 def main():
-    dataset = create_dataset()
-    print(dataset)
+    df = create_dataset()
+    build_dashboard(df)
+    plt.show()
 
 
 main()
