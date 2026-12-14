@@ -86,8 +86,14 @@ def plot_profit(ax, dataset, best_month):
     
 def main():
     dataset = create_dataset()
-    build_dashboard(dataset)
-    plt.show()
+    best_month = dataset.loc[dataset["Profit"].idxmax(), "Month"]
+    print(f"Best-performing month (highest profit): {best_month}")
+
+    fig = build_dashboard(dataset)
+    fig.savefig("kpi_dashboard.png", dpi=150, bbox_inches="tight")
+    print("Dashboard saved as kpi_dashboard.png")
+
+    plt.show()   
 
 
 main()
