@@ -31,7 +31,17 @@ def style_axes(ax, title, xlabel, ylabel):
     ax.set_ylabel(ylabel)
     ax.grid(True, alpha=0.3)
     ax.legend()
-    
+
+
+def plot_revenue(ax, dataset):
+    ax.plot(dataset["Month"], dataset["Revenue"], marker="o", color="green", linewidth=2, label="Revenue")
+    style_axes(ax, "Revenue Trend", "Month", "Revenue")
+
+
+def plot_profit(ax, dataset, best_month):
+    ax.plot(dataset["Month"], dataset["Profit"], marker="s", color="blue", linewidth=2, label="Profit")
+    style_axes(ax, "Profit Trend", "Month", "Profit")
+      
 
 def main():
     dataset = create_dataset()
