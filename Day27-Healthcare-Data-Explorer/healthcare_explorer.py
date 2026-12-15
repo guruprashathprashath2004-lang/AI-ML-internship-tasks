@@ -1,0 +1,45 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+NUM_PATIENTS = 1000
+COLORS = {"No": "seagreen", "Yes": "tomato"}
+
+
+def create_dataset():
+    np.random.seed(42) 
+    n = NUM_PATIENTS
+
+    age = np.random.randint(18, 86, n)
+    gender = np.random.choice(["Male", "Female"], n)
+    bmi = np.round(np.random.normal(26, 4, n), 1)
+    blood_pressure = np.random.randint(90, 181, n)
+    glucose = np.random.randint(70, 251, n)
+    cholesterol = np.random.randint(130, 301, n)
+
+    risk = 0.25 + (bmi - 26) * 0.03 + (glucose - 140) * 0.003 + (age - 50) * 0.004
+    risk = np.clip(risk, 0.03, 0.95)
+    disease = np.where(np.random.rand(n) < risk, "Yes", "No")
+
+    outlier_rows = np.random.choice(n, 6, replace=False)
+    bmi[outlier_rows] = [48.0, 52.5, 15.0, 50.0, 14.5, 55.0]
+
+    return pd.DataFrame({
+        "Age": age,
+        "Gender": gender,
+        "BMI": bmi,
+        "Blood_Pressure": blood_pressure,
+        "Glucose": glucose,
+        "Cholesterol": cholesterol,
+        "Disease_Status": disease,
+    })
+
+
+def main():
+    dataset = create_dataset()
+    print(dataset.shape)
+    print(dataset.head())
+
+
+main()
