@@ -289,3 +289,13 @@ Business KPI Dashboard with Matplotlib subplots (12 months of company data).
 
 **Dashboard:** Revenue trend, profit trend, monthly orders, customer growth in a 2x2 figure
 with titles, labels and legends. Bonus: best-performing month highlighted.
+
+## Day 27: Seaborn Fundamentals
+Healthcare Data Explorer with Seaborn, Matplotlib and Pandas (1,000 patient records).
+
+**Run:** `python Day27-Healthcare-Data-Explorer/healthcare_explorer.py`
+**Requires:** `pip install seaborn matplotlib pandas numpy`
+
+**Charts:** Age histogram, disease count plot, BMI box plot by disease status,
+age vs glucose scatter plot, gender vs disease count plot. Bonus: correlation heatmap.
+**Analysis:** age group with most patients, BMI comparison, outliers (IQR), variables related to disease.
