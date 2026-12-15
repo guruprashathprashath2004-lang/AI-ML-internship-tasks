@@ -49,8 +49,24 @@ def plot_disease_count(ax, dataset):
     ax.set_title("Disease Count", fontweight="bold")
     ax.set_xlabel("Disease Status")
     ax.set_ylabel("Number of Patients")
-    
 
+
+def plot_bmi_boxplot(ax, dataset):
+    sns.boxplot(data=dataset, x="Disease_Status", y="BMI", hue="Disease_Status",
+                palette=COLORS, legend=False, ax=ax)
+    ax.set_title("BMI by Disease Status", fontweight="bold")
+    ax.set_xlabel("Disease Status")
+    ax.set_ylabel("BMI")
+
+
+def plot_age_vs_glucose(ax, dataset):
+    sns.scatterplot(data=dataset, x="Age", y="Glucose", hue="Disease_Status",
+                    palette=COLORS, alpha=0.5, s=20, ax=ax)
+    ax.set_title("Age vs Glucose", fontweight="bold")
+    ax.set_xlabel("Age")
+    ax.set_ylabel("Glucose")
+
+    
 def main():
     dataset = create_dataset()
     print(dataset.shape)
