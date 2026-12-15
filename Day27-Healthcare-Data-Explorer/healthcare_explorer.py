@@ -73,12 +73,26 @@ def plot_gender_vs_disease(ax, dataset):
     ax.set_xlabel("Gender")
     ax.set_ylabel("Number of Patients")
     ax.legend(title="Disease Status")
-    
-      
+
+def build_charts(dataset):
+    fig, axes = plt.subplots(2, 3, figsize=(17, 9))
+
+    plot_age_histogram(axes[0][0], dataset)
+    plot_disease_count(axes[0][1], dataset)
+    plot_bmi_boxplot(axes[0][2], dataset)
+    plot_age_vs_glucose(axes[1][0], dataset)
+    plot_gender_vs_disease(axes[1][1], dataset)
+    axes[1][2].axis("off")          
+
+    fig.suptitle("Healthcare Data Explorer", fontsize=16, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    return fig
+
+
 def main():
     dataset = create_dataset()
-    print(dataset.shape)
-    print(dataset.head())
+    build_charts(dataset)
+    plt.show()
 
 
 main()
