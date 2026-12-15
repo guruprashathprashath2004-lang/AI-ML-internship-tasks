@@ -89,6 +89,40 @@ def build_charts(dataset):
     return fig
 
 
+def show_analysis(dataset):
+    print("\n|==== ANALYSIS ====|\n")
+
+    # 1. Which age group has more patients?
+    groups = pd.cut(dataset["Age"], bins=[17, 30, 45, 60, 100],
+                    labels=["18-30", "31-45", "46-60", "60+"])
+    counts = groups.value_counts().sort_index()
+    print("Patients per age group:")
+    print(counts)
+    print(f"-> Most patients: {counts.idxmax()}")
+
+    # 2. Which group has higher BMI?
+    bmi_mean = dataset.groupby("Disease_Status")["BMI"].mean().round(2)
+    print("\nAverage BMI by disease status:")
+    print(bmi_mean)
+    print(f"-> Higher BMI group: Disease = {bmi_mean.idxmax()}")
+
+    # 3. Outliers (IQR)
+    q1 = dataset["BMI"].quantile(0.25)
+    q3 = dataset["BMI"].quantile(0.75)
+    iqr = q3 - q1
+    lower, upper = q1 - 1.5 * iqr, q3 + 1.5 * iqr
+    outliers = dataset[(dataset["BMI"] < lower) | (dataset["BMI"] > upper)]
+    print(f"\nBMI normal range: {lower:.1f} to {upper:.1f}")
+    print(f"BMI outliers found: {len(outliers)}")
+
+    # 4. Variables related to disease status
+    data = dataset.copy()
+    data["Disease_Number"] = (data["Disease_Status"] == "Yes").astype(int)
+    related = data.select_dtypes("number").corr()["Disease_Number"].drop("Disease_Number")
+    print("\nCorrelation with disease status:")
+    print(related.round(2).sort_values(ascending=False))
+    
+
 def main():
     dataset = create_dataset()
     build_charts(dataset)
