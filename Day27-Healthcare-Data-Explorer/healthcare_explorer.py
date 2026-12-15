@@ -36,6 +36,21 @@ def create_dataset():
     })
 
 
+def plot_age_histogram(ax, dataset):
+    sns.histplot(data=dataset, x="Age", bins=20, kde=True, color="steelblue", ax=ax)
+    ax.set_title("Age Distribution", fontweight="bold")
+    ax.set_xlabel("Age")
+    ax.set_ylabel("Number of Patients")
+
+
+def plot_disease_count(ax, dataset):
+    sns.countplot(data=dataset, x="Disease_Status", hue="Disease_Status",
+                  palette=COLORS, legend=False, ax=ax)
+    ax.set_title("Disease Count", fontweight="bold")
+    ax.set_xlabel("Disease Status")
+    ax.set_ylabel("Number of Patients")
+    
+
 def main():
     dataset = create_dataset()
     print(dataset.shape)
