@@ -137,8 +137,16 @@ def plot_correlation(dataset):
 
 def main():
     dataset = create_dataset()
-    build_charts(dataset)
-    plt.show()
+    show_analysis(dataset)
+
+    dashboard = build_charts(dataset)
+    heatmap = plot_correlation(dataset)
+
+    dashboard.savefig("healthcare_dashboard.png", dpi=150, bbox_inches="tight")
+    heatmap.savefig("correlation_heatmap.png", dpi=150, bbox_inches="tight")
+    print("\nCharts saved as PNG files.")
+
+    plt.show()     
 
 
 main()
