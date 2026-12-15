@@ -66,7 +66,15 @@ def plot_age_vs_glucose(ax, dataset):
     ax.set_xlabel("Age")
     ax.set_ylabel("Glucose")
 
+
+def plot_gender_vs_disease(ax, dataset):
+    sns.countplot(data=dataset, x="Gender", hue="Disease_Status", palette=COLORS, ax=ax)
+    ax.set_title("Gender vs Disease Status", fontweight="bold")
+    ax.set_xlabel("Gender")
+    ax.set_ylabel("Number of Patients")
+    ax.legend(title="Disease Status")
     
+      
 def main():
     dataset = create_dataset()
     print(dataset.shape)
