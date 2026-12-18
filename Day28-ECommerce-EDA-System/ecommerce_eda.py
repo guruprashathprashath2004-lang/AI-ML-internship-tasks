@@ -86,8 +86,23 @@ def plot_category_count(ax, dataset):
     ax.set_title("Transactions per Category", fontweight="bold")
     ax.set_xlabel("Category")
     ax.set_ylabel("Number of Transactions")
+
+
+def plot_price_vs_rating(ax, dataset):
+    sns.scatterplot(data=dataset, x="Price", y="Rating", alpha=0.3, s=15, ax=ax)
+    ax.set_title("Price vs Rating", fontweight="bold")
+    ax.set_xlabel("Price")
+    ax.set_ylabel("Rating")
+
+
+def plot_revenue_boxplot(ax, dataset):
+    sns.boxplot(data=dataset, x="Category", y="Revenue", hue="Category",
+                legend=False, ax=ax)
+    ax.set_title("Revenue by Category (Box Plot)", fontweight="bold")
+    ax.set_xlabel("Category")
+    ax.set_ylabel("Revenue")
     
-      
+       
 def main():
     dataset = create_dataset()
     print(dataset.shape)
