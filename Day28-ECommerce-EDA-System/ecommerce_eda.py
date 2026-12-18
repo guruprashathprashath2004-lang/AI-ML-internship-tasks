@@ -140,6 +140,34 @@ def plot_pairplot(dataset):
     return grid.figure
 
 
+def show_insights(dataset):
+    print("\n|==== EDA INSIGHTS ====|\n")
+
+    # Distribution
+    mean = dataset["Revenue"].mean()
+    median = dataset["Revenue"].median()
+    shape = "right skewed" if mean > median else "not right skewed"
+    print(f"Revenue mean {mean:,.2f}, median {median:,.2f} -> {shape}")
+
+    # Category comparison
+    by_category = dataset.groupby("Category")["Revenue"].sum()
+    print(f"Highest revenue category : {by_category.idxmax()} ({by_category.max():,.2f})")
+
+    # Outliers (IQR)
+    q1 = dataset["Revenue"].quantile(0.25)
+    q3 = dataset["Revenue"].quantile(0.75)
+    iqr = q3 - q1
+    upper = q3 + 1.5 * iqr
+    outliers = dataset[dataset["Revenue"] > upper]
+    print(f"Revenue outliers (> {upper:,.2f}) : {len(outliers)}")
+
+    # Correlation: strongest pair
+    corr = dataset.select_dtypes("number").corr()
+    pairs = corr.where(np.triu(np.ones(corr.shape, dtype=bool), k=1)).stack()
+    strongest = pairs.abs().idxmax()
+    print(f"Strongest correlation    : {strongest[0]} vs {strongest[1]} ({pairs[strongest]:.2f})")
+
+    
 def main():
     dataset = create_dataset()
     build_dashboard(dataset)
