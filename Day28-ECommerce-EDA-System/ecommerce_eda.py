@@ -167,11 +167,21 @@ def show_insights(dataset):
     strongest = pairs.abs().idxmax()
     print(f"Strongest correlation    : {strongest[0]} vs {strongest[1]} ({pairs[strongest]:.2f})")
 
-    
+
 def main():
     dataset = create_dataset()
-    build_dashboard(dataset)
-    plt.show()
+    show_insights(dataset)
+
+    dashboard = build_dashboard(dataset)
+    heatmap = plot_correlation(dataset)
+    pairplot = plot_pairplot(dataset)
+
+    dashboard.savefig("eda_dashboard.png", dpi=150, bbox_inches="tight")
+    heatmap.savefig("correlation_heatmap.png", dpi=150, bbox_inches="tight")
+    pairplot.savefig("pair_plot.png", dpi=150, bbox_inches="tight")
+    print("\nCharts saved as PNG files.")
+
+    plt.show()  
 
 
 main()
