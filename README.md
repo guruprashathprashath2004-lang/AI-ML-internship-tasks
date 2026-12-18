@@ -299,3 +299,13 @@ Healthcare Data Explorer with Seaborn, Matplotlib and Pandas (1,000 patient reco
 **Charts:** Age histogram, disease count plot, BMI box plot by disease status,
 age vs glucose scatter plot, gender vs disease count plot. Bonus: correlation heatmap.
 **Analysis:** age group with most patients, BMI comparison, outliers (IQR), variables related to disease.
+
+## Day 28: Statistical Visualization and Heatmaps
+E-Commerce EDA System with Seaborn, Matplotlib and Pandas (5,000 transactions).
+
+**Run:** `python Day28-ECommerce-EDA-System/ecommerce_eda.py`
+**Requires:** `pip install seaborn matplotlib pandas numpy`
+
+**Charts:** Revenue distribution, category comparison, price vs rating scatter, revenue box plot,
+customer age distribution, category count plot, correlation heatmap, pair plot.
+**Insights:** revenue skew, top category, outliers (IQR), strongest correlation.
