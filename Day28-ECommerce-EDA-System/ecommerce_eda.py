@@ -68,7 +68,26 @@ def plot_age_distribution(ax, dataset):
     ax.set_xlabel("Customer Age")
     ax.set_ylabel("Number of Customers")
 
+
+def plot_category_comparison(ax, dataset):
+    by_category = dataset.groupby("Category")["Revenue"].sum().reset_index()
+    by_category = by_category.sort_values("Revenue", ascending=False)
+    sns.barplot(data=by_category, x="Category", y="Revenue", hue="Category",
+                legend=False, ax=ax)
+    ax.set_title("Total Revenue by Category", fontweight="bold")
+    ax.set_xlabel("Category")
+    ax.set_ylabel("Total Revenue")
+
+
+def plot_category_count(ax, dataset):
+    order = dataset["Category"].value_counts().index
+    sns.countplot(data=dataset, x="Category", order=order, hue="Category",
+                  legend=False, ax=ax)
+    ax.set_title("Transactions per Category", fontweight="bold")
+    ax.set_xlabel("Category")
+    ax.set_ylabel("Number of Transactions")
     
+      
 def main():
     dataset = create_dataset()
     print(dataset.shape)
