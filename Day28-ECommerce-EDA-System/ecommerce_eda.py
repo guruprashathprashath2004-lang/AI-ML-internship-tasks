@@ -1,0 +1,64 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+NUM_TRANSACTIONS = 5000
+CITIES = ["Colombo", "Kandy", "Galle", "Jaffna", "Kurunegala"]
+
+# Product: [Category, minimum price, maximum price]
+PRODUCTS = {
+    "Laptop": ["Electronics", 90000, 250000],
+    "Smartphone": ["Electronics", 40000, 180000],
+    "Headphones": ["Electronics", 3000, 25000],
+    "T-Shirt": ["Fashion", 1500, 5000],
+    "Jeans": ["Fashion", 3000, 9000],
+    "Rice 5kg": ["Groceries", 1200, 1800],
+    "Tea Packet": ["Groceries", 500, 900],
+    "Sofa": ["Home", 40000, 120000],
+    "Lamp": ["Home", 2000, 9000],
+    "Notebook": ["Stationery", 200, 600],
+    "Backpack": ["Stationery", 3000, 8000],
+}
+
+
+def create_dataset():
+    np.random.seed(42)  
+    n = NUM_TRANSACTIONS
+
+    product_names = list(PRODUCTS.keys())
+    products = np.random.choice(product_names, n)
+    categories = [PRODUCTS[p][0] for p in products]
+    price = np.array([np.random.randint(PRODUCTS[p][1], PRODUCTS[p][2] + 1) for p in products])
+
+    quantity = np.random.randint(1, 8, n)
+    discount = np.random.choice([0, 5, 10, 15, 20, 25], n)
+    revenue = np.round(price * quantity * (1 - discount / 100), 2)
+
+    rating = np.clip(3.2 + discount * 0.03 + np.random.normal(0, 0.6, n), 1, 5).round(1)
+
+    outlier_rows = np.random.choice(n, 10, replace=False)
+    quantity[outlier_rows] = quantity[outlier_rows] * 12
+    revenue = np.round(price * quantity * (1 - discount / 100), 2)
+
+    return pd.DataFrame({
+        "Customer_Age": np.random.randint(18, 71, n),
+        "Gender": np.random.choice(["Male", "Female"], n),
+        "Product": products,
+        "Category": categories,
+        "Price": price,
+        "Quantity": quantity,
+        "Revenue": revenue,
+        "Discount": discount,
+        "Rating": rating,
+        "City": np.random.choice(CITIES, n),
+    })
+
+
+def main():
+    dataset = create_dataset()
+    print(dataset.shape)
+    print(dataset.head())
+
+
+main()
