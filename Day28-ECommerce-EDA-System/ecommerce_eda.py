@@ -131,6 +131,15 @@ def plot_correlation(dataset):
     return fig
 
 
+def plot_pairplot(dataset):
+    columns = ["Price", "Quantity", "Revenue", "Rating"]
+    sample = dataset.sample(500, random_state=42)        # 5000 rows slow, so 500
+
+    grid = sns.pairplot(sample[columns], plot_kws={"alpha": 0.4, "s": 15})
+    grid.figure.suptitle("Pair Plot of Selected Features", y=1.02)
+    return grid.figure
+
+
 def main():
     dataset = create_dataset()
     build_dashboard(dataset)
