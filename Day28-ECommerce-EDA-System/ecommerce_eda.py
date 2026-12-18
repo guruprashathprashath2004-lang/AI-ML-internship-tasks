@@ -101,12 +101,30 @@ def plot_revenue_boxplot(ax, dataset):
     ax.set_title("Revenue by Category (Box Plot)", fontweight="bold")
     ax.set_xlabel("Category")
     ax.set_ylabel("Revenue")
-    
-       
+
+
+def build_dashboard(dataset):
+    fig, axes = plt.subplots(2, 3, figsize=(18, 10))
+
+    plot_revenue_distribution(axes[0][0], dataset)
+    plot_category_comparison(axes[0][1], dataset)
+    plot_price_vs_rating(axes[0][2], dataset)
+    plot_revenue_boxplot(axes[1][0], dataset)
+    plot_age_distribution(axes[1][1], dataset)
+    plot_category_count(axes[1][2], dataset)
+
+    for ax in axes.flatten():
+        ax.tick_params(axis="x", rotation=30)
+
+    fig.suptitle("E-Commerce EDA Dashboard", fontsize=16, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    return fig
+
+
 def main():
     dataset = create_dataset()
-    print(dataset.shape)
-    print(dataset.head())
+    build_dashboard(dataset)
+    plt.show()
 
 
 main()
