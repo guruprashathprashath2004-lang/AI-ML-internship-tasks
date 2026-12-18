@@ -55,6 +55,20 @@ def create_dataset():
     })
 
 
+def plot_revenue_distribution(ax, dataset):
+    sns.histplot(data=dataset, x="Revenue", bins=40, kde=True, color="steelblue", ax=ax)
+    ax.set_title("Revenue Distribution", fontweight="bold")
+    ax.set_xlabel("Revenue")
+    ax.set_ylabel("Number of Transactions")
+
+
+def plot_age_distribution(ax, dataset):
+    sns.histplot(data=dataset, x="Customer_Age", bins=20, kde=True, color="seagreen", ax=ax)
+    ax.set_title("Customer Age Distribution", fontweight="bold")
+    ax.set_xlabel("Customer Age")
+    ax.set_ylabel("Number of Customers")
+
+    
 def main():
     dataset = create_dataset()
     print(dataset.shape)
