@@ -121,6 +121,16 @@ def build_dashboard(dataset):
     return fig
 
 
+def plot_correlation(dataset):
+    corr = dataset.select_dtypes("number").corr()
+
+    fig, ax = plt.subplots(figsize=(8, 6))
+    sns.heatmap(corr, annot=True, fmt=".2f", cmap="coolwarm", vmin=-1, vmax=1, ax=ax)
+    ax.set_title("Numerical Feature Correlation Heatmap", fontweight="bold")
+    fig.tight_layout()
+    return fig
+
+
 def main():
     dataset = create_dataset()
     build_dashboard(dataset)
