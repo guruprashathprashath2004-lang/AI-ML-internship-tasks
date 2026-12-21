@@ -309,3 +309,12 @@ E-Commerce EDA System with Seaborn, Matplotlib and Pandas (5,000 transactions).
 **Charts:** Revenue distribution, category comparison, price vs rating scatter, revenue box plot,
 customer age distribution, category count plot, correlation heatmap, pair plot.
 **Insights:** revenue skew, top category, outliers (IQR), strongest correlation.
+
+## Day 29: Complete Visualization and EDA Project
+Customer Churn EDA Dashboard with Pandas, Matplotlib and Seaborn (5,000+ customers, 12 columns).
+
+**Run:** `python Day29-Churn-EDA-Dashboard/eda_dashboard.py`
+**Requires:** `pip install seaborn matplotlib pandas numpy`
+
+**Parts:** dataset understanding, univariate, bivariate, multivariate (heatmap, pair plot),
+outlier analysis with decisions, 16 insights, ML preparation (X and y).

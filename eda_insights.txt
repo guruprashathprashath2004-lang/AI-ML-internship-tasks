@@ -1,0 +1,16 @@
+Insight 1: The cleaned dataset has 5000 customers and 13 columns.
+Insight 2: The raw data had 100 duplicate customers and 375 missing values, all fixed during cleaning.
+Insight 3: The overall churn rate is 21.4% (1070 customers left, 3930 stayed).
+Insight 4: Month-To-Month contracts have the highest churn rate (46.7%).
+Insight 5: Two Year contracts have the lowest churn rate (5.7%), about 8.2 times lower.
+Insight 6: One Year is the most common contract type (33.9% of customers).
+Insight 7: Kandy has the highest churn rate among cities (22.6%), Colombo the lowest (20.7%).
+Insight 8: Churned customers make 5.00 support calls on average versus 4.97 for customers who stayed.
+Insight 9: Average tenure is 25.9 months for churned customers and 25.4 months for the rest.
+Insight 10: Average monthly charges are 85.01 for churned customers and 84.51 for the rest.
+Insight 11: Bank Transfer is the most used payment method (34.2%).
+Insight 12: Customer age has mean 44.0 and median 44.0, so the age distribution is fairly symmetric.
+Insight 13: Total charges have mean 2,149 against median 1,739, which points to a right skew.
+Insight 14: Tenure has the strongest correlation with churn (0.01), still a weak relationship.
+Insight 15: Tenure and Total_Charges are the most correlated features (0.74), so one of them may be redundant.
+Insight 16: Gender split: Male customers are the majority (50.9%).
