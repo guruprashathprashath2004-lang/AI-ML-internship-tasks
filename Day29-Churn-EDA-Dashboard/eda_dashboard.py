@@ -130,6 +130,22 @@ def plot_bivariate(dataset):
     return fig
 
 
+def plot_multivariate(dataset):
+    corr = dataset[NUMBER_COLUMNS + ["Churn_Number"]].corr()
+
+    fig, ax = plt.subplots(figsize=(9, 7))
+    sns.heatmap(corr, annot=True, fmt=".2f", cmap="coolwarm", vmin=-1, vmax=1, ax=ax)
+    ax.set_title("Correlation Heatmap (with Churn)", fontweight="bold")
+    fig.tight_layout()
+
+    columns = ["Tenure", "Monthly_Charges", "Support_Calls", "Internet_Usage", TARGET]
+    sample = dataset.sample(500, random_state=42)
+    grid = sns.pairplot(sample[columns], hue=TARGET, plot_kws={"alpha": 0.5, "s": 15})
+    grid.figure.suptitle("Pair Plot of Selected Features", y=1.02)
+
+    return fig, grid.figure
+
+
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
