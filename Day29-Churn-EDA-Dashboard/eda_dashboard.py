@@ -100,6 +100,36 @@ def plot_univariate(dataset):
     return figures
 
 
+def plot_bivariate(dataset):
+    fig, axes = plt.subplots(2, 3, figsize=(17, 9))
+
+    # Target vs numeric features
+    for ax, column in zip(axes[0], ["Tenure", "Monthly_Charges", "Support_Calls"]):
+        sns.boxplot(data=dataset, x=TARGET, y=column, hue=TARGET, legend=False, ax=ax)
+        ax.set_title(f"{column} by Churn", fontweight="bold")
+
+    # Target vs category
+    sns.countplot(data=dataset, x="Contract_Type", hue=TARGET, ax=axes[1][0])
+    axes[1][0].set_title("Contract Type vs Churn", fontweight="bold")
+    axes[1][0].set_ylabel("Customers")
+
+    # Churn rate by city (bar plot)
+    rate = (dataset.groupby("City")["Churn_Number"].mean() * 100).reset_index()
+    sns.barplot(data=rate, x="City", y="Churn_Number", hue="City", legend=False, ax=axes[1][1])
+    axes[1][1].set_title("Churn Rate % by City", fontweight="bold")
+    axes[1][1].set_ylabel("Churn Rate %")
+
+    # Number vs number
+    sample = dataset.sample(1000, random_state=42)
+    sns.scatterplot(data=sample, x="Tenure", y="Monthly_Charges", hue=TARGET,
+                    alpha=0.5, s=20, ax=axes[1][2])
+    axes[1][2].set_title("Tenure vs Monthly Charges", fontweight="bold")
+
+    fig.suptitle("Bivariate Analysis", fontsize=15, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    return fig
+
+
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
