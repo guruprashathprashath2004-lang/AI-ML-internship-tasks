@@ -171,7 +171,46 @@ def analyze_outliers(dataset):
         print(f"{column:<16} range {lower:>10,.1f} to {upper:>10,.1f} | outliers {len(outliers):>4} | {shape}")
         print(f"{'':<16} Decision: {decision} - {reason}")
 
-        
+
+def generate_insights(dataset, missing_before, duplicates_before):
+    insights = []
+    churn_rate = dataset["Churn_Number"].mean() * 100
+    churned = dataset[dataset["Churn_Number"] == 1]
+    stayed = dataset[dataset["Churn_Number"] == 0]
+
+    by_contract = dataset.groupby("Contract_Type")["Churn_Number"].mean() * 100
+    by_city = dataset.groupby("City")["Churn_Number"].mean() * 100
+    share = dataset["Contract_Type"].value_counts(normalize=True) * 100
+    corr = dataset[NUMBER_COLUMNS + ["Churn_Number"]].corr()
+    with_churn = corr["Churn_Number"].drop("Churn_Number")
+
+    features = corr.drop(index="Churn_Number", columns="Churn_Number")
+    pairs = features.where(np.triu(np.ones(features.shape, dtype=bool), k=1)).stack()
+    top_pair = pairs.abs().idxmax()
+
+    insights.append(f"The cleaned dataset has {len(dataset)} customers and {dataset.shape[1]} columns.")
+    insights.append(f"The raw data had {duplicates_before} duplicate customers and {missing_before} missing values, all fixed during cleaning.")
+    insights.append(f"The overall churn rate is {churn_rate:.1f}% ({len(churned)} customers left, {len(stayed)} stayed).")
+    insights.append(f"{by_contract.idxmax()} contracts have the highest churn rate ({by_contract.max():.1f}%).")
+    insights.append(f"{by_contract.idxmin()} contracts have the lowest churn rate ({by_contract.min():.1f}%), about {by_contract.max() / by_contract.min():.1f} times lower.")
+    insights.append(f"{share.idxmax()} is the most common contract type ({share.max():.1f}% of customers).")
+    insights.append(f"{by_city.idxmax()} has the highest churn rate among cities ({by_city.max():.1f}%), {by_city.idxmin()} the lowest ({by_city.min():.1f}%).")
+    insights.append(f"Churned customers make {churned['Support_Calls'].mean():.2f} support calls on average versus {stayed['Support_Calls'].mean():.2f} for customers who stayed.")
+    insights.append(f"Average tenure is {churned['Tenure'].mean():.1f} months for churned customers and {stayed['Tenure'].mean():.1f} months for the rest.")
+    insights.append(f"Average monthly charges are {churned['Monthly_Charges'].mean():.2f} for churned customers and {stayed['Monthly_Charges'].mean():.2f} for the rest.")
+    insights.append(f"{dataset['Payment_Method'].mode()[0]} is the most used payment method ({dataset['Payment_Method'].value_counts(normalize=True).max() * 100:.1f}%).")
+    insights.append(f"Customer age has mean {dataset['Age'].mean():.1f} and median {dataset['Age'].median():.1f}, so the age distribution is {'right skewed' if dataset['Age'].mean() > dataset['Age'].median() * 1.05 else 'fairly symmetric'}.")
+    insights.append(f"Total charges have mean {dataset['Total_Charges'].mean():,.0f} against median {dataset['Total_Charges'].median():,.0f}, which points to a right skew.")
+    insights.append(f"{with_churn.abs().idxmax()} has the strongest correlation with churn ({with_churn[with_churn.abs().idxmax()]:.2f}), still a {'weak' if abs(with_churn).max() < 0.3 else 'moderate or strong'} relationship.")
+    insights.append(f"{top_pair[0]} and {top_pair[1]} are the most correlated features ({pairs[top_pair]:.2f}), so one of them may be redundant.")
+    insights.append(f"Gender split: {dataset['Gender'].value_counts(normalize=True).idxmax()} customers are the majority ({dataset['Gender'].value_counts(normalize=True).max() * 100:.1f}%).")
+
+    print("\n|==== PART 6: FINAL EDA REPORT (INSIGHTS) ====|\n")
+    for number, text in enumerate(insights, start=1):
+        print(f"Insight {number}: {text}")
+    return insights
+
+     
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
