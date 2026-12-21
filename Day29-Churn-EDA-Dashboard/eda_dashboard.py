@@ -227,14 +227,34 @@ def prepare_for_ml(dataset):
     if corr.loc["Tenure", "Total_Charges"] > 0.7:
         print("\nNote: Total_Charges is strongly related to Tenure and Monthly_Charges, so it may be redundant.")
 
-        
+
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
         return
+
     missing_before, duplicates_before = understand_dataset(raw)
     dataset = clean_dataset(raw)
-    print(f"\nAfter cleaning: {dataset.shape}, missing = {dataset.isna().sum().sum()}")
+
+    figures = plot_univariate(dataset)
+    figures["bivariate_analysis.png"] = plot_bivariate(dataset)
+    heatmap, pairplot = plot_multivariate(dataset)
+    figures["correlation_heatmap.png"] = heatmap
+    figures["pair_plot.png"] = pairplot
+
+    analyze_outliers(dataset)
+    insights = generate_insights(dataset, missing_before, duplicates_before)
+    prepare_for_ml(dataset)
+
+    with open("eda_insights.txt", "w", encoding="utf-8") as file:
+        for number, text in enumerate(insights, start=1):
+            file.write(f"Insight {number}: {text}\n")
+
+    for filename, fig in figures.items():
+        fig.savefig(filename, dpi=130, bbox_inches="tight")
+    print("\nCharts saved as PNG files. Insights saved to eda_insights.txt")
+
+    plt.show()      
 
 
 main()
