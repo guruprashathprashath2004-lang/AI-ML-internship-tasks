@@ -62,6 +62,44 @@ def clean_dataset(raw):
     return dataset
 
 
+def plot_univariate(dataset):
+    figures = {}
+
+    # Histograms + KDE
+    fig, axes = plt.subplots(2, 3, figsize=(16, 8))
+    for ax, column in zip(axes.flatten(), NUMBER_COLUMNS):
+        sns.histplot(data=dataset, x=column, kde=True, color="steelblue", ax=ax)
+        ax.set_title(f"{column} Distribution", fontweight="bold")
+        ax.set_ylabel("Customers")
+    fig.suptitle("Univariate: Histograms and KDE", fontsize=15, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    figures["univariate_histograms.png"] = fig
+
+    # Count plots
+    fig, axes = plt.subplots(2, 3, figsize=(16, 8))
+    count_columns = TEXT_COLUMNS + [TARGET]
+    for ax, column in zip(axes.flatten(), count_columns):
+        sns.countplot(data=dataset, x=column, hue=column, legend=False, ax=ax)
+        ax.set_title(f"{column} Count", fontweight="bold")
+        ax.set_ylabel("Customers")
+        ax.tick_params(axis="x", rotation=20)
+    axes.flatten()[-1].axis("off")
+    fig.suptitle("Univariate: Count Plots", fontsize=15, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    figures["univariate_countplots.png"] = fig
+
+    # Box plots
+    fig, axes = plt.subplots(2, 3, figsize=(16, 8))
+    for ax, column in zip(axes.flatten(), NUMBER_COLUMNS):
+        sns.boxplot(data=dataset, y=column, color="lightcoral", ax=ax)
+        ax.set_title(f"{column} Box Plot", fontweight="bold")
+    fig.suptitle("Univariate: Box Plots", fontsize=15, fontweight="bold")
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    figures["univariate_boxplots.png"] = fig
+
+    return figures
+
+
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
