@@ -210,7 +210,24 @@ def generate_insights(dataset, missing_before, duplicates_before):
         print(f"Insight {number}: {text}")
     return insights
 
-     
+
+def prepare_for_ml(dataset):
+    features = [c for c in dataset.columns if c not in [ID_COLUMN, TARGET, "Churn_Number"]]
+    numeric = [c for c in features if c in NUMBER_COLUMNS]
+    categorical = [c for c in features if c in TEXT_COLUMNS]
+
+    print("\n|==== PART 7: ML PREPARATION ====|\n")
+    print("Potential features X:")
+    print("  Numerical  :", numeric)
+    print("  Categorical:", categorical, "(need get_dummies)")
+    print("Target y     :", TARGET)
+    print("Dropped      :", ID_COLUMN, "(identifier, no pattern)")
+
+    corr = dataset[NUMBER_COLUMNS].corr()
+    if corr.loc["Tenure", "Total_Charges"] > 0.7:
+        print("\nNote: Total_Charges is strongly related to Tenure and Monthly_Charges, so it may be redundant.")
+
+        
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
