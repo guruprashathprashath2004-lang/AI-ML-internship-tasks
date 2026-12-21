@@ -10,6 +10,14 @@ ID_COLUMN = "Customer_ID"
 TEXT_COLUMNS = ["Gender", "City", "Contract_Type", "Payment_Method"]
 NUMBER_COLUMNS = ["Age", "Tenure", "Monthly_Charges", "Total_Charges",
                   "Support_Calls", "Internet_Usage"]
+OUTLIER_DECISIONS = {
+    "Age": ["Kept", "Real customer ages, invalid ages were already fixed"],
+    "Tenure": ["Kept", "Tenure is limited to 1-72 months, so no real extreme values"],
+    "Monthly_Charges": ["Kept", "High charges are real premium plans"],
+    "Total_Charges": ["Transformed", "Right skewed because it grows with tenure, log transform helps"],
+    "Support_Calls": ["Kept", "Many calls can mean an unhappy customer, useful signal"],
+    "Internet_Usage": ["Kept", "Heavy users are valid customers"],
+}
 
 
 def load_dataset(filename):
@@ -146,6 +154,24 @@ def plot_multivariate(dataset):
     return fig, grid.figure
 
 
+def analyze_outliers(dataset):
+    print("\n|==== PART 5: OUTLIER ANALYSIS ====|\n")
+
+    for column in NUMBER_COLUMNS:
+        q1 = dataset[column].quantile(0.25)
+        q3 = dataset[column].quantile(0.75)
+        iqr = q3 - q1
+        lower, upper = q1 - 1.5 * iqr, q3 + 1.5 * iqr
+        outliers = dataset[(dataset[column] < lower) | (dataset[column] > upper)]
+
+        mean, median = dataset[column].mean(), dataset[column].median()
+        shape = "right skewed" if mean > median * 1.05 else "left skewed" if mean < median * 0.95 else "symmetric"
+        decision, reason = OUTLIER_DECISIONS[column]
+
+        print(f"{column:<16} range {lower:>10,.1f} to {upper:>10,.1f} | outliers {len(outliers):>4} | {shape}")
+        print(f"{'':<16} Decision: {decision} - {reason}")
+
+        
 def main():
     raw = load_dataset(RAW_FILE)
     if raw is None:
