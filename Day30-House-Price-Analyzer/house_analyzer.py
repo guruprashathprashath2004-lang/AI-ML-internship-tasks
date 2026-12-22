@@ -54,6 +54,31 @@ def check_relationship(dataset):
         value = dataset[column].corr(dataset["PRICE"])
         print(f"{column} vs Price : {value:>6.2f}")
 
+
+def show_report(dataset, outliers):
+    clean = dataset.drop(outliers.index)
+    corr_all = dataset["AREA(sq.ft)"].corr(dataset["PRICE"])
+    corr_clean = clean["AREA(sq.ft)"].corr(clean["PRICE"])
+
+    print("\n" + "=" * 50)
+    print("   HOUSE PRICE RELATIONSHIP REPORT")
+    print("=" * 50)
+    print("Feature  : Area (sq.ft)")
+    print("Target   : Price")
+    print(f"Relationship : Positive (correlation {corr_all:.2f} with outliers, {corr_clean:.2f} without)")
+    print(f"Possible Outliers : House IDs {outliers['HOUSE_ID'].tolist()}")
+    suitable = "Yes" if corr_clean >= 0.7 else "Not sure"
+    print(f"Is Linear Regression Suitable? {suitable}")
+    print("Reason: Points follow a straight upward trend, a few outliers are far from the line.")
+
+    print("\nTerms:")
+    print("Feature               : input column used to predict (Area)")
+    print("Target                : value we want to predict (Price)")
+    print("Positive relationship : when X increases, Y increases (Area and Price)")
+    print("Negative relationship : when X increases, Y decreases (Age and Price)")
+    print("Outlier               : a point far away from the general pattern")
+
+
 def main():
     dataset = load_dataset(DEFAULT_FILE)
 
@@ -62,5 +87,7 @@ def main():
 
     outliers = find_outliers(dataset)
     check_relationship(dataset)
+
+    show_report(dataset, outliers)
 
 main()
