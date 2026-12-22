@@ -19,6 +19,7 @@ def load_dataset(filename):
 
 
 def plot_area_vs_price(dataset):
+
     fig, ax = plt.subplots(figsize = (9, 6))
     ax.scatter(dataset["AREA(sq.ft)"], dataset["PRICE"], s=25, alpha=0.7, color="steelblue", label="Houses")
     ax.set_title("AREA vs PRICE", fontweight="bold")
@@ -48,6 +49,7 @@ def find_outliers(dataset):
 
 
 def check_relationship(dataset):
+
     print()
     print("|==== RELATIONSHIP CHECK ====|\n".center(50))
     for column in ["AREA(sq.ft)", "BEDROOMS", "BATHROOMS", "AGE"]:
@@ -56,6 +58,7 @@ def check_relationship(dataset):
 
 
 def show_report(dataset, outliers):
+
     clean = dataset.drop(outliers.index)
     corr_all = dataset["AREA(sq.ft)"].corr(dataset["PRICE"])
     corr_clean = clean["AREA(sq.ft)"].corr(clean["PRICE"])
@@ -79,7 +82,29 @@ def show_report(dataset, outliers):
     print("Outlier               : a point far away from the general pattern")
 
 
+def add_manual_line(ax, dataset, outliers):
+    clean = dataset.drop(outliers.index)
+
+    x1, x2 = 800, 3200
+    y1 = clean.loc[(clean["AREA(sq.ft)"] - x1).abs().idxmin(), "PRICE"]
+    y2 = clean.loc[(clean["AREA(sq.ft)"] - x2).abs().idxmin(), "PRICE"]
+    m = (y2 - y1) / (x2 - x1)
+    c = y1 - m * x1
+    ax.plot([x1, x2], [m * x1 + c, m * x2 + c], color="red", linewidth=2, label="Manual line")
+
+    # Compare: least squares line
+    best_m, best_c = np.polyfit(clean["AREA(sq.ft)"], clean["PRICE"], 1)
+    ax.plot([x1, x2], [best_m * x1 + best_c, best_m * x2 + best_c],
+            color="green", linestyle="--", linewidth=2, label="Best-fit line")
+
+    ax.legend()
+    print("\n|==== REGRESSION LINES ====|\n")
+    print(f"Manual line   : Price = {m:.1f} x Area + {c:,.0f}")
+    print(f"Best-fit line : Price = {best_m:.1f} x Area + {best_c:,.0f}")
+    print("Discussion: if both lines are close, the manual estimate fits the data well.")
+
 def main():
+
     dataset = load_dataset(DEFAULT_FILE)
 
     fig, ax = plot_area_vs_price(dataset)
@@ -89,5 +114,6 @@ def main():
     check_relationship(dataset)
 
     show_report(dataset, outliers)
+    add_manual_line(ax, dataset, outliers)
 
 main()
