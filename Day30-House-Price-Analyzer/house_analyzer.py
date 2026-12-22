@@ -30,11 +30,37 @@ def plot_area_vs_price(dataset):
     return fig, ax
 
 
+def find_outliers(dataset):
+    
+    ratio = dataset["PRICE"] / dataset["AREA(sq.ft)"]
+    q1 = ratio.quantile(0.25)
+    q3 = ratio.quantile(0.75)
+    iqr = q3 - q1
+    lower, upper = q1 - 1.5 * iqr, q3 - 1.5 * iqr
+
+    outliers = dataset[(ratio < lower) | (ratio > upper)]
+    print()
+    print("|==== POSSIBLE OUTLIERS ====|\n".center(50))
+    print(f"Normal price for sq.ft range : {lower:,.1f} to {upper:,.1f}")
+    print(f"Outliers found : {len(outliers)}\n")
+    print(outliers.to_string(index=False))
+    return outliers
+
+
+def check_relationship(dataset):
+    print()
+    print("|==== RELATIONSHIP CHECK ====|\n".center(50))
+    for column in ["AREA(sq.ft)", "BEDROOMS", "BATHROOMS", "AGE"]:
+        value = dataset[column].corr(dataset["PRICE"])
+        print(f"{column} vs Price : {value:>6.2f}")
+
 def main():
     dataset = load_dataset(DEFAULT_FILE)
-    print(dataset.head().to_string())
 
     fig, ax = plot_area_vs_price(dataset)
     plt.show()
+
+    outliers = find_outliers(dataset)
+    check_relationship(dataset)
 
 main()
