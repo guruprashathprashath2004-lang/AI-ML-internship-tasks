@@ -318,3 +318,12 @@ Customer Churn EDA Dashboard with Pandas, Matplotlib and Seaborn (5,000+ custome
 
 **Parts:** dataset understanding, univariate, bivariate, multivariate (heatmap, pair plot),
 outlier analysis with decisions, 16 insights, ML preparation (X and y).
+
+## Day 30: Linear Regression Concept and Intuition
+House Price Relationship Analyzer with Pandas and Matplotlib (100 houses).
+
+**Run:** `python Day30-House-Price-Analyzer/house_analyzer.py`
+**Requires:** `pip install pandas numpy matplotlib`
+
+**Report:** feature (Area), target (Price), relationship, possible outliers,
+is linear regression suitable and why. Bonus: manual regression line vs best-fit line.
