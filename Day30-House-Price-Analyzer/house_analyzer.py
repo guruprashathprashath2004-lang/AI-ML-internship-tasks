@@ -104,16 +104,19 @@ def add_manual_line(ax, dataset, outliers):
     print("Discussion: if both lines are close, the manual estimate fits the data well.")
 
 def main():
-
     dataset = load_dataset(DEFAULT_FILE)
-
-    fig, ax = plot_area_vs_price(dataset)
-    plt.show()
-
     outliers = find_outliers(dataset)
     check_relationship(dataset)
-
     show_report(dataset, outliers)
+
+    fig, ax = plot_area_vs_price(dataset)
+    ax.scatter(outliers["AREA(sq.ft)"], outliers["PRICE"], color="red", s=80,
+               facecolors="none", linewidths=2, label="Outliers")
     add_manual_line(ax, dataset, outliers)
+
+    fig.savefig("area_vs_price.png", dpi=150, bbox_inches="tight")
+    print("\nChart saved as area_vs_price.png")
+    plt.show()   
+
 
 main()
