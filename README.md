@@ -328,3 +328,13 @@ House Price Relationship Analyzer with Pandas and Matplotlib (100 houses).
 **Report:** feature (Area), target (Price), relationship, possible outliers,
 is linear regression suitable and why. Bonus: manual regression line vs best-fit line.
 
+## Day 31: Features, Target and Train/Test Split
+House Price Dataset Preparation Pipeline using Pandas and scikit-learn.
+
+**Run:** `python Day31-House-Data-Preparation/house_preparation.py`
+**Requires:** `pip install pandas scikit-learn`
+
+**Features:** Inspect the house dataset, separate the four input features (X) from
+the price target (y), split into 80/20 training and testing sets,
+bonus: compare record counts using a 70/30 split.
+
