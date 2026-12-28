@@ -2,6 +2,16 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day28-ECommerce-EDA-System")
 
 NUM_TRANSACTIONS = 5000
 CITIES = ["Colombo", "Kandy", "Galle", "Jaffna", "Kurunegala"]
@@ -176,9 +186,9 @@ def main():
     heatmap = plot_correlation(dataset)
     pairplot = plot_pairplot(dataset)
 
-    dashboard.savefig("eda_dashboard.png", dpi=150, bbox_inches="tight")
-    heatmap.savefig("correlation_heatmap.png", dpi=150, bbox_inches="tight")
-    pairplot.savefig("pair_plot.png", dpi=150, bbox_inches="tight")
+    dashboard.savefig(PROJECT_DIR / "eda_dashboard.png", dpi=150, bbox_inches="tight")
+    heatmap.savefig(PROJECT_DIR / "correlation_heatmap.png", dpi=150, bbox_inches="tight")
+    pairplot.savefig(PROJECT_DIR / "pair_plot.png", dpi=150, bbox_inches="tight")
     print("\nCharts saved as PNG files.")
 
     plt.show()  

@@ -2,9 +2,17 @@ import os
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
 
 
-DEFAULT_FILE = "house_data.csv"
+PROJECT_DIR = _project_directory("Day30-House-Price-Analyzer")
+DEFAULT_FILE = PROJECT_DIR / "house_data.csv"
 
  
 def load_dataset(filename):
@@ -114,7 +122,7 @@ def main():
                facecolors="none", linewidths=2, label="Outliers")
     add_manual_line(ax, dataset, outliers)
 
-    fig.savefig("area_vs_price.png", dpi=150, bbox_inches="tight")
+    fig.savefig(PROJECT_DIR / "area_vs_price.png", dpi=150, bbox_inches="tight")
     print("\nChart saved as area_vs_price.png")
     plt.show()   
 

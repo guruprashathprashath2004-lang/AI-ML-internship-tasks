@@ -1,6 +1,16 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day26-Business-KPI-Dashboard")
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -90,7 +100,7 @@ def main():
     print(f"Best-performing month (highest profit): {best_month}")
 
     fig = build_dashboard(dataset)
-    fig.savefig("kpi_dashboard.png", dpi=150, bbox_inches="tight")
+    fig.savefig(PROJECT_DIR / "kpi_dashboard.png", dpi=150, bbox_inches="tight")
     print("Dashboard saved as kpi_dashboard.png")
 
     plt.show()   

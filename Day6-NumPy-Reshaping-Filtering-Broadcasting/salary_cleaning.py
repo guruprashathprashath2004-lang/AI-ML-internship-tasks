@@ -1,4 +1,14 @@
 import numpy as np
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day6-NumPy-Reshaping-Filtering-Broadcasting")
 
 EMPLOYEE_NUM = 20
 HEADER = ["Employee ID", "Age", "Department", "Salary", "Experience", "Performance Score"]
@@ -148,7 +158,10 @@ def transpose_dataset(salary_dataset, title):
         print(f"{head:<18}: {values} ...")
     return transposed
 
-def save_cleaned_dataset(salary_dataset, filename="cleaned_employee_data.csv"):
+def save_cleaned_dataset(
+    salary_dataset,
+    filename=PROJECT_DIR / "cleaned_employee_data.csv",
+):
 
     numeric_data = salary_dataset.astype(float)    
 

@@ -1,10 +1,19 @@
 import pandas as pd
 import random
+from pathlib import Path
 
 random.seed(42)
 
 TOTAL_ORDERS = 100
-OUTPUT_FILE = "sales_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day15-CSV-Handling")
+OUTPUT_FILE = PROJECT_DIR / "sales_data.csv"
 
 HEADER = ["Order_ID", "Product", "Category", "Quantity", "Price", "Revenue", "City", "Date"]
 

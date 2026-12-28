@@ -2,11 +2,20 @@ import random
 from datetime import datetime
 
 import pandas as pd
+from pathlib import Path
 
 random.seed(42)
 
 NUM_ORDERS = 1000
-OUTPUT_FILE = "raw_orders.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day18-Data-Cleaning")
+OUTPUT_FILE = PROJECT_DIR / "raw_orders.csv"
 
 PRODUCTS = [
     ["Laptop", "Electronics", 150000],

@@ -1,6 +1,16 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day23-Student-Performance-Visualizer")
 
 SUBJECTS = ["Math", "Science", "Python", "AI"]
 NAMES = ["Dhanu", "Anu", "Kumar", "Nimal", "Kamal", "Sunil", "Anoma", "Priya", "Dilani", "Kasun",
@@ -105,10 +115,10 @@ def main():
     pie_fig = plot_pie_chart(df)
     top_fig = plot_top5(df)
 
-    line_fig.savefig("line_chart.png", dpi=150)
-    bar_fig.savefig("bar_chart.png", dpi=150)
-    pie_fig.savefig("pie_chart.png", dpi=150)
-    top_fig.savefig("top5_chart.png", dpi=150)
+    line_fig.savefig(PROJECT_DIR / "line_chart.png", dpi=150)
+    bar_fig.savefig(PROJECT_DIR / "bar_chart.png", dpi=150)
+    pie_fig.savefig(PROJECT_DIR / "pie_chart.png", dpi=150)
+    top_fig.savefig(PROJECT_DIR / "top5_chart.png", dpi=150)
     print("\nCharts saved as PNG files.")
 
     plt.show()         

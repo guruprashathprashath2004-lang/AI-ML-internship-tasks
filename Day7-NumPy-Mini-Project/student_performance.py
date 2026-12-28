@@ -1,4 +1,14 @@
 import numpy as np
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day7-NumPy-Mini-Project")
 
 RECORDS = 100
 HEADER = ["Student ID", "Age", "Study_Hours", "Attendance", "Math", "English", "Science"]
@@ -206,13 +216,13 @@ def save_dataset(student_performance, normalized):
 
     formats = ["%d", "%.1f", "%.1f", "%.1f", "%.2f", "%.2f", "%.2f"]
 
-    np.savetxt("processed_student_data.csv", student_performance, delimiter=",",
+    np.savetxt(PROJECT_DIR / "processed_student_data.csv", student_performance, delimiter=",",
                header=",".join(HEADER), comments="", fmt=formats)
-    np.save("processed_student_data.npy", student_performance)
-    np.savetxt("normalized_student_data.csv", normalized, delimiter=",",
+    np.save(PROJECT_DIR / "processed_student_data.npy", student_performance)
+    np.savetxt(PROJECT_DIR / "normalized_student_data.csv", normalized, delimiter=",",
                header=",".join(HEADER), comments="", fmt="%.4f")
 
-    reloaded = np.load("processed_student_data.npy")
+    reloaded = np.load(PROJECT_DIR / "processed_student_data.npy")
 
     print()
     print(f"|==== SAVE PROCESSED DATASET ====|\n".center(105))

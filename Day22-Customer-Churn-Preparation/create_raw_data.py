@@ -1,12 +1,21 @@
 import pandas as pd
 import numpy as np
 import random
+from pathlib import Path
 
 random.seed(42)
 np.random.seed(42)
 
 CUSTOMER_COUNT = 5000
-RAW_DATA_FILE = "raw_customer_file.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day22-Customer-Churn-Preparation")
+RAW_DATA_FILE = PROJECT_DIR / "raw_customer_file.csv"
 HEADER = ["Customer_ID", "Age", "Gender", "City", "Tenure", "Monthly_Charges", "Total_Charges", "Contract_Type", "Payment_Method", "Support_Calls", "Internet_Usage", "Churn"]
 
 def create_dataset():

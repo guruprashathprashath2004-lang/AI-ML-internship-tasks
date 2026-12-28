@@ -1,9 +1,18 @@
 import numpy as np
 import os
 from sentence_transformers import SentenceTransformer
+from pathlib import Path
 
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day11-Mini-Semantic-Search-Engine")
 MODEL_NAME = "all-MiniLM-L6-v2"
-EMBEDDINGS_FILE = "document_embeddings.npy"
+EMBEDDINGS_FILE = PROJECT_DIR / "document_embeddings.npy"
 TOP_N = 5
 CATEGORY_LIST = ["Python", "NumPy", "Pandas", "Machine Learning", "AI"]
 

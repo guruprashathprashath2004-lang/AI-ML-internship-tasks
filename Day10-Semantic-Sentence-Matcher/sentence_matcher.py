@@ -1,9 +1,18 @@
 import numpy as np
 from sentence_transformers import SentenceTransformer
 import os
+from pathlib import Path
 
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day10-Semantic-Sentence-Matcher")
 MODEL_NAME = "all-MiniLM-L6-v2"
-EMBEDDINGS_FILE = "sentence_embedding.npy"
+EMBEDDINGS_FILE = PROJECT_DIR / "sentence_embedding.npy"
 TOP_N = 5
 
 # Topic -> 6 sentences (5 topics x 6 = 30 sentences)

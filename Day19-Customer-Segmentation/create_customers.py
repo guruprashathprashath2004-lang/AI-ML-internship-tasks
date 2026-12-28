@@ -1,11 +1,20 @@
 import pandas as pd
 import numpy as np
 import random
+from pathlib import Path
 
 np.random.seed(42)
 
 CUSTOMER_COUNT = 1000
-OUTPUT_FILE = "customer_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day19-Customer-Segmentation")
+OUTPUT_FILE = PROJECT_DIR / "customer_data.csv"
 
 CITIES = ["Colombo", "Kandy", "Galle", "Jaffna", "Matara", "Kurunegala"]
 CATEGORIES = ["Electronics", "Fashion", "Groceries", "Books", "Home"]

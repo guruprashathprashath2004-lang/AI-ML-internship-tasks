@@ -1,7 +1,16 @@
 import os
 import pandas as pd
+from pathlib import Path
 
-DATA_FILE = "sales_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day21-Business-Intelligence-Report")
+DATA_FILE = PROJECT_DIR / "sales_data.csv"
 
 
 def load_csv_file(filename):
@@ -64,9 +73,9 @@ def final_summary(df, region_rep, product_rep):
 
 
 def export_reports(region_rep, product_rep, category_rep):
-    region_rep.to_csv("regional_report.csv")
-    product_rep.to_csv("product_report.csv")
-    category_rep.to_csv("category_report.csv")
+    region_rep.to_csv(PROJECT_DIR / "regional_report.csv")
+    product_rep.to_csv(PROJECT_DIR / "product_report.csv")
+    category_rep.to_csv(PROJECT_DIR / "category_report.csv")
     print("\nReports saved: regional_report.csv, product_report.csv, category_report.csv")
 
 

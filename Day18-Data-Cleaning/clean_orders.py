@@ -2,10 +2,19 @@ import os
 from datetime import datetime
 
 import pandas as pd
+from pathlib import Path
 
-RAW_FILE = "raw_orders.csv"
-CLEAN_FILE = "clean_orders.csv"
-LOG_FILE = "cleaning_log.txt"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day18-Data-Cleaning")
+RAW_FILE = PROJECT_DIR / "raw_orders.csv"
+CLEAN_FILE = PROJECT_DIR / "clean_orders.csv"
+LOG_FILE = PROJECT_DIR / "cleaning_log.txt"
 
 # Date formats (05/01/2026 = 5 January, DD/MM/YYYY)
 DATE_FORMATS = ["%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y"]

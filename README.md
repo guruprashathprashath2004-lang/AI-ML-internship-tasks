@@ -275,11 +275,11 @@ python customer_behavior.py
 - Purchase_Amount is right skewed (mean > median).
 
 ## Screenshots
-![Income vs Purchase](income_vs_purchase.png)
-![Age Histogram](age_histogram.png)
-![Purchase Histogram](purchase_histogram.png)
-![Visits vs Purchase](visits_vs_purchase.png)
-![Correlation Heatmap](correlation_heatmap.png)
+![Income vs Purchase](Day25-Customer-Behavior-Analyzer/income_vs_purchase.png)
+![Age Histogram](Day25-Customer-Behavior-Analyzer/age_histogram.png)
+![Purchase Histogram](Day25-Customer-Behavior-Analyzer/purchase_histogram.png)
+![Visits vs Purchase](Day25-Customer-Behavior-Analyzer/visits_vs_purchase.png)
+![Correlation Heatmap](Day29-Churn-EDA-Dashboard/correlation_heatmap.png)
 
 ## Day 26: Subplots, Labels, Legends and Styling
 Business KPI Dashboard with Matplotlib subplots (12 months of company data).
@@ -327,3 +327,4 @@ House Price Relationship Analyzer with Pandas and Matplotlib (100 houses).
 
 **Report:** feature (Area), target (Price), relationship, possible outliers,
 is linear regression suitable and why. Bonus: manual regression line vs best-fit line.
+

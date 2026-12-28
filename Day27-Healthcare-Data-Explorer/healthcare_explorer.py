@@ -2,6 +2,16 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day27-Healthcare-Data-Explorer")
 
 NUM_PATIENTS = 1000
 COLORS = {"No": "seagreen", "Yes": "tomato"}
@@ -142,8 +152,8 @@ def main():
     dashboard = build_charts(dataset)
     heatmap = plot_correlation(dataset)
 
-    dashboard.savefig("healthcare_dashboard.png", dpi=150, bbox_inches="tight")
-    heatmap.savefig("correlation_heatmap.png", dpi=150, bbox_inches="tight")
+    dashboard.savefig(PROJECT_DIR / "healthcare_dashboard.png", dpi=150, bbox_inches="tight")
+    heatmap.savefig(PROJECT_DIR / "correlation_heatmap.png", dpi=150, bbox_inches="tight")
     print("\nCharts saved as PNG files.")
 
     plt.show()     

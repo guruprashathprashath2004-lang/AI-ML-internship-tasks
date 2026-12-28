@@ -1,6 +1,16 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day24-Sales-Performance-Analyzer-Charts")
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -123,7 +133,7 @@ def main():
     }
 
     for filename, fig in figures.items():
-        fig.savefig(filename, dpi=150)
+        fig.savefig(PROJECT_DIR / filename, dpi=150)
     print("\nCharts saved as PNG files.")
 
     plt.show()

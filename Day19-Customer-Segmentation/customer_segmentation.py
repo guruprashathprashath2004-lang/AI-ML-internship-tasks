@@ -1,7 +1,15 @@
 import pandas as pd
 import os
+from pathlib import Path
 
-FILE_NAME = "customer_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+FILE_NAME = _project_directory("Day19-Customer-Segmentation") / "customer_data.csv"
 
 def load_csv_file(filename):
     if not os.path.exists(filename):

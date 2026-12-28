@@ -3,8 +3,17 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+from pathlib import Path
 
-RAW_FILE = "raw_customer_file.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day29-Churn-EDA-Dashboard")
+RAW_FILE = PROJECT_DIR / "raw_customer_file.csv"
 TARGET = "Churn"
 ID_COLUMN = "Customer_ID"
 TEXT_COLUMNS = ["Gender", "City", "Contract_Type", "Payment_Method"]
@@ -246,12 +255,12 @@ def main():
     insights = generate_insights(dataset, missing_before, duplicates_before)
     prepare_for_ml(dataset)
 
-    with open("eda_insights.txt", "w", encoding="utf-8") as file:
+    with open(PROJECT_DIR / "eda_insights.txt", "w", encoding="utf-8") as file:
         for number, text in enumerate(insights, start=1):
             file.write(f"Insight {number}: {text}\n")
 
     for filename, fig in figures.items():
-        fig.savefig(filename, dpi=130, bbox_inches="tight")
+        fig.savefig(PROJECT_DIR / filename, dpi=130, bbox_inches="tight")
     print("\nCharts saved as PNG files. Insights saved to eda_insights.txt")
 
     plt.show()      

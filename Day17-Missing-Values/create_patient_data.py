@@ -1,10 +1,19 @@
 import pandas as pd
 import random
+from pathlib import Path
 
 random.seed(42)
 
 PATIENT_COUNT = 500
-OUTPUT_FILE = "patients_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day17-Missing-Values")
+OUTPUT_FILE = PROJECT_DIR / "patients_data.csv"
 MISSING_PER_COLUMN = 50
 COLUMNS = ["Patient_ID", "Age", "Gender", "Blood_Pressure", "Glucose", "BMI", "Cholesterol"]
     

@@ -1,9 +1,18 @@
 import pandas as pd
 import os
+from pathlib import Path
 
-DATASET_FILE = "patients_data.csv"
-CLEANED_FILE = "cleaned_patient_data.csv"
-REPORT_FILE = "cleaning_report.txt"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day17-Missing-Values")
+DATASET_FILE = PROJECT_DIR / "patients_data.csv"
+CLEANED_FILE = PROJECT_DIR / "cleaned_patient_data.csv"
+REPORT_FILE = PROJECT_DIR / "cleaning_report.txt"
 
 NUMERIC_COLUMNS = ["Age", "Blood_Pressure", "Glucose", "BMI", "Cholesterol"]
 CATEGORICAL_STRATEGY = "mode"     

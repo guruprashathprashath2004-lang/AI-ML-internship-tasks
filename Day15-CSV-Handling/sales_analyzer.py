@@ -1,8 +1,17 @@
 import pandas as pd
 import os
+from pathlib import Path
+
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
 
 DEFAULT_FILE = "sales_data.csv"
-OUTPUT_FILE = "sales_analyzed.csv"
+PROJECT_DIR = _project_directory("Day15-CSV-Handling")
+OUTPUT_FILE = PROJECT_DIR / "sales_analyzed.csv"
 REQUIRED_COLUMNS = ["Order_ID", "Product", "Category", "Quantity", "Price", "Revenue", "City", "Date"]
 
 HIGH_ORDER = 200000      
@@ -103,9 +112,13 @@ def get_filename():
         filename = input(f"Enter CSV filename (press Enter for {DEFAULT_FILE}): ").strip()
 
         if filename == "":
-            filename = DEFAULT_FILE
+            filename = PROJECT_DIR / DEFAULT_FILE
+        elif not os.path.isabs(filename) and not os.path.exists(filename):
+            project_filename = PROJECT_DIR / filename
+            if project_filename.exists():
+                filename = project_filename
 
-        if not filename.endswith(".csv"):
+        if not str(filename).endswith(".csv"):
             print("Please enter a .csv file.")
         elif not os.path.exists(filename):
             print("File not found. Try again.")

@@ -1,10 +1,19 @@
 import random
 import pandas as pd
 import numpy as np
+from pathlib import Path
 
 HOUSE_COUNT = 100
 HEADER = ["HOUSE_ID", "AREA(sq.ft)", "BEDROOMS", "BATHROOMS", "AGE", "PRICE"]
-DEFAULT_FILE = "house_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day30-House-Price-Analyzer")
+DEFAULT_FILE = PROJECT_DIR / "house_data.csv"
 
 random.seed(42)
 

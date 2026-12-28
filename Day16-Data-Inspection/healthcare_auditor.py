@@ -1,9 +1,18 @@
 import os
 import pandas as pd
+from pathlib import Path
 
-DATA_FILE = "healthcare_data.csv"
-AUDIT_REPORT_FILE = "audit_report.txt"
-QUALITY_REPORT_FILE = "data_quality_report.txt"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day16-Data-Inspection")
+DATA_FILE = PROJECT_DIR / "healthcare_data.csv"
+AUDIT_REPORT_FILE = PROJECT_DIR / "audit_report.txt"
+QUALITY_REPORT_FILE = PROJECT_DIR / "data_quality_report.txt"
 
 VALID_AGE_MIN = 0
 VALID_AGE_MAX = 120

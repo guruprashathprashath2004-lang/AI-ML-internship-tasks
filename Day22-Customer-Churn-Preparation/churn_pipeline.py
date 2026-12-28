@@ -1,10 +1,19 @@
 import os
 import numpy as np
 import pandas as pd
+from pathlib import Path
 
-RAW_FILE = "raw_customer_file.csv"
-CLEAN_FILE = "clean_customer_data.csv"
-ML_FILE = "ml_ready_customer_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day22-Customer-Churn-Preparation")
+RAW_FILE = PROJECT_DIR / "raw_customer_file.csv"
+CLEAN_FILE = PROJECT_DIR / "clean_customer_data.csv"
+ML_FILE = PROJECT_DIR / "ml_ready_customer_data.csv"
 
 TEXT_COLUMNS = ["Gender", "City", "Contract_Type", "Payment_Method"]
 NUMBER_COLUMNS = ["Age", "Tenure", "Monthly_Charges", "Total_Charges", "Support_Calls", "Internet_Usage"]

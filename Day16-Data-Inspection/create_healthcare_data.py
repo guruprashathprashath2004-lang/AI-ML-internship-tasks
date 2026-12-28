@@ -1,5 +1,6 @@
 import pandas as pd
 import random
+from pathlib import Path
 
 
 random.seed(42)
@@ -7,7 +8,15 @@ random.seed(42)
 
 PATIENT_COUNT = 60
 HEADER = ["Patient_ID", "Age", "Gender", "Blood_Pressure", "Glucose", "Weight", "Appointment_Date"]
-OUTPUT_FILE = "healthcare_data.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day16-Data-Inspection")
+OUTPUT_FILE = PROJECT_DIR / "healthcare_data.csv"
 
 
 def create_dataset():

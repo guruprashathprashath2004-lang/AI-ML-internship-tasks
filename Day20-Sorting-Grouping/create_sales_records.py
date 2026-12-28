@@ -1,11 +1,20 @@
 import random
 
 import pandas as pd
+from pathlib import Path
 
 random.seed(42)
 
 NUM_RECORDS = 2000
-OUTPUT_FILE = "sales_records.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+PROJECT_DIR = _project_directory("Day20-Sorting-Grouping")
+OUTPUT_FILE = PROJECT_DIR / "sales_records.csv"
 
 SALESPEOPLE = ["Kamal", "Nimal", "Sunil", "Amal", "Ruwan", "Kasun", "Dilani", "Nadeesha", "Saman", "Chamari"]
 REGIONS = ["Western", "Central", "Southern", "Northern", "Eastern"]

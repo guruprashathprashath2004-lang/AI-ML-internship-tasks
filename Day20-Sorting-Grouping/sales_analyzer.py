@@ -1,8 +1,16 @@
 import os
 
 import pandas as pd
+from pathlib import Path
 
-DATA_FILE = "sales_records.csv"
+def _project_directory(folder_name):
+    if "__file__" in globals():
+        return Path(__file__).resolve().parent
+    current_dir = Path.cwd()
+    return current_dir if current_dir.name == folder_name else current_dir / folder_name
+
+
+DATA_FILE = _project_directory("Day20-Sorting-Grouping") / "sales_records.csv"
 
 
 def load_data(filename):
