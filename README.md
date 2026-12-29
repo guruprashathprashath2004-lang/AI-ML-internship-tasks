@@ -338,3 +338,12 @@ House Price Dataset Preparation Pipeline using Pandas and scikit-learn.
 the price target (y), split into 80/20 training and testing sets,
 bonus: compare record counts using a 70/30 split.
 
+## Day 32: Training a Linear Regression Model
+House Price Prediction Model using scikit-learn and the prepared house dataset.
+
+**Run:** `python Day32-House-Price-Prediction/house_price_prediction.py`
+**Requires:** `pip install pandas scikit-learn`
+
+**Features:** Train a Linear Regression model, compare actual and predicted test prices,
+display coefficients and intercept, and predict prices for five new houses.
+
