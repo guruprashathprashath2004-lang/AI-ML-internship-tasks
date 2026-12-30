@@ -229,6 +229,22 @@ def analyze_residuals(results):
     plt.show()
 
 
+def show_top_10_errors(results):
+    top_10 = results.nlargest(10, "Absolute_Error")
+
+    print("\n|==== TOP 10 LARGEST PREDICTION ERRORS ====|\n")
+    print(
+        top_10[
+            ["Student_ID", "Actual_Score", "Predicted_Score", "Residual", "Absolute_Error"]
+        ].round(2).to_string(index=False)
+    )
+
+    top_10[
+        ["Student_ID", "Actual_Score", "Predicted_Score", "Residual", "Absolute_Error"]
+    ].to_csv(BASE_DIR / "top10_prediction_errors.csv", index=False)
+    print("\nSaved top10_prediction_errors.csv")
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     model, X_test, y_test, predictions = train_model(dataset)
@@ -244,6 +260,7 @@ def main():
     plot_actual_vs_predicted(results)
     plot_regression_line(dataset, model)
     analyze_residuals(results)
+    show_top_10_errors(results)
 
 
 main()
