@@ -1,8 +1,9 @@
 import os
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
 
 
 def get_project_folder(folder_name):
@@ -69,11 +70,50 @@ def load_dataset(filename):
     return dataset
 
 
+def train_model(dataset):
+    X = dataset[FEATURES]
+    y = dataset[TARGET]
+
+    X_train, X_test, y_train, y_test = train_test_split(
+        X,
+        y,
+        test_size=TEST_SIZE,
+        random_state=RANDOM_STATE,
+    )
+
+    model = LinearRegression()
+    model.fit(X_train, y_train)
+    predictions = model.predict(X_test)
+
+    return model, X_test, y_test, predictions
+
+
+def create_results(dataset, y_test, predictions):
+    results = pd.DataFrame(
+        {
+            "Student_ID": dataset.loc[y_test.index, "Student_ID"],
+            "Actual_Score": y_test,
+            "Predicted_Score": predictions,
+        },
+        index=y_test.index,
+    )
+
+    results["Residual"] = results["Actual_Score"] - results["Predicted_Score"]
+    results["Absolute_Error"] = results["Residual"].abs()
+    return results
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
-    print("\n|==== STUDENT DATASET ====|\n")
-    print(dataset.head().to_string(index=False))
-    print(f"\nTotal records: {len(dataset)}")
+    model, X_test, y_test, predictions = train_model(dataset)
+    results = create_results(dataset, y_test, predictions)
+
+    print("\n|==== ACTUAL VS PREDICTED SCORES ====|\n")
+    print(results[["Student_ID", "Actual_Score", "Predicted_Score"]]
+          .round(2).to_string(index=False))
+
+    print(f"\nTraining records: {len(dataset) - len(X_test)}")
+    print(f"Testing records : {len(X_test)}")
 
 
 main()
