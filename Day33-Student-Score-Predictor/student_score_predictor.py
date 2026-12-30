@@ -174,6 +174,60 @@ def plot_regression_line(dataset, model):
     print("Saved regression_line.png")
     plt.show()
 
+def analyze_residuals(results):
+    mean_absolute_error = results["Absolute_Error"].mean()
+    root_mean_squared_error = np.sqrt((results["Residual"] ** 2).mean())
+    residual_std = results["Residual"].std()
+
+    accurate = results[results["Absolute_Error"] <= 5]
+    possible_outliers = results[
+        results["Absolute_Error"] > 2 * residual_std
+    ]
+
+    print("\n|==== RESIDUAL ANALYSIS ====|\n")
+    print("Residual = Actual Score - Predicted Score")
+    print(f"Mean Absolute Error : {mean_absolute_error:.2f}")
+    print(f"Root Mean Squared Error: {root_mean_squared_error:.2f}")
+    print(f"Mean Residual       : {results['Residual'].mean():.2f}")
+    print(f"Accurately predicted (error <= 5): {len(accurate)} students")
+    print("Accurate student IDs:")
+    print(accurate["Student_ID"].astype(int).tolist())
+
+    print(f"\nPossible large-error records: {len(possible_outliers)}")
+    print(
+        possible_outliers[
+            ["Student_ID", "Actual_Score", "Predicted_Score", "Residual"]
+        ].round(2).to_string(index=False)
+    )
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5))
+
+    axes[0].scatter(
+        results["Predicted_Score"],
+        results["Residual"],
+        alpha=0.7,
+        color="steelblue",
+    )
+    axes[0].axhline(0, color="red", linestyle="--")
+    axes[0].set_title("Residuals vs Predicted Scores")
+    axes[0].set_xlabel("Predicted Score")
+    axes[0].set_ylabel("Residual")
+    axes[0].grid(True, alpha=0.3)
+
+    axes[1].hist(results["Residual"], bins=18, color="seagreen")
+    axes[1].axvline(0, color="red", linestyle="--")
+    axes[1].set_title("Residual Distribution")
+    axes[1].set_xlabel("Residual")
+    axes[1].set_ylabel("Number of Students")
+    axes[1].grid(True, alpha=0.3)
+
+    fig.tight_layout()
+    fig.savefig(BASE_DIR / "residual_analysis.png", dpi=150)
+    print("\nSaved residual_analysis.png")
+    print("Residual plot-ல் errors zero-வைச் சுற்றி pattern இல்லாமல் உள்ளனவா என்று பாருங்கள்.")
+    print("அதிக absolute residual உள்ள records possible outliers ஆக இருக்கலாம்.")
+    plt.show()
+
 
 def main():
     dataset = load_dataset(DATA_FILE)
@@ -189,6 +243,7 @@ def main():
 
     plot_actual_vs_predicted(results)
     plot_regression_line(dataset, model)
+    analyze_residuals(results)
 
 
 main()
