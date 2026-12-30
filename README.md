@@ -347,3 +347,13 @@ House Price Prediction Model using scikit-learn and the prepared house dataset.
 **Features:** Train a Linear Regression model, compare actual and predicted test prices,
 display coefficients and intercept, and predict prices for five new houses.
 
+## Day 33: Regression Line and Prediction Analysis
+Student Score Predictor using synthetic student study-behavior data (500 records).
+
+**Run:** `python Day33-Student-Score-Predictor/student_score_predictor.py`
+**Requires:** `pip install pandas numpy scikit-learn matplotlib`
+
+**Features:** Actual vs predicted graph, regression visualization, residual/error analysis,
+top 10 largest prediction errors, bonus: predict scores for five new students.
+The script creates `student_scores.csv` in the Day33 project folder on first run.
+
