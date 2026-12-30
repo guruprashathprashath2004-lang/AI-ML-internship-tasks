@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
@@ -103,6 +104,33 @@ def create_results(dataset, y_test, predictions):
     return results
 
 
+def plot_actual_vs_predicted(results):
+    fig, ax = plt.subplots(figsize=(8, 6))
+
+    ax.scatter(
+        results["Actual_Score"],
+        results["Predicted_Score"],
+        alpha=0.7,
+        color="steelblue",
+        label="Students",
+    )
+
+    lower = min(results["Actual_Score"].min(), results["Predicted_Score"].min())
+    upper = max(results["Actual_Score"].max(), results["Predicted_Score"].max())
+    ax.plot([lower, upper], [lower, upper], "r--", label="Ideal prediction")
+
+    ax.set_title("Actual vs Predicted Exam Scores", fontweight="bold")
+    ax.set_xlabel("Actual Exam Score")
+    ax.set_ylabel("Predicted Exam Score")
+    ax.grid(True, alpha=0.3)
+    ax.legend()
+    fig.tight_layout()
+
+    fig.savefig(BASE_DIR / "actual_vs_predicted.png", dpi=150)
+    print("Saved actual_vs_predicted.png")
+    plt.show()
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     model, X_test, y_test, predictions = train_model(dataset)
@@ -114,6 +142,8 @@ def main():
 
     print(f"\nTraining records: {len(dataset) - len(X_test)}")
     print(f"Testing records : {len(X_test)}")
+
+    plot_actual_vs_predicted(results)
 
 
 main()
