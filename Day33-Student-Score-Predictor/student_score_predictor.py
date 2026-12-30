@@ -131,6 +131,50 @@ def plot_actual_vs_predicted(results):
     plt.show()
 
 
+def plot_regression_line(dataset, model):
+    study_hours = np.linspace(
+        dataset["Study_Hours"].min(),
+        dataset["Study_Hours"].max(),
+        100,
+    )
+
+    line_data = pd.DataFrame(
+        {
+            column: [dataset[column].median()] * len(study_hours)
+            for column in FEATURES
+        }
+    )
+    line_data["Study_Hours"] = study_hours
+    predicted_scores = model.predict(line_data)
+
+    fig, ax = plt.subplots(figsize=(9, 6))
+    ax.scatter(
+        dataset["Study_Hours"],
+        dataset["Exam_Score"],
+        alpha=0.35,
+        color="steelblue",
+        label="Actual student scores",
+    )
+    ax.plot(
+        study_hours,
+        predicted_scores,
+        color="darkorange",
+        linewidth=2.5,
+        label="Regression line",
+    )
+
+    ax.set_title("Study Hours and Predicted Exam Score", fontweight="bold")
+    ax.set_xlabel("Study Hours")
+    ax.set_ylabel("Exam Score")
+    ax.grid(True, alpha=0.3)
+    ax.legend()
+    fig.tight_layout()
+
+    fig.savefig(BASE_DIR / "regression_line.png", dpi=150)
+    print("Saved regression_line.png")
+    plt.show()
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     model, X_test, y_test, predictions = train_model(dataset)
@@ -144,6 +188,7 @@ def main():
     print(f"Testing records : {len(X_test)}")
 
     plot_actual_vs_predicted(results)
+    plot_regression_line(dataset, model)
 
 
 main()
