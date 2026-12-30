@@ -245,6 +245,24 @@ def show_top_10_errors(results):
     print("\nSaved top10_prediction_errors.csv")
 
 
+def predict_new_students(model):
+    new_students = pd.DataFrame(
+        [
+            [2, 70, 65, 60],
+            [4, 80, 75, 70],
+            [6, 90, 85, 80],
+            [8, 95, 92, 88],
+            [10, 100, 98, 95],
+        ],
+        columns=FEATURES,
+    )
+
+    new_students["Predicted_Exam_Score"] = model.predict(new_students).round(2)
+
+    print("\n|==== FIVE NEW STUDENT PREDICTIONS ====|\n")
+    print(new_students.to_string(index=False))
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     model, X_test, y_test, predictions = train_model(dataset)
@@ -261,6 +279,7 @@ def main():
     plot_regression_line(dataset, model)
     analyze_residuals(results)
     show_top_10_errors(results)
+    predict_new_students(model)
 
 
 main()
