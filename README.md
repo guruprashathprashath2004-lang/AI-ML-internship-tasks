@@ -357,3 +357,11 @@ Student Score Predictor using synthetic student study-behavior data (500 records
 top 10 largest prediction errors, bonus: predict scores for five new students.
 The script creates `student_scores.csv` in the Day33 project folder on first run.
 
+## Day 34: MSE, MAE, RMSE and Error Analysis
+Prediction Error Analyzer using the Student Score Predictor dataset.
+
+**Run:** `python Day34-Prediction-Error-Analyzer/prediction_error_analyzer.py`
+**Requires:** `pip install pandas numpy scikit-learn`
+
+**Features:** MAE, MSE and RMSE calculation, prediction error table,
+largest/smallest/average error analysis, and comparison of two Linear Regression models.
