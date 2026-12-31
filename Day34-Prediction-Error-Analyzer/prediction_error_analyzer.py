@@ -196,7 +196,6 @@ def main():
         return
 
     y_test, predicted = train_model(dataset)
-    calculate_metrics(y_test, predicted)
     mae, mse, rmse = calculate_metrics(y_test, predicted)
     error_table = create_error_table(y_test, predicted)
     analyze_prediction_errors(error_table)
