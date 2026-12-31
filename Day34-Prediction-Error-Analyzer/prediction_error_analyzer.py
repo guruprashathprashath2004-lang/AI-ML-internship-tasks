@@ -65,6 +65,30 @@ def calculate_metrics(actual, predicted):
     return mae, mse, rmse
 
 
+def create_error_table(y_test, predicted):
+    error_table = pd.DataFrame(
+        {
+            "Actual": y_test.values,
+            "Predicted": predicted,
+            "Error": y_test.values - predicted,
+        }
+    )
+
+    error_table["Absolute Error"] = error_table["Error"].abs()
+    error_table["Squared Error"] = error_table["Error"] ** 2
+
+    print("\n|==== PREDICTION ERROR TABLE ====|\n")
+    print(error_table.head(20).round(2).to_string(index=False))
+
+    error_table.to_csv(
+        BASE_DIR / "prediction_error_table.csv",
+        index=False,
+    )
+    print("\nSaved prediction_error_table.csv")
+
+    return error_table
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     if dataset is None:
@@ -72,6 +96,8 @@ def main():
 
     y_test, predicted = train_model(dataset)
     calculate_metrics(y_test, predicted)
+    mae, mse, rmse = calculate_metrics(y_test, predicted)
+    error_table = create_error_table(y_test, predicted)
 
 
 main()
