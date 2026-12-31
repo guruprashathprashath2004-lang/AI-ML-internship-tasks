@@ -89,6 +89,45 @@ def create_error_table(y_test, predicted):
     return error_table
 
 
+def analyze_prediction_errors(error_table):
+    average_error = error_table["Absolute Error"].mean()
+    largest_error = error_table["Absolute Error"].max()
+    smallest_error = error_table["Absolute Error"].min()
+
+    largest_row = error_table.loc[
+        error_table["Absolute Error"].idxmax()
+    ]
+    smallest_row = error_table.loc[
+        error_table["Absolute Error"].idxmin()
+    ]
+
+    print("\n|==== PREDICTION ERROR ANALYSIS ====|\n")
+    print(f"Average prediction error : {average_error:.2f}")
+    print(f"Largest absolute error   : {largest_error:.2f}")
+    print(f"Smallest absolute error  : {smallest_error:.2f}")
+
+    print("\nLargest error row:")
+    print(largest_row.round(2).to_string())
+
+    print("\nSmallest error row:")
+    print(smallest_row.round(2).to_string())
+
+    top_5 = error_table.nlargest(5, "Absolute Error")
+    top_5_squared_error = top_5["Squared Error"].sum()
+    total_squared_error = error_table["Squared Error"].sum()
+    contribution = top_5_squared_error / total_squared_error * 100
+
+    print(
+        f"\nTop 5 largest errors contribute "
+        f"{contribution:.2f}% of the total squared error."
+    )
+
+    if contribution > 25:
+        print("Large errors strongly affect MSE because MSE squares every error.")
+    else:
+        print("Large errors do not strongly dominate MSE.")
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     if dataset is None:
@@ -98,6 +137,7 @@ def main():
     calculate_metrics(y_test, predicted)
     mae, mse, rmse = calculate_metrics(y_test, predicted)
     error_table = create_error_table(y_test, predicted)
+    analyze_prediction_errors(error_table)
 
 
 main()
