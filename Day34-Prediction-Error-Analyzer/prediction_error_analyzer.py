@@ -128,6 +128,68 @@ def analyze_prediction_errors(error_table):
         print("Large errors do not strongly dominate MSE.")
 
 
+def compare_two_models(dataset):
+    y = dataset[TARGET]
+
+    model_1_features = FEATURES
+    X_1 = dataset[model_1_features]
+
+    X_train_1, X_test_1, y_train_1, y_test_1 = train_test_split(
+        X_1,
+        y,
+        test_size=0.2,
+        random_state=42,
+    )
+
+    model_1 = LinearRegression()
+    model_1.fit(X_train_1, y_train_1)
+    predicted_1 = model_1.predict(X_test_1)
+
+    model_2_features = ["Study_Hours", "Previous_Score"]
+    X_2 = dataset[model_2_features]
+
+    X_train_2, X_test_2, y_train_2, y_test_2 = train_test_split(
+        X_2,
+        y,
+        test_size=0.2,
+        random_state=42,
+    )
+
+    model_2 = LinearRegression()
+    model_2.fit(X_train_2, y_train_2)
+    predicted_2 = model_2.predict(X_test_2)
+
+    comparison = pd.DataFrame(
+        {
+            "Model": [
+                "All 4 features",
+                "Study Hours + Previous Score",
+            ],
+            "MAE": [
+                mean_absolute_error(y_test_1, predicted_1),
+                mean_absolute_error(y_test_2, predicted_2),
+            ],
+            "MSE": [
+                mean_squared_error(y_test_1, predicted_1),
+                mean_squared_error(y_test_2, predicted_2),
+            ],
+            "RMSE": [
+                np.sqrt(mean_squared_error(y_test_1, predicted_1)),
+                np.sqrt(mean_squared_error(y_test_2, predicted_2)),
+            ],
+        }
+    ).round(2)
+
+    print("\n|==== MODEL COMPARISON ====|\n")
+    print(comparison.to_string(index=False))
+
+    best_model = comparison.loc[
+        comparison["MAE"].idxmin(),
+        "Model",
+    ]
+    print(f"\nLower-MAE model: {best_model}")
+
+
 def main():
     dataset = load_dataset(DATA_FILE)
     if dataset is None:
@@ -138,6 +200,7 @@ def main():
     mae, mse, rmse = calculate_metrics(y_test, predicted)
     error_table = create_error_table(y_test, predicted)
     analyze_prediction_errors(error_table)
+    compare_two_models(dataset)
 
 
 main()
